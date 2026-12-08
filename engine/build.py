@@ -68,6 +68,15 @@ def yahoo(sym, rng='1mo'):
     ts, cl = res['timestamp'], res['indicators']['quote'][0]['close']
     return [(dt.datetime.fromtimestamp(t, WAT).strftime('%Y-%m-%d'), c) for t, c in zip(ts, cl) if c is not None]
 
+def nasdaq_prices(ticker):
+    """Backup daily closes for US stocks (Nasdaq's public quote history)."""
+    start = (NOW - dt.timedelta(days=45)).date().isoformat()
+    req = urllib.request.Request(f'https://api.nasdaq.com/api/quote/{urllib.parse.quote(ticker)}/historical?assetclass=stocks&fromdate={start}&limit=40',
+                                 headers={'User-Agent': 'Mozilla/5.0', 'Accept': 'application/json'})
+    rows = json.loads(urllib.request.urlopen(req, timeout=40).read())['data']['tradesTable']['rows']
+    out = [(dt.datetime.strptime(r['date'], '%m/%d/%Y').date().isoformat(), float(r['close'].replace('$', '').replace(',', ''))) for r in rows]
+    return sorted(out)
+
 def earnings(days):
     found = []
     for d in days:
@@ -211,6 +220,8 @@ def main(recap=False, pending_only=False):
     markets = []
     for m in MARKETS:
         rows = safe(lambda m=m: yahoo(m['yahoo']), [])
+        if not rows and m.get('ticker'):
+            rows = safe(lambda m=m: nasdaq_prices(m['ticker']), [])
         if not rows and m.get('fred'):
             rows = safe(lambda m=m: fred(m['fred'], start), [])
         lw = change(rows) if rows else None
