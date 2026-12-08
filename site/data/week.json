@@ -4,7 +4,7 @@
    "code": "USD",
    "name": "US dollar",
    "country": "United States",
-   "move": -0.11,
+   "move": -0.1,
    "vs": "vs major currencies",
    "headline": "Federal Funds Rate, Wed",
    "events": 9
@@ -13,7 +13,7 @@
    "code": "EUR",
    "name": "Euro",
    "country": "Euro area",
-   "move": 0.55,
+   "move": 0.54,
    "vs": "vs US dollar",
    "headline": "No big releases left this week",
    "events": 2
@@ -31,7 +31,7 @@
    "code": "JPY",
    "name": "Japanese yen",
    "country": "Japan",
-   "move": 0.36,
+   "move": 0.35,
    "vs": "vs US dollar",
    "headline": "No big releases this week",
    "events": 0
@@ -40,7 +40,7 @@
    "code": "AUD",
    "name": "Australian dollar",
    "country": "Australia",
-   "move": -0.81,
+   "move": -0.82,
    "vs": "vs US dollar",
    "headline": "Cash Rate, Tue",
    "events": 3
@@ -49,7 +49,7 @@
    "code": "CAD",
    "name": "Canadian dollar",
    "country": "Canada",
-   "move": 0.15,
+   "move": 0.14,
    "vs": "vs US dollar",
    "headline": "Overnight Rate, Wed",
    "events": 3
@@ -58,7 +58,7 @@
    "code": "CHF",
    "name": "Swiss franc",
    "country": "Switzerland",
-   "move": 0.07,
+   "move": 0.06,
    "vs": "vs US dollar",
    "headline": "SNB Policy Rate, Thu",
    "events": 3
@@ -67,7 +67,7 @@
    "code": "NZD",
    "name": "New Zealand dollar",
    "country": "New Zealand",
-   "move": 0.25,
+   "move": 0.22,
    "vs": "vs US dollar",
    "headline": "Official Cash Rate, Wed",
    "events": 4
@@ -535,7 +535,7 @@
  ],
  "week": "Dec 7 \u2013 Dec 11, 2026",
  "monday": "2026-12-07",
- "updated": "Tue Dec 8, 2:12 AM WAT",
+ "updated": "Tue Dec 8, 2:18 AM WAT",
  "big_picture": {
   "text": "Rate decisions: RBA Tue, RBNZ & BoC & Fed Wed, SNB Thu. US inflation Thu.",
   "chips": [
@@ -1113,8 +1113,8 @@
     "EUR",
     "USD"
    ],
-   "last_week": -0.09,
-   "week_so_far": 0.55,
+   "last_week": -0.1,
+   "week_so_far": 0.54,
    "headline": "Federal Funds Rate \u00b7 Wed",
    "oneliner": "The US dollar strengthened 0.5% last week",
    "story": "EUR/USD moved \u22120.1% last week. The US dollar strengthened 0.5% last week. A stronger dollar pushes this pair down. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for EUR/USD. Lower than forecast: bullish.",
@@ -1226,7 +1226,7 @@
     },
     {
      "day": "Tue",
-     "text": "+0.48%"
+     "text": "+0.47%"
     }
    ],
    "daily": [
@@ -1236,7 +1236,7 @@
     },
     {
      "date": "2026-12-08",
-     "pct": 0.48
+     "pct": 0.47
     }
    ]
   },
@@ -1385,8 +1385,8 @@
     "USD",
     "JPY"
    ],
-   "last_week": 0.47,
-   "week_so_far": -0.36,
+   "last_week": 0.48,
+   "week_so_far": -0.35,
    "headline": "Federal Funds Rate \u00b7 Wed",
    "oneliner": "The US dollar strengthened 0.5% last week",
    "story": "USD/JPY moved +0.5% last week. The US dollar strengthened 0.5% last week. A stronger dollar pushes this pair up. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bullish for USD/JPY. Lower than forecast: bearish.",
@@ -1484,7 +1484,7 @@
     },
     {
      "day": "Tue",
-     "text": "\u22120.24%"
+     "text": "\u22120.23%"
     }
    ],
    "daily": [
@@ -1494,7 +1494,7 @@
     },
     {
      "date": "2026-12-08",
-     "pct": -0.24
+     "pct": -0.23
     }
    ]
   },
@@ -1507,8 +1507,8 @@
     "AUD",
     "USD"
    ],
-   "last_week": -0.71,
-   "week_so_far": -0.81,
+   "last_week": -0.72,
+   "week_so_far": -0.82,
    "headline": "Cash Rate \u00b7 Tue",
    "oneliner": "The US dollar strengthened 0.5% last week",
    "story": "AUD/USD moved \u22120.7% last week. The US dollar strengthened 0.5% last week. A stronger dollar pushes this pair down. The big one this week is Cash Rate on Tue at 4:30 AM WAT (forecast 4.85%). Higher than forecast: bullish for AUD/USD. Lower than forecast: bearish.",
@@ -1656,8 +1656,8 @@
     "USD",
     "CAD"
    ],
-   "last_week": -0.2,
-   "week_so_far": -0.15,
+   "last_week": -0.19,
+   "week_so_far": -0.14,
    "headline": "Overnight Rate \u00b7 Wed",
    "oneliner": "The US dollar strengthened 0.5% last week",
    "story": "USD/CAD moved \u22120.2% last week. The US dollar strengthened 0.5% last week. A stronger dollar pushes this pair up. The big one this week is Overnight Rate on Wed at 3:45 PM WAT (forecast 2.75%). Higher than forecast: bearish for USD/CAD. Lower than forecast: bullish.",
@@ -1782,7 +1782,7 @@
     },
     {
      "day": "Tue",
-     "text": "+0.16%"
+     "text": "+0.17%"
     }
    ],
    "daily": [
@@ -1792,7 +1792,7 @@
     },
     {
      "date": "2026-12-08",
-     "pct": 0.16
+     "pct": 0.17
     }
    ]
   },
@@ -1806,7 +1806,7 @@
     "CHF"
    ],
    "last_week": 1.29,
-   "week_so_far": -0.07,
+   "week_so_far": -0.06,
    "headline": "Federal Funds Rate \u00b7 Wed",
    "oneliner": "The US dollar strengthened 0.5% last week",
    "story": "USD/CHF moved +1.3% last week. The US dollar strengthened 0.5% last week. A stronger dollar pushes this pair up. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bullish for USD/CHF. Lower than forecast: bearish.",
@@ -1954,8 +1954,8 @@
     "NZD",
     "USD"
    ],
-   "last_week": -0.47,
-   "week_so_far": 0.25,
+   "last_week": -0.5,
+   "week_so_far": 0.22,
    "headline": "Official Cash Rate \u00b7 Wed",
    "oneliner": "The US dollar strengthened 0.5% last week",
    "story": "NZD/USD moved \u22120.5% last week. The US dollar strengthened 0.5% last week. A stronger dollar pushes this pair down. The big one this week is Official Cash Rate on Wed at 2:00 AM WAT (forecast 3.00%). Higher than forecast: bullish for NZD/USD. Lower than forecast: bearish.",
@@ -2081,7 +2081,7 @@
     },
     {
      "day": "Tue",
-     "text": "+0.45%"
+     "text": "+0.42%"
     }
    ],
    "daily": [
@@ -2091,7 +2091,7 @@
     },
     {
      "date": "2026-12-08",
-     "pct": 0.45
+     "pct": 0.42
     }
    ]
   },
@@ -2103,11 +2103,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": 4.52,
-   "week_so_far": 0.22,
+   "last_week": 4.61,
+   "week_so_far": 0.31,
    "headline": "Federal Funds Rate \u00b7 Wed",
    "oneliner": "US 10-year yields rose 0.07 pts last week, to 5.01%",
-   "story": "Gold moved +4.5% last week. US 10-year yields rose 0.07 pts last week, to 5.01%. Gold pays no interest, so higher yields make it less attractive. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Gold. Lower than forecast: bullish.",
+   "story": "Gold moved +4.6% last week. US 10-year yields rose 0.07 pts last week, to 5.01%. Gold pays no interest, so higher yields make it less attractive. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Gold. Lower than forecast: bullish.",
    "drivers": [
     {
      "tag": "Yields",
@@ -2198,13 +2198,13 @@
    "notes": [
     {
      "day": "Tue",
-     "text": "+0.22%"
+     "text": "+0.31%"
     }
    ],
    "daily": [
     {
      "date": "2026-12-08",
-     "pct": 0.22
+     "pct": 0.31
     }
    ]
   },
@@ -2216,11 +2216,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": 5.89,
-   "week_so_far": -0.79,
+   "last_week": 6.02,
+   "week_so_far": -0.67,
    "headline": "Federal Funds Rate \u00b7 Wed",
    "oneliner": "US 10-year yields rose 0.07 pts last week, to 5.01%",
-   "story": "Silver moved +5.9% last week. US 10-year yields rose 0.07 pts last week, to 5.01%. Gold pays no interest, so higher yields make it less attractive. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Silver. Lower than forecast: bullish.",
+   "story": "Silver moved +6.0% last week. US 10-year yields rose 0.07 pts last week, to 5.01%. Gold pays no interest, so higher yields make it less attractive. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Silver. Lower than forecast: bullish.",
    "drivers": [
     {
      "tag": "Yields",
@@ -2311,13 +2311,13 @@
    "notes": [
     {
      "day": "Tue",
-     "text": "\u22120.79%"
+     "text": "\u22120.67%"
     }
    ],
    "daily": [
     {
      "date": "2026-12-08",
-     "pct": -0.79
+     "pct": -0.67
     }
    ]
   },
@@ -2329,11 +2329,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": -6.35,
-   "week_so_far": -2.68,
+   "last_week": -6.34,
+   "week_so_far": -2.67,
    "headline": "Federal Funds Rate \u00b7 Wed",
    "oneliner": "Oil rose 5.4% last week, to $86.72",
-   "story": "Oil moved \u22126.4% last week. Oil rose 5.4% last week, to $86.72. Momentum from last week\u2019s move, watch Wednesday\u2019s stockpile report. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Oil. Lower than forecast: bullish.",
+   "story": "Oil moved \u22126.3% last week. Oil rose 5.4% last week, to $86.72. Momentum from last week\u2019s move, watch Wednesday\u2019s stockpile report. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Oil. Lower than forecast: bullish.",
    "drivers": [
     {
      "tag": "Oil",
@@ -2424,13 +2424,13 @@
    "notes": [
     {
      "day": "Tue",
-     "text": "\u22122.68%"
+     "text": "\u22122.67%"
     }
    ],
    "daily": [
     {
      "date": "2026-12-08",
-     "pct": -2.68
+     "pct": -2.67
     }
    ]
   },
@@ -2442,8 +2442,8 @@
    "ccys": [
     "USD"
    ],
-   "last_week": -21.19,
-   "week_so_far": 1.24,
+   "last_week": -21.17,
+   "week_so_far": 1.27,
    "headline": "Federal Funds Rate \u00b7 Wed",
    "oneliner": "Market fear eased: VIX down 2.1 to 21.7",
    "story": "Bitcoin moved \u221221.2% last week. Market fear eased: VIX down 2.1 to 21.7. Calmer markets bring buyers back to risk. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Bitcoin. Lower than forecast: bullish.",
@@ -2537,13 +2537,13 @@
    "notes": [
     {
      "day": "Tue",
-     "text": "+1.24%"
+     "text": "+1.27%"
     }
    ],
    "daily": [
     {
      "date": "2026-12-08",
-     "pct": 1.24
+     "pct": 1.27
     }
    ]
   },
@@ -2555,11 +2555,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": -13.6,
-   "week_so_far": 0.3,
+   "last_week": -13.51,
+   "week_so_far": 0.41,
    "headline": "Federal Funds Rate \u00b7 Wed",
    "oneliner": "Market fear eased: VIX down 2.1 to 21.7",
-   "story": "Ethereum moved \u221213.6% last week. Market fear eased: VIX down 2.1 to 21.7. Calmer markets bring buyers back to risk. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Ethereum. Lower than forecast: bullish.",
+   "story": "Ethereum moved \u221213.5% last week. Market fear eased: VIX down 2.1 to 21.7. Calmer markets bring buyers back to risk. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Ethereum. Lower than forecast: bullish.",
    "drivers": [
     {
      "tag": "Fear",
@@ -2650,13 +2650,13 @@
    "notes": [
     {
      "day": "Tue",
-     "text": "+0.30%"
+     "text": "+0.41%"
     }
    ],
    "daily": [
     {
      "date": "2026-12-08",
-     "pct": 0.3
+     "pct": 0.41
     }
    ]
   },
@@ -2668,11 +2668,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": -7.76,
-   "week_so_far": null,
+   "last_week": -14.24,
+   "week_so_far": -5.76,
    "headline": "Federal Funds Rate \u00b7 Wed",
    "oneliner": "Market fear eased: VIX down 2.1 to 21.7",
-   "story": "Nvidia moved \u22127.8% last week. Market fear eased: VIX down 2.1 to 21.7. Calmer markets bring buyers back to risk. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Nvidia. Lower than forecast: bullish.",
+   "story": "Nvidia moved \u221214.2% last week. Market fear eased: VIX down 2.1 to 21.7. Calmer markets bring buyers back to risk. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Nvidia. Lower than forecast: bullish.",
    "drivers": [
     {
      "tag": "Fear",
@@ -2751,8 +2751,18 @@
      ]
     }
    ],
-   "notes": [],
-   "daily": []
+   "notes": [
+    {
+     "day": "Mon",
+     "text": "\u22125.76%"
+    }
+   ],
+   "daily": [
+    {
+     "date": "2026-12-07",
+     "pct": -5.76
+    }
+   ]
   },
   {
    "id": "AAPL",
@@ -2762,11 +2772,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": -3.53,
-   "week_so_far": null,
+   "last_week": -1.28,
+   "week_so_far": 1.04,
    "headline": "Federal Funds Rate \u00b7 Wed",
    "oneliner": "Market fear eased: VIX down 2.1 to 21.7",
-   "story": "Apple moved \u22123.5% last week. Market fear eased: VIX down 2.1 to 21.7. Calmer markets bring buyers back to risk. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Apple. Lower than forecast: bullish.",
+   "story": "Apple moved \u22121.3% last week. Market fear eased: VIX down 2.1 to 21.7. Calmer markets bring buyers back to risk. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Apple. Lower than forecast: bullish.",
    "drivers": [
     {
      "tag": "Fear",
@@ -2845,8 +2855,18 @@
      ]
     }
    ],
-   "notes": [],
-   "daily": []
+   "notes": [
+    {
+     "day": "Mon",
+     "text": "+1.04%"
+    }
+   ],
+   "daily": [
+    {
+     "date": "2026-12-07",
+     "pct": 1.04
+    }
+   ]
   },
   {
    "id": "MSFT",
@@ -2856,11 +2876,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": -8.69,
-   "week_so_far": null,
+   "last_week": -5.85,
+   "week_so_far": 1.94,
    "headline": "Federal Funds Rate \u00b7 Wed",
    "oneliner": "Market fear eased: VIX down 2.1 to 21.7",
-   "story": "Microsoft moved \u22128.7% last week. Market fear eased: VIX down 2.1 to 21.7. Calmer markets bring buyers back to risk. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Microsoft. Lower than forecast: bullish.",
+   "story": "Microsoft moved \u22125.8% last week. Market fear eased: VIX down 2.1 to 21.7. Calmer markets bring buyers back to risk. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Microsoft. Lower than forecast: bullish.",
    "drivers": [
     {
      "tag": "Fear",
@@ -2939,8 +2959,18 @@
      ]
     }
    ],
-   "notes": [],
-   "daily": []
+   "notes": [
+    {
+     "day": "Mon",
+     "text": "+1.94%"
+    }
+   ],
+   "daily": [
+    {
+     "date": "2026-12-07",
+     "pct": 1.94
+    }
+   ]
   },
   {
    "id": "AMZN",
@@ -2950,11 +2980,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": 0.16,
-   "week_so_far": null,
+   "last_week": -1.33,
+   "week_so_far": 0.31,
    "headline": "Federal Funds Rate \u00b7 Wed",
    "oneliner": "Market fear eased: VIX down 2.1 to 21.7",
-   "story": "Amazon moved +0.2% last week. Market fear eased: VIX down 2.1 to 21.7. Calmer markets bring buyers back to risk. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Amazon. Lower than forecast: bullish.",
+   "story": "Amazon moved \u22121.3% last week. Market fear eased: VIX down 2.1 to 21.7. Calmer markets bring buyers back to risk. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Amazon. Lower than forecast: bullish.",
    "drivers": [
     {
      "tag": "Fear",
@@ -3033,8 +3063,18 @@
      ]
     }
    ],
-   "notes": [],
-   "daily": []
+   "notes": [
+    {
+     "day": "Mon",
+     "text": "+0.31%"
+    }
+   ],
+   "daily": [
+    {
+     "date": "2026-12-07",
+     "pct": 0.31
+    }
+   ]
   },
   {
    "id": "GOOGL",
@@ -3044,11 +3084,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": 3.79,
-   "week_so_far": null,
+   "last_week": -2.5,
+   "week_so_far": 0.83,
    "headline": "Federal Funds Rate \u00b7 Wed",
    "oneliner": "Market fear eased: VIX down 2.1 to 21.7",
-   "story": "Alphabet (Google) moved +3.8% last week. Market fear eased: VIX down 2.1 to 21.7. Calmer markets bring buyers back to risk. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Alphabet (Google). Lower than forecast: bullish.",
+   "story": "Alphabet (Google) moved \u22122.5% last week. Market fear eased: VIX down 2.1 to 21.7. Calmer markets bring buyers back to risk. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Alphabet (Google). Lower than forecast: bullish.",
    "drivers": [
     {
      "tag": "Fear",
@@ -3127,8 +3167,18 @@
      ]
     }
    ],
-   "notes": [],
-   "daily": []
+   "notes": [
+    {
+     "day": "Mon",
+     "text": "+0.83%"
+    }
+   ],
+   "daily": [
+    {
+     "date": "2026-12-07",
+     "pct": 0.83
+    }
+   ]
   },
   {
    "id": "META",
@@ -3138,11 +3188,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": -0.52,
-   "week_so_far": null,
+   "last_week": 2.74,
+   "week_so_far": 4.01,
    "headline": "Federal Funds Rate \u00b7 Wed",
    "oneliner": "Market fear eased: VIX down 2.1 to 21.7",
-   "story": "Meta moved \u22120.5% last week. Market fear eased: VIX down 2.1 to 21.7. Calmer markets bring buyers back to risk. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Meta. Lower than forecast: bullish.",
+   "story": "Meta moved +2.7% last week. Market fear eased: VIX down 2.1 to 21.7. Calmer markets bring buyers back to risk. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Meta. Lower than forecast: bullish.",
    "drivers": [
     {
      "tag": "Fear",
@@ -3221,8 +3271,18 @@
      ]
     }
    ],
-   "notes": [],
-   "daily": []
+   "notes": [
+    {
+     "day": "Mon",
+     "text": "+4.01%"
+    }
+   ],
+   "daily": [
+    {
+     "date": "2026-12-07",
+     "pct": 4.01
+    }
+   ]
   },
   {
    "id": "AVGO",
@@ -3232,11 +3292,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": 1.55,
-   "week_so_far": null,
+   "last_week": -4.31,
+   "week_so_far": -2.16,
    "headline": "Federal Funds Rate \u00b7 Wed",
    "oneliner": "Market fear eased: VIX down 2.1 to 21.7",
-   "story": "Broadcom moved +1.5% last week. Market fear eased: VIX down 2.1 to 21.7. Calmer markets bring buyers back to risk. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Broadcom. Lower than forecast: bullish.",
+   "story": "Broadcom moved \u22124.3% last week. Market fear eased: VIX down 2.1 to 21.7. Calmer markets bring buyers back to risk. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Broadcom. Lower than forecast: bullish.",
    "drivers": [
     {
      "tag": "Fear",
@@ -3334,8 +3394,18 @@
      "outcome": null
     }
    ],
-   "notes": [],
-   "daily": []
+   "notes": [
+    {
+     "day": "Mon",
+     "text": "\u22122.16%"
+    }
+   ],
+   "daily": [
+    {
+     "date": "2026-12-07",
+     "pct": -2.16
+    }
+   ]
   },
   {
    "id": "TSLA",
@@ -3345,11 +3415,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": 2.66,
-   "week_so_far": null,
+   "last_week": -11.03,
+   "week_so_far": -10.37,
    "headline": "Federal Funds Rate \u00b7 Wed",
    "oneliner": "Market fear eased: VIX down 2.1 to 21.7",
-   "story": "Tesla moved +2.7% last week. Market fear eased: VIX down 2.1 to 21.7. Calmer markets bring buyers back to risk. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Tesla. Lower than forecast: bullish.",
+   "story": "Tesla moved \u221211.0% last week. Market fear eased: VIX down 2.1 to 21.7. Calmer markets bring buyers back to risk. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Tesla. Lower than forecast: bullish.",
    "drivers": [
     {
      "tag": "Fear",
@@ -3428,8 +3498,18 @@
      ]
     }
    ],
-   "notes": [],
-   "daily": []
+   "notes": [
+    {
+     "day": "Mon",
+     "text": "\u221210.37%"
+    }
+   ],
+   "daily": [
+    {
+     "date": "2026-12-07",
+     "pct": -10.37
+    }
+   ]
   },
   {
    "id": "BRKB",
@@ -3439,11 +3519,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": 0.2,
-   "week_so_far": null,
+   "last_week": 0.38,
+   "week_so_far": -0.97,
    "headline": "Federal Funds Rate \u00b7 Wed",
    "oneliner": "Market fear eased: VIX down 2.1 to 21.7",
-   "story": "Berkshire Hathaway moved +0.2% last week. Market fear eased: VIX down 2.1 to 21.7. Calmer markets bring buyers back to risk. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Berkshire Hathaway. Lower than forecast: bullish.",
+   "story": "Berkshire Hathaway moved +0.4% last week. Market fear eased: VIX down 2.1 to 21.7. Calmer markets bring buyers back to risk. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Berkshire Hathaway. Lower than forecast: bullish.",
    "drivers": [
     {
      "tag": "Fear",
@@ -3522,8 +3602,18 @@
      ]
     }
    ],
-   "notes": [],
-   "daily": []
+   "notes": [
+    {
+     "day": "Mon",
+     "text": "\u22120.97%"
+    }
+   ],
+   "daily": [
+    {
+     "date": "2026-12-07",
+     "pct": -0.97
+    }
+   ]
   },
   {
    "id": "JPM",
@@ -3533,11 +3623,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": -1.58,
-   "week_so_far": null,
+   "last_week": -2.33,
+   "week_so_far": -0.96,
    "headline": "Federal Funds Rate \u00b7 Wed",
    "oneliner": "Market fear eased: VIX down 2.1 to 21.7",
-   "story": "JPMorgan Chase moved \u22121.6% last week. Market fear eased: VIX down 2.1 to 21.7. Calmer markets bring buyers back to risk. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: mildly bearish for JPMorgan Chase. Lower than forecast: mildly bullish.",
+   "story": "JPMorgan Chase moved \u22122.3% last week. Market fear eased: VIX down 2.1 to 21.7. Calmer markets bring buyers back to risk. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: mildly bearish for JPMorgan Chase. Lower than forecast: mildly bullish.",
    "drivers": [
     {
      "tag": "Fear",
@@ -3616,8 +3706,18 @@
      ]
     }
    ],
-   "notes": [],
-   "daily": []
+   "notes": [
+    {
+     "day": "Mon",
+     "text": "\u22120.96%"
+    }
+   ],
+   "daily": [
+    {
+     "date": "2026-12-07",
+     "pct": -0.96
+    }
+   ]
   },
   {
    "id": "LLY",
@@ -3627,11 +3727,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": 2.28,
-   "week_so_far": null,
+   "last_week": 2.44,
+   "week_so_far": 0.3,
    "headline": "Federal Funds Rate \u00b7 Wed",
    "oneliner": "Market fear eased: VIX down 2.1 to 21.7",
-   "story": "Eli Lilly moved +2.3% last week. Market fear eased: VIX down 2.1 to 21.7. Calmer markets bring buyers back to risk. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Eli Lilly. Lower than forecast: bullish.",
+   "story": "Eli Lilly moved +2.4% last week. Market fear eased: VIX down 2.1 to 21.7. Calmer markets bring buyers back to risk. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Eli Lilly. Lower than forecast: bullish.",
    "drivers": [
     {
      "tag": "Fear",
@@ -3710,8 +3810,18 @@
      ]
     }
    ],
-   "notes": [],
-   "daily": []
+   "notes": [
+    {
+     "day": "Mon",
+     "text": "+0.30%"
+    }
+   ],
+   "daily": [
+    {
+     "date": "2026-12-07",
+     "pct": 0.3
+    }
+   ]
   },
   {
    "id": "V",
@@ -3721,11 +3831,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": 0.33,
-   "week_so_far": null,
+   "last_week": 1.11,
+   "week_so_far": 0.59,
    "headline": "Federal Funds Rate \u00b7 Wed",
    "oneliner": "Market fear eased: VIX down 2.1 to 21.7",
-   "story": "Visa moved +0.3% last week. Market fear eased: VIX down 2.1 to 21.7. Calmer markets bring buyers back to risk. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Visa. Lower than forecast: bullish.",
+   "story": "Visa moved +1.1% last week. Market fear eased: VIX down 2.1 to 21.7. Calmer markets bring buyers back to risk. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Visa. Lower than forecast: bullish.",
    "drivers": [
     {
      "tag": "Fear",
@@ -3804,8 +3914,18 @@
      ]
     }
    ],
-   "notes": [],
-   "daily": []
+   "notes": [
+    {
+     "day": "Mon",
+     "text": "+0.59%"
+    }
+   ],
+   "daily": [
+    {
+     "date": "2026-12-07",
+     "pct": 0.59
+    }
+   ]
   },
   {
    "id": "MA",
@@ -3815,11 +3935,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": 0.16,
-   "week_so_far": null,
+   "last_week": 1.63,
+   "week_so_far": 0.98,
    "headline": "Federal Funds Rate \u00b7 Wed",
    "oneliner": "Market fear eased: VIX down 2.1 to 21.7",
-   "story": "Mastercard moved +0.2% last week. Market fear eased: VIX down 2.1 to 21.7. Calmer markets bring buyers back to risk. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Mastercard. Lower than forecast: bullish.",
+   "story": "Mastercard moved +1.6% last week. Market fear eased: VIX down 2.1 to 21.7. Calmer markets bring buyers back to risk. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Mastercard. Lower than forecast: bullish.",
    "drivers": [
     {
      "tag": "Fear",
@@ -3898,8 +4018,18 @@
      ]
     }
    ],
-   "notes": [],
-   "daily": []
+   "notes": [
+    {
+     "day": "Mon",
+     "text": "+0.98%"
+    }
+   ],
+   "daily": [
+    {
+     "date": "2026-12-07",
+     "pct": 0.98
+    }
+   ]
   },
   {
    "id": "WMT",
@@ -3909,11 +4039,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": -4.78,
-   "week_so_far": null,
+   "last_week": -3.27,
+   "week_so_far": -0.78,
    "headline": "Federal Funds Rate \u00b7 Wed",
    "oneliner": "Market fear eased: VIX down 2.1 to 21.7",
-   "story": "Walmart moved \u22124.8% last week. Market fear eased: VIX down 2.1 to 21.7. Calmer markets bring buyers back to risk. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Walmart. Lower than forecast: bullish.",
+   "story": "Walmart moved \u22123.3% last week. Market fear eased: VIX down 2.1 to 21.7. Calmer markets bring buyers back to risk. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Walmart. Lower than forecast: bullish.",
    "drivers": [
     {
      "tag": "Fear",
@@ -3992,8 +4122,18 @@
      ]
     }
    ],
-   "notes": [],
-   "daily": []
+   "notes": [
+    {
+     "day": "Mon",
+     "text": "\u22120.78%"
+    }
+   ],
+   "daily": [
+    {
+     "date": "2026-12-07",
+     "pct": -0.78
+    }
+   ]
   },
   {
    "id": "ORCL",
@@ -4003,11 +4143,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": -8.97,
-   "week_so_far": null,
+   "last_week": -14.15,
+   "week_so_far": -2.78,
    "headline": "Federal Funds Rate \u00b7 Wed",
    "oneliner": "Market fear eased: VIX down 2.1 to 21.7",
-   "story": "Oracle moved \u22129.0% last week. Market fear eased: VIX down 2.1 to 21.7. Calmer markets bring buyers back to risk. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Oracle. Lower than forecast: bullish.",
+   "story": "Oracle moved \u221214.2% last week. Market fear eased: VIX down 2.1 to 21.7. Calmer markets bring buyers back to risk. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Oracle. Lower than forecast: bullish.",
    "drivers": [
     {
      "tag": "Fear",
@@ -4086,8 +4226,18 @@
      ]
     }
    ],
-   "notes": [],
-   "daily": []
+   "notes": [
+    {
+     "day": "Mon",
+     "text": "\u22122.78%"
+    }
+   ],
+   "daily": [
+    {
+     "date": "2026-12-07",
+     "pct": -2.78
+    }
+   ]
   },
   {
    "id": "NFLX",
@@ -4097,11 +4247,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": -4.84,
-   "week_so_far": null,
+   "last_week": -4.17,
+   "week_so_far": 1.78,
    "headline": "Federal Funds Rate \u00b7 Wed",
    "oneliner": "Market fear eased: VIX down 2.1 to 21.7",
-   "story": "Netflix moved \u22124.8% last week. Market fear eased: VIX down 2.1 to 21.7. Calmer markets bring buyers back to risk. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Netflix. Lower than forecast: bullish.",
+   "story": "Netflix moved \u22124.2% last week. Market fear eased: VIX down 2.1 to 21.7. Calmer markets bring buyers back to risk. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Netflix. Lower than forecast: bullish.",
    "drivers": [
     {
      "tag": "Fear",
@@ -4180,8 +4330,18 @@
      ]
     }
    ],
-   "notes": [],
-   "daily": []
+   "notes": [
+    {
+     "day": "Mon",
+     "text": "+1.78%"
+    }
+   ],
+   "daily": [
+    {
+     "date": "2026-12-07",
+     "pct": 1.78
+    }
+   ]
   },
   {
    "id": "XOM",
@@ -4191,11 +4351,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": 1.32,
-   "week_so_far": null,
+   "last_week": 0.41,
+   "week_so_far": -0.09,
    "headline": "Federal Funds Rate \u00b7 Wed",
    "oneliner": "Market fear eased: VIX down 2.1 to 21.7",
-   "story": "Exxon Mobil moved +1.3% last week. Market fear eased: VIX down 2.1 to 21.7. Calmer markets bring buyers back to risk. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: mildly bearish for Exxon Mobil. Lower than forecast: mildly bullish.",
+   "story": "Exxon Mobil moved +0.4% last week. Market fear eased: VIX down 2.1 to 21.7. Calmer markets bring buyers back to risk. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: mildly bearish for Exxon Mobil. Lower than forecast: mildly bullish.",
    "drivers": [
     {
      "tag": "Fear",
@@ -4265,8 +4425,18 @@
      ]
     }
    ],
-   "notes": [],
-   "daily": []
+   "notes": [
+    {
+     "day": "Mon",
+     "text": "\u22120.09%"
+    }
+   ],
+   "daily": [
+    {
+     "date": "2026-12-07",
+     "pct": -0.09
+    }
+   ]
   },
   {
    "id": "COST",
@@ -4276,11 +4446,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": 0.66,
-   "week_so_far": null,
+   "last_week": 1.58,
+   "week_so_far": -0.74,
    "headline": "Costco Wholesale Corporation earnings \u00b7 Thu",
    "oneliner": "Market fear eased: VIX down 2.1 to 21.7",
-   "story": "Costco moved +0.7% last week. Market fear eased: VIX down 2.1 to 21.7. Calmer markets bring buyers back to risk. The big one this week is Costco Wholesale Corporation earnings on Thu (forecast EPS $4.90). Beats expectations: bullish for Costco. Misses or guides lower: bearish.",
+   "story": "Costco moved +1.6% last week. Market fear eased: VIX down 2.1 to 21.7. Calmer markets bring buyers back to risk. The big one this week is Costco Wholesale Corporation earnings on Thu (forecast EPS $4.90). Beats expectations: bullish for Costco. Misses or guides lower: bearish.",
    "drivers": [
     {
      "tag": "Fear",
@@ -4378,8 +4548,18 @@
      ]
     }
    ],
-   "notes": [],
-   "daily": []
+   "notes": [
+    {
+     "day": "Mon",
+     "text": "\u22120.74%"
+    }
+   ],
+   "daily": [
+    {
+     "date": "2026-12-07",
+     "pct": -0.74
+    }
+   ]
   },
   {
    "id": "AMD",
@@ -4389,11 +4569,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": 6.27,
-   "week_so_far": null,
+   "last_week": 0.23,
+   "week_so_far": -4.96,
    "headline": "Federal Funds Rate \u00b7 Wed",
    "oneliner": "Market fear eased: VIX down 2.1 to 21.7",
-   "story": "AMD moved +6.3% last week. Market fear eased: VIX down 2.1 to 21.7. Calmer markets bring buyers back to risk. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for AMD. Lower than forecast: bullish.",
+   "story": "AMD moved +0.2% last week. Market fear eased: VIX down 2.1 to 21.7. Calmer markets bring buyers back to risk. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for AMD. Lower than forecast: bullish.",
    "drivers": [
     {
      "tag": "Fear",
@@ -4472,8 +4652,18 @@
      ]
     }
    ],
-   "notes": [],
-   "daily": []
+   "notes": [
+    {
+     "day": "Mon",
+     "text": "\u22124.96%"
+    }
+   ],
+   "daily": [
+    {
+     "date": "2026-12-07",
+     "pct": -4.96
+    }
+   ]
   },
   {
    "id": "PLTR",
@@ -4483,11 +4673,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": 3.34,
-   "week_so_far": null,
+   "last_week": 5.45,
+   "week_so_far": -0.2,
    "headline": "Federal Funds Rate \u00b7 Wed",
    "oneliner": "Market fear eased: VIX down 2.1 to 21.7",
-   "story": "Palantir moved +3.3% last week. Market fear eased: VIX down 2.1 to 21.7. Calmer markets bring buyers back to risk. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Palantir. Lower than forecast: bullish.",
+   "story": "Palantir moved +5.5% last week. Market fear eased: VIX down 2.1 to 21.7. Calmer markets bring buyers back to risk. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Palantir. Lower than forecast: bullish.",
    "drivers": [
     {
      "tag": "Fear",
@@ -4566,8 +4756,18 @@
      ]
     }
    ],
-   "notes": [],
-   "daily": []
+   "notes": [
+    {
+     "day": "Mon",
+     "text": "\u22120.20%"
+    }
+   ],
+   "daily": [
+    {
+     "date": "2026-12-07",
+     "pct": -0.2
+    }
+   ]
   }
  ]
 }
