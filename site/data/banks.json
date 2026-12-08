@@ -1,5 +1,5 @@
 {
- "updated": "Tue Dec 8, 2:18 AM WAT",
+ "updated": "Tue Dec 8, 12:12 PM WAT",
  "banks": [
   {
    "ccy": "USD",
@@ -90,14 +90,14 @@
    "rate": 4.85,
    "shown": "4.85%",
    "last_change": null,
-   "last_decision": "2026-11-03",
+   "last_decision": "2026-12-08",
    "next": {
-    "date": "2026-12-08",
-    "time": "2026-12-08T04:30:00+01:00",
+    "date": "2027-02-09",
+    "time": "2027-02-09T04:30:00+01:00",
     "clock": "4:30 AM",
     "approx": false,
-    "days": 0,
-    "forecast": "4.85%"
+    "days": 63,
+    "forecast": ""
    }
   },
   {
