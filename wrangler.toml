@@ -1,8 +1,12 @@
-name = "bias-desk"
+name = "biasdesk"
 pages_build_output_dir = "site"
 compatibility_date = "2026-11-01"
+
+[vars]
+SITE_URL = "https://agentboo.app"
+VAPID_PUBLIC_KEY = "BKkcjphNZ8xpxml9Hw_I54vPUH0DtBJMfV0kIu73gNYFRADcZW1v3PH54-fitGV6KsaKTaGuPWwhT9-S7hxtnDk"
 
 [[d1_databases]]
 binding = "DB"
 database_name = "bias-desk"
-database_id = "PASTE_D1_DATABASE_ID"
+database_id = "3a2f28da-eb5f-456e-b0c0-e9dfc61a9857"

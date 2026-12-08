@@ -1,7 +1,7 @@
 # Bias Desk: deploy to agentboo.app (all free)
 
 ## What's in here
-- `site/`: the website (plain HTML/CSS/JS) plus `site/functions/api/*` (sign-ups, visit tracking, stats, CSV export)
+- `site/`: the website (plain HTML/CSS/JS) plus `functions/api/*` (sign-ups, visit tracking, stats, CSV export)
 - `site/data/`: `week.json` and `recap.json`, rebuilt automatically
 - `engine/`: Python that builds the data (Forex Factory calendar, FRED, Nasdaq earnings, Yahoo prices)
 - `.github/workflows/update.yml`: runs the engine every Sunday at 7pm WAT, after each US close, and Friday night for the recap, then sends the Sunday email
