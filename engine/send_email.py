@@ -4,7 +4,7 @@ Env: BREVO_API_KEY, BREVO_LIST_ID, SENDER_EMAIL (verified in Brevo), SITE_URL.""
 import json, os, urllib.request, html
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 w = json.load(open(os.path.join(ROOT, 'site', 'data', 'week.json')))
-SITE = os.environ.get('SITE_URL', 'https://news.agentboo.app').rstrip('/')
+SITE = os.environ.get('SITE_URL', 'https://agentboo.app').rstrip('/')
 E = html.escape
 def color(e): return '#0E8A4F' if 'ull' in e else '#D12F2A' if 'ear' in e else '#545B68'
 picks = ['US100', 'XAUUSD', 'EURUSD', 'BTC', 'USOIL']

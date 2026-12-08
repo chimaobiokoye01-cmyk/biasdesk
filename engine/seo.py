@@ -7,7 +7,7 @@ from zoneinfo import ZoneInfo
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 SITE_DIR = os.path.join(ROOT, 'site')
-URL = os.environ.get('SITE_URL', 'https://news.agentboo.app').rstrip('/')
+URL = os.environ.get('SITE_URL', 'https://agentboo.app').rstrip('/')
 NOW = dt.datetime.now(ZoneInfo('Africa/Lagos'))
 E = lambda s: html.escape(str(s or ''), quote=True)
 CC = {'USD': 'US', 'EUR': 'Euro area', 'GBP': 'UK', 'JPY': 'Japan', 'AUD': 'Australia', 'CAD': 'Canada', 'CHF': 'Switzerland', 'NZD': 'New Zealand', 'CNY': 'China'}

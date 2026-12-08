@@ -9,7 +9,7 @@ ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 WAT = ZoneInfo('Africa/Lagos')
 NOW = dt.datetime.now(WAT)
 DRY = '--dry' in sys.argv
-SITE = os.environ.get('SITE_URL', 'https://news.agentboo.app').rstrip('/')
+SITE = os.environ.get('SITE_URL', 'https://agentboo.app').rstrip('/')
 CC = {'USD': 'US', 'EUR': 'Euro', 'GBP': 'UK', 'JPY': 'Japan', 'AUD': 'Australia', 'CAD': 'Canada', 'CHF': 'Swiss', 'NZD': 'NZ', 'CNY': 'China'}
 PRE_WINDOW = dt.timedelta(minutes=50)
 RESULT_WINDOW = dt.timedelta(hours=8)

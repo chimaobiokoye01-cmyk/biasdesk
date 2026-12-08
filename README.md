@@ -1,4 +1,4 @@
-# Bias Desk: deploy to news.agentboo.app (all free)
+# Bias Desk: deploy to agentboo.app (all free)
 
 ## What's in here
 - `site/`: the website (plain HTML/CSS/JS) plus `site/functions/api/*` (sign-ups, visit tracking, stats, CSV export)
@@ -10,7 +10,7 @@
 ## 1. GitHub (5 min)
 1. Create a new **private** repo, e.g. `bias-desk`, and upload everything in this folder.
 2. Repo → Settings → Secrets and variables → Actions:
-   - Variables: `SITE_URL` = `https://news.agentboo.app`, `BREVO_LIST_ID`, `SENDER_EMAIL`
+   - Variables: `SITE_URL` = `https://agentboo.app`, `BREVO_LIST_ID`, `SENDER_EMAIL`
    - Secrets: `BREVO_API_KEY`, and optional `GEMINI_API_KEY` (free key at aistudio.google.com, it polishes wording)
 3. Actions tab → "Update Bias Desk" → Run workflow once to test.
 
@@ -20,7 +20,7 @@
 3. Storage & Databases → D1 → Create `bias-desk` → Console → paste `schema.sql` → Execute.
 4. Pages project → Settings → Bindings → add D1, name `DB`, database `bias-desk`.
 5. Settings → Variables and secrets → add `ADMIN_KEY` (any long password), plus `BREVO_API_KEY` and `BREVO_LIST_ID` so sign-ups go straight into Brevo.
-6. Custom domains → add `news.agentboo.app`. Cloudflare shows a CNAME record. Add it where agentboo.app's DNS lives (automatic if it's already on Cloudflare).
+6. Custom domains → add `agentboo.app`. Cloudflare shows a CNAME record. Add it where agentboo.app's DNS lives (automatic if it's already on Cloudflare).
 7. Analytics → Web Analytics → enable for the site (free page views and countries).
 
 ## 3. Brevo (5 min)
@@ -30,11 +30,11 @@
 
 ## Tracking where visitors come from
 Add `?src=` to every link you post:
-- TikTok bio: `https://news.agentboo.app/?src=tiktok`
+- TikTok bio: `https://agentboo.app/?src=tiktok`
 - X: `?src=x` · Telegram: `?src=telegram` · WhatsApp: `?src=whatsapp` · YouTube: `?src=yt`
 - The Sunday email and share links tag themselves (`src=email`, `src=share`).
 
-See it at `https://news.agentboo.app/#/admin` and enter your ADMIN_KEY: visits and sign-ups by source, top referrers, and a CSV download of emails.
+See it at `https://agentboo.app/#/admin` and enter your ADMIN_KEY: visits and sign-ups by source, top referrers, and a CSV download of emails.
 
 ## Results after a release (automatic)
 Every 20 minutes on weekdays the site checks for new results by itself:
