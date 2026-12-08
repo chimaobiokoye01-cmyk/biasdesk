@@ -229,10 +229,14 @@ def main(recap=False, pending_only=False):
     markets = []
     for m in MARKETS:
         rows = safe(lambda m=m: yahoo(m['yahoo']), [])
-        if not rows and m.get('ticker'):
-            rows = safe(lambda m=m: nasdaq_prices(m['ticker']), [])
+        if m.get('ticker'):   # use whichever source has the newer close
+            nz = safe(lambda m=m: nasdaq_prices(m['ticker']), [])
+            if nz and (not rows or nz[-1][0] > rows[-1][0]):
+                rows = nz
         if not rows and m.get('fred'):
             rows = safe(lambda m=m: fred(m['fred'], start), [])
+        if not rows or rows[-1][0] < days[0]:
+            print('  ! stale prices for', m['id'], '- last', rows[-1][0] if rows else 'none')
         lw = change(rows) if rows else None
         daily = []
         for i in range(1, len(rows)):
