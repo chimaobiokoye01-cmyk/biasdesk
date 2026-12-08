@@ -1,0 +1,26 @@
+/* Static pages for search engines. Same look as the app, written for reading. */
+body.static{padding-bottom:48px}
+.art{max-width:720px}
+.art h1{font-size:36px;line-height:1.1;font-weight:800;letter-spacing:-.035em;color:var(--navy);margin:26px 0 12px}
+.art h2{font-size:21px;font-weight:700;letter-spacing:-.02em;color:var(--navy);margin:28px 0 10px}
+.art p,.art li{font-family:var(--read);font-size:18px;line-height:1.6;color:var(--ink)}
+.art ul,.art ol{padding-left:22px;margin:6px 0 10px}
+.art a{color:var(--navy);text-decoration:underline;text-underline-offset:3px}
+.lede2{font-size:20px!important;margin-bottom:6px}
+.crumb{font-family:var(--ui)!important;font-size:14px!important;color:var(--slate)!important;margin-top:18px}
+.tbl{width:100%;border-collapse:collapse;background:#fff;border-radius:16px;overflow:hidden;font-size:14.5px;margin:6px 0 14px}
+.tbl th{font-size:12.5px;color:var(--mute);font-weight:600;text-align:left;padding:10px 12px;background:var(--soft)}
+.tbl td{padding:11px 12px;border-top:1px solid var(--rule);vertical-align:top}
+.tbl small{display:block;color:var(--slate);margin-top:2px}
+.tbl em{font-style:normal;font-size:11.5px;font-weight:700;color:var(--dn);margin-left:6px}
+.cta{display:inline-block;background:var(--navy);color:#fff!important;text-decoration:none!important;font-family:var(--ui);font-weight:700;font-size:16px;padding:13px 18px;border-radius:12px;margin-top:10px}
+.more-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:34px;padding-top:18px;border-top:1px solid var(--rule)}
+.more-links a{font-family:var(--ui);font-size:14.5px;font-weight:600;background:#fff;padding:8px 12px;border-radius:10px;text-decoration:none!important}
+.chips2{display:flex;flex-wrap:wrap;gap:8px}
+.chips2 a{font-family:var(--ui);font-size:15px;font-weight:600;background:#fff;padding:7px 11px;border-radius:9px;text-decoration:none!important}
+.gl2{list-style:none;padding:0!important}
+.gl2 li{padding:10px 0;border-top:1px solid var(--rule)}
+.ce2{background:#fff;border-radius:16px;padding:4px 18px 10px;margin:12px 0}
+.faq{background:#fff;border-radius:12px;padding:12px 14px;margin:8px 0}
+.faq summary{font-weight:700;cursor:pointer;font-family:var(--ui)}
+@media (max-width:600px){.tbl{display:block;overflow-x:auto}.art h1{font-size:30px}}

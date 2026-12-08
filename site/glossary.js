@@ -1,0 +1,40 @@
+// Glossary: every word the site uses, in plain English. g = group, t = meaning, ex = example, mv = what it moves.
+window.GLOSSARY = [
+  {k:'Fed', g:'Central banks', t:'The US central bank. It sets US interest rates.', ex:'Every Fed decision moves the dollar, gold, US indices and crypto.', mv:['USD','Gold','US100','BTC']},
+  {k:'FOMC', g:'Central banks', t:'The Fed committee that votes on US rates, eight times a year.', ex:'The decision lands first. The press conference 30 minutes later can move price even more.', mv:['USD','Gold','US100']},
+  {k:'Rate hike', g:'Central banks', t:'The central bank raises interest rates to cool inflation.', ex:'Borrowing gets dearer, so the currency usually rises and stocks often fall.', mv:['Currency ▲','Stocks ▼']},
+  {k:'Rate cut', g:'Central banks', t:'The central bank lowers interest rates to support the economy.', ex:'Cheaper money tends to help stocks, gold and crypto, and weaken the currency.', mv:['Currency ▼','Stocks ▲','Gold ▲']},
+  {k:'Hawkish', g:'Central banks', t:'Tough on inflation: rates stay high or go higher.', ex:'A hawkish Fed usually lifts the dollar and weighs on gold.', mv:['USD ▲','Gold ▼']},
+  {k:'Dovish', g:'Central banks', t:'Open to easier policy: cuts or a pause.', ex:'A dovish surprise often sets off a relief rally in stocks.', mv:['USD ▼','US100 ▲']},
+  {k:'Basis point', g:'Central banks', t:'One hundredth of a percent. 25 basis points is 0.25%.', ex:'"The Fed cut by 25 basis points" means rates went down 0.25%.'},
+  {k:'CPI', g:'Economic data', t:'Consumer Price Index: how fast everyday prices are rising.', ex:'Hot CPI means rates may stay high, which usually hurts tech and helps the dollar.', mv:['USD','Gold','US100']},
+  {k:'Core CPI', g:'Economic data', t:'CPI without food and energy, which jump around. The one central banks watch.', ex:'If core CPI stays sticky, rate cuts get pushed further away.', mv:['USD','Gold','US100']},
+  {k:'Inflation', g:'Economic data', t:'Prices rising over time. Too much of it and central banks raise rates.'},
+  {k:'NFP', g:'Economic data', t:'Non-Farm Payrolls: jobs the US added last month. Out on the first Friday.', ex:'Strong jobs mean the economy is running hot, so rates stay high.', mv:['USD','Gold','US100']},
+  {k:'GDP', g:'Economic data', t:'The total output of an economy. Shows whether it is growing or shrinking.'},
+  {k:'PMI', g:'Economic data', t:'A survey of business managers. Above 50 means growing, below 50 shrinking.'},
+  {k:'Forecast', g:'Economic data', t:'What economists expect a number to be. Price moves on the gap between this and the actual.', ex:'A good number that misses the forecast can still be read as bad news.'},
+  {k:'Bond yield', g:'Markets', t:'The interest a government pays to borrow.', ex:'Rising yields pull money away from stocks and gold, and into the dollar.', mv:['USD ▲','Gold ▼','US100 ▼']},
+  {k:'US 10-year yield', g:'Markets', t:'The rate on 10-year US government debt. The world’s benchmark borrowing cost.', ex:'When it climbs fast, growth stocks like Nvidia usually feel it first.', mv:['US100','Gold','USD']},
+  {k:'Dollar index', g:'Markets', t:'The US dollar measured against six major currencies, mostly the euro.', ex:'A strong dollar index usually means weaker gold, EUR/USD and GBP/USD.', mv:['EUR/USD','GBP/USD','Gold']},
+  {k:'Growth stocks', g:'Markets', t:'Companies valued on future profits, mostly tech.', ex:'Higher rates make those future profits worth less today, so these fall hardest.', mv:['US100','NVDA']},
+  {k:'Earnings', g:'Markets', t:'A company’s quarterly results: profit, revenue and what it expects next.', ex:'Nvidia’s earnings can move the whole Nasdaq because it is so big.', mv:['Stock','US100']},
+  {k:'Guidance', g:'Markets', t:'What a company says it expects next quarter. Often matters more than the results.', ex:'Beat on profit but cut guidance? The stock can still fall.'},
+  {k:'VIX', g:'Mood', t:'The fear index: how big a swing traders expect in US stocks.', ex:'Calm under about 20, nervous above 20, panic above 30.', mv:['US100','JPY','Gold']},
+  {k:'Risk-on', g:'Mood', t:'Traders feel brave and buy riskier things.', ex:'Stocks, crypto, AUD and NZD usually rise.', mv:['US100 ▲','BTC ▲','AUD ▲']},
+  {k:'Risk-off', g:'Mood', t:'Traders get scared and run to safety.', ex:'The dollar, yen, franc and gold usually rise.', mv:['JPY ▲','Gold ▲','US100 ▼']},
+  {k:'Safe haven', g:'Mood', t:'Something people buy when scared: gold, yen, Swiss franc, US government bonds.'},
+];
+
+// Cause and effect: one trigger, the steps it sets off, and where it usually ends up.
+window.LESSONS = [
+  {if:'US inflation comes in hot', steps:['Fed is likely to keep rates high','US bond yields rise','Future profits are worth less today'], then:'US100', dir:-1},
+  {if:'US data beats forecasts', steps:['Yields and the dollar rise','Gold now costs more for everyone else','Gold pays no interest, so holding it looks worse'], then:'Gold', dir:-1},
+  {if:'A sudden scare hits the market', steps:['The fear index (VIX) jumps','Traders cut risky positions','Money runs to safe havens like the yen'], then:'USD/JPY', dir:-1},
+  {if:'The Fed cuts rates', steps:['Cash and bonds pay less','Money looks for better returns','Risky assets get bought'], then:'Bitcoin', dir:1},
+  {if:'Oil prices rally', steps:['Canada earns more from oil exports','Demand for the Canadian dollar rises'], then:'USD/CAD', dir:-1},
+  {if:'The ECB sounds hawkish', steps:['Euro rates look set to stay high','Money flows into the euro'], then:'EUR/USD', dir:1},
+  {if:'Nvidia beats and raises guidance', steps:['Nvidia jumps','It is one of the biggest stocks in the index','The index is pulled up with it'], then:'US100', dir:1},
+  {if:'China’s economy slows', steps:['China buys less iron ore and coal','Australia sells less to its biggest customer'], then:'AUD/USD', dir:-1},
+  {if:'US jobs report comes in weak', steps:['Rate cuts look closer','Yields and the dollar fall','Holding gold gets cheaper'], then:'Gold', dir:1},
+];

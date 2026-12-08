@@ -1,0 +1,57 @@
+{
+ "USD": {
+  "rate": 4.0,
+  "last_decision": "2026-10-28",
+  "last_change": null
+ },
+ "EUR": {
+  "rate": 2.5,
+  "last_decision": "2026-10-29",
+  "last_change": {
+   "date": "2026-09-10",
+   "bps": 25
+  }
+ },
+ "GBP": {
+  "rate": 4.0,
+  "last_decision": "2026-11-05",
+  "last_change": {
+   "date": "2026-11-05",
+   "bps": 25
+  }
+ },
+ "JPY": {
+  "rate": 1.25,
+  "last_decision": "2026-10-30",
+  "last_change": {
+   "date": "2026-09-18",
+   "bps": 25
+  }
+ },
+ "AUD": {
+  "rate": 4.85,
+  "last_decision": "2026-11-03",
+  "last_change": null
+ },
+ "CAD": {
+  "rate": 2.5,
+  "last_decision": "2026-10-28",
+  "last_change": {
+   "date": "2026-10-28",
+   "bps": 25
+  }
+ },
+ "CHF": {
+  "rate": 0.0,
+  "last_decision": "2026-09-24",
+  "last_change": {
+   "date": "2025-06-19",
+   "bps": -25
+  }
+ },
+ "NZD": {
+  "rate": 2.75,
+  "last_decision": "2026-10-28",
+  "last_change": null
+ }
+}

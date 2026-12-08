@@ -1,0 +1,4755 @@
+{
+ "currencies": [
+  {
+   "code": "USD",
+   "name": "US dollar",
+   "country": "United States",
+   "move": -0.17,
+   "vs": "vs major currencies",
+   "headline": "Federal Funds Rate, Wed",
+   "events": 9
+  },
+  {
+   "code": "EUR",
+   "name": "Euro",
+   "country": "Euro area",
+   "move": 0.61,
+   "vs": "vs US dollar",
+   "headline": "No big releases left this week",
+   "events": 2
+  },
+  {
+   "code": "GBP",
+   "name": "British pound",
+   "country": "United Kingdom",
+   "move": 0.26,
+   "vs": "vs US dollar",
+   "headline": "GDP m/m, Fri",
+   "events": 2
+  },
+  {
+   "code": "JPY",
+   "name": "Japanese yen",
+   "country": "Japan",
+   "move": 0.45,
+   "vs": "vs US dollar",
+   "headline": "No big releases this week",
+   "events": 0
+  },
+  {
+   "code": "AUD",
+   "name": "Australian dollar",
+   "country": "Australia",
+   "move": -0.62,
+   "vs": "vs US dollar",
+   "headline": "Cash Rate, Tue",
+   "events": 3
+  },
+  {
+   "code": "CAD",
+   "name": "Canadian dollar",
+   "country": "Canada",
+   "move": null,
+   "vs": "vs US dollar",
+   "headline": "Overnight Rate, Wed",
+   "events": 3
+  },
+  {
+   "code": "CHF",
+   "name": "Swiss franc",
+   "country": "Switzerland",
+   "move": 0.11,
+   "vs": "vs US dollar",
+   "headline": "SNB Policy Rate, Thu",
+   "events": 3
+  },
+  {
+   "code": "NZD",
+   "name": "New Zealand dollar",
+   "country": "New Zealand",
+   "move": 0.22,
+   "vs": "vs US dollar",
+   "headline": "Official Cash Rate, Wed",
+   "events": 4
+  }
+ ],
+ "calendar": [
+  {
+   "key": "GBP|BOE Gov Bailey Speaks|2026-12-07",
+   "title": "BOE Gov Bailey Speaks",
+   "country": "GBP",
+   "impact": "Medium",
+   "date": "2026-12-07",
+   "day": "Mon",
+   "clock": "10:15 AM",
+   "time": "2026-12-07T10:15:00+01:00",
+   "forecast": "",
+   "previous": "",
+   "actual": "",
+   "moves": []
+  },
+  {
+   "key": "EUR|ECB President-Designate Hernandez de Cos Speaks|2026-12-07",
+   "title": "ECB President-Designate Hernandez de Cos Speaks",
+   "country": "EUR",
+   "impact": "High",
+   "date": "2026-12-07",
+   "day": "Mon",
+   "clock": "2:30 PM",
+   "time": "2026-12-07T14:30:00+01:00",
+   "forecast": "",
+   "previous": "",
+   "actual": "",
+   "moves": [
+    "GER40",
+    "EURUSD"
+   ]
+  },
+  {
+   "key": "AUD|Cash Rate|2026-12-08",
+   "title": "Cash Rate",
+   "country": "AUD",
+   "impact": "High",
+   "date": "2026-12-08",
+   "day": "Tue",
+   "clock": "4:30 AM",
+   "time": "2026-12-08T04:30:00+01:00",
+   "forecast": "4.85%",
+   "previous": "4.85%",
+   "actual": "",
+   "moves": [
+    "AUDUSD"
+   ]
+  },
+  {
+   "key": "AUD|RBA Rate Statement|2026-12-08",
+   "title": "RBA Rate Statement",
+   "country": "AUD",
+   "impact": "High",
+   "date": "2026-12-08",
+   "day": "Tue",
+   "clock": "4:30 AM",
+   "time": "2026-12-08T04:30:00+01:00",
+   "forecast": "",
+   "previous": "",
+   "actual": "",
+   "moves": []
+  },
+  {
+   "key": "AUD|RBA Press Conference|2026-12-08",
+   "title": "RBA Press Conference",
+   "country": "AUD",
+   "impact": "High",
+   "date": "2026-12-08",
+   "day": "Tue",
+   "clock": "5:30 AM",
+   "time": "2026-12-08T05:30:00+01:00",
+   "forecast": "",
+   "previous": "",
+   "actual": "",
+   "moves": []
+  },
+  {
+   "key": "NZD|Official Cash Rate|2026-12-09",
+   "title": "Official Cash Rate",
+   "country": "NZD",
+   "impact": "High",
+   "date": "2026-12-09",
+   "day": "Wed",
+   "clock": "2:00 AM",
+   "time": "2026-12-09T02:00:00+01:00",
+   "forecast": "3.00%",
+   "previous": "2.75%",
+   "actual": "",
+   "moves": [
+    "NZDUSD"
+   ]
+  },
+  {
+   "key": "NZD|RBNZ Monetary Policy Statement|2026-12-09",
+   "title": "RBNZ Monetary Policy Statement",
+   "country": "NZD",
+   "impact": "High",
+   "date": "2026-12-09",
+   "day": "Wed",
+   "clock": "2:00 AM",
+   "time": "2026-12-09T02:00:00+01:00",
+   "forecast": "",
+   "previous": "",
+   "actual": "",
+   "moves": []
+  },
+  {
+   "key": "NZD|RBNZ Rate Statement|2026-12-09",
+   "title": "RBNZ Rate Statement",
+   "country": "NZD",
+   "impact": "High",
+   "date": "2026-12-09",
+   "day": "Wed",
+   "clock": "2:00 AM",
+   "time": "2026-12-09T02:00:00+01:00",
+   "forecast": "",
+   "previous": "",
+   "actual": "",
+   "moves": []
+  },
+  {
+   "key": "NZD|RBNZ Press Conference|2026-12-09",
+   "title": "RBNZ Press Conference",
+   "country": "NZD",
+   "impact": "High",
+   "date": "2026-12-09",
+   "day": "Wed",
+   "clock": "3:00 AM",
+   "time": "2026-12-09T03:00:00+01:00",
+   "forecast": "",
+   "previous": "",
+   "actual": "",
+   "moves": []
+  },
+  {
+   "key": "EUR|ECB President Lagarde Speaks|2026-12-09",
+   "title": "ECB President Lagarde Speaks",
+   "country": "EUR",
+   "impact": "Medium",
+   "date": "2026-12-09",
+   "day": "Wed",
+   "clock": "10:10 AM",
+   "time": "2026-12-09T10:10:00+01:00",
+   "forecast": "",
+   "previous": "",
+   "actual": "",
+   "moves": []
+  },
+  {
+   "key": "CAD|BOC Rate Statement|2026-12-09",
+   "title": "BOC Rate Statement",
+   "country": "CAD",
+   "impact": "High",
+   "date": "2026-12-09",
+   "day": "Wed",
+   "clock": "3:45 PM",
+   "time": "2026-12-09T15:45:00+01:00",
+   "forecast": "",
+   "previous": "",
+   "actual": "",
+   "moves": []
+  },
+  {
+   "key": "CAD|Overnight Rate|2026-12-09",
+   "title": "Overnight Rate",
+   "country": "CAD",
+   "impact": "High",
+   "date": "2026-12-09",
+   "day": "Wed",
+   "clock": "3:45 PM",
+   "time": "2026-12-09T15:45:00+01:00",
+   "forecast": "2.75%",
+   "previous": "2.50%",
+   "actual": "",
+   "moves": [
+    "USDCAD"
+   ]
+  },
+  {
+   "key": "CAD|BOC Press Conference|2026-12-09",
+   "title": "BOC Press Conference",
+   "country": "CAD",
+   "impact": "High",
+   "date": "2026-12-09",
+   "day": "Wed",
+   "clock": "4:30 PM",
+   "time": "2026-12-09T16:30:00+01:00",
+   "forecast": "",
+   "previous": "",
+   "actual": "",
+   "moves": []
+  },
+  {
+   "key": "USD|Federal Funds Rate|2026-12-09",
+   "title": "Federal Funds Rate",
+   "country": "USD",
+   "impact": "High",
+   "date": "2026-12-09",
+   "day": "Wed",
+   "clock": "8:00 PM",
+   "time": "2026-12-09T20:00:00+01:00",
+   "forecast": "4.25%",
+   "previous": "4.00%",
+   "actual": "",
+   "moves": [
+    "US100",
+    "US500",
+    "US30",
+    "GER40",
+    "EURUSD",
+    "GBPUSD",
+    "USDJPY",
+    "AUDUSD",
+    "USDCAD",
+    "USDCHF",
+    "NZDUSD",
+    "XAUUSD",
+    "XAGUSD",
+    "USOIL",
+    "BTC",
+    "ETH",
+    "NVDA",
+    "AAPL",
+    "MSFT",
+    "AMZN",
+    "GOOGL",
+    "META",
+    "AVGO",
+    "TSLA",
+    "BRKB",
+    "JPM",
+    "LLY",
+    "V",
+    "MA",
+    "WMT",
+    "ORCL",
+    "NFLX",
+    "XOM",
+    "COST",
+    "AMD",
+    "PLTR"
+   ]
+  },
+  {
+   "key": "USD|FOMC Economic Projections|2026-12-09",
+   "title": "FOMC Economic Projections",
+   "country": "USD",
+   "impact": "High",
+   "date": "2026-12-09",
+   "day": "Wed",
+   "clock": "8:00 PM",
+   "time": "2026-12-09T20:00:00+01:00",
+   "forecast": "",
+   "previous": "",
+   "actual": "",
+   "moves": []
+  },
+  {
+   "key": "USD|FOMC Statement|2026-12-09",
+   "title": "FOMC Statement",
+   "country": "USD",
+   "impact": "High",
+   "date": "2026-12-09",
+   "day": "Wed",
+   "clock": "8:00 PM",
+   "time": "2026-12-09T20:00:00+01:00",
+   "forecast": "",
+   "previous": "",
+   "actual": "",
+   "moves": []
+  },
+  {
+   "key": "USD|FOMC Press Conference|2026-12-09",
+   "title": "FOMC Press Conference",
+   "country": "USD",
+   "impact": "High",
+   "date": "2026-12-09",
+   "day": "Wed",
+   "clock": "8:30 PM",
+   "time": "2026-12-09T20:30:00+01:00",
+   "forecast": "",
+   "previous": "",
+   "actual": "",
+   "moves": []
+  },
+  {
+   "key": "CHF|SNB Monetary Policy Assessment|2026-12-10",
+   "title": "SNB Monetary Policy Assessment",
+   "country": "CHF",
+   "impact": "High",
+   "date": "2026-12-10",
+   "day": "Thu",
+   "clock": "9:30 AM",
+   "time": "2026-12-10T09:30:00+01:00",
+   "forecast": "",
+   "previous": "",
+   "actual": "",
+   "moves": []
+  },
+  {
+   "key": "CHF|SNB Policy Rate|2026-12-10",
+   "title": "SNB Policy Rate",
+   "country": "CHF",
+   "impact": "High",
+   "date": "2026-12-10",
+   "day": "Thu",
+   "clock": "9:30 AM",
+   "time": "2026-12-10T09:30:00+01:00",
+   "forecast": "0.00%",
+   "previous": "0.00%",
+   "actual": "",
+   "moves": [
+    "USDCHF"
+   ]
+  },
+  {
+   "key": "CHF|SNB Press Conference|2026-12-10",
+   "title": "SNB Press Conference",
+   "country": "CHF",
+   "impact": "High",
+   "date": "2026-12-10",
+   "day": "Thu",
+   "clock": "10:00 AM",
+   "time": "2026-12-10T10:00:00+01:00",
+   "forecast": "",
+   "previous": "",
+   "actual": "",
+   "moves": []
+  },
+  {
+   "key": "USD|Core CPI m/m|2026-12-10",
+   "title": "Core CPI m/m",
+   "country": "USD",
+   "impact": "High",
+   "date": "2026-12-10",
+   "day": "Thu",
+   "clock": "2:30 PM",
+   "time": "2026-12-10T14:30:00+01:00",
+   "forecast": "0.2%",
+   "previous": "0.3%",
+   "actual": "",
+   "moves": [
+    "US100",
+    "US500",
+    "US30",
+    "GER40",
+    "EURUSD",
+    "GBPUSD",
+    "USDJPY",
+    "AUDUSD",
+    "USDCAD",
+    "USDCHF",
+    "NZDUSD",
+    "XAUUSD",
+    "XAGUSD",
+    "USOIL",
+    "BTC",
+    "ETH",
+    "NVDA",
+    "AAPL",
+    "MSFT",
+    "AMZN",
+    "GOOGL",
+    "META",
+    "AVGO",
+    "TSLA",
+    "BRKB",
+    "JPM",
+    "LLY",
+    "V",
+    "MA",
+    "WMT",
+    "ORCL",
+    "NFLX",
+    "XOM",
+    "COST",
+    "AMD",
+    "PLTR"
+   ]
+  },
+  {
+   "key": "USD|Core CPI y/y|2026-12-10",
+   "title": "Core CPI y/y",
+   "country": "USD",
+   "impact": "High",
+   "date": "2026-12-10",
+   "day": "Thu",
+   "clock": "2:30 PM",
+   "time": "2026-12-10T14:30:00+01:00",
+   "forecast": "2.9%",
+   "previous": "2.6%",
+   "actual": "",
+   "moves": []
+  },
+  {
+   "key": "USD|CPI m/m|2026-12-10",
+   "title": "CPI m/m",
+   "country": "USD",
+   "impact": "High",
+   "date": "2026-12-10",
+   "day": "Thu",
+   "clock": "2:30 PM",
+   "time": "2026-12-10T14:30:00+01:00",
+   "forecast": "-0.1%",
+   "previous": "0.4%",
+   "actual": "",
+   "moves": []
+  },
+  {
+   "key": "USD|CPI y/y|2026-12-10",
+   "title": "CPI y/y",
+   "country": "USD",
+   "impact": "High",
+   "date": "2026-12-10",
+   "day": "Thu",
+   "clock": "2:30 PM",
+   "time": "2026-12-10T14:30:00+01:00",
+   "forecast": "3.7%",
+   "previous": "3.7%",
+   "actual": "",
+   "moves": []
+  },
+  {
+   "key": "GBP|GDP m/m|2026-12-11",
+   "title": "GDP m/m",
+   "country": "GBP",
+   "impact": "High",
+   "date": "2026-12-11",
+   "day": "Fri",
+   "clock": "8:00 AM",
+   "time": "2026-12-11T08:00:00+01:00",
+   "forecast": "0.1%",
+   "previous": "0.2%",
+   "actual": "",
+   "moves": [
+    "GBPUSD"
+   ]
+  },
+  {
+   "key": "USD|FOMC Member Waller Speaks|2026-12-11",
+   "title": "FOMC Member Waller Speaks",
+   "country": "USD",
+   "impact": "Medium",
+   "date": "2026-12-11",
+   "day": "Fri",
+   "clock": "8:00 PM",
+   "time": "2026-12-11T20:00:00+01:00",
+   "forecast": "",
+   "previous": "",
+   "actual": "",
+   "moves": []
+  }
+ ],
+ "days": [
+  "2026-12-07",
+  "2026-12-08",
+  "2026-12-09",
+  "2026-12-10",
+  "2026-12-11"
+ ],
+ "week": "Dec 7 \u2013 Dec 11, 2026",
+ "monday": "2026-12-07",
+ "updated": "Tue Dec 8, 1:04 AM WAT",
+ "big_picture": {
+  "text": "Rate decisions: RBA Tue, RBNZ & BoC & Fed Wed, SNB Thu. US inflation Thu.",
+  "chips": [
+   {
+    "label": "Australia Cash Rate",
+    "when": "Tue 4:30 AM"
+   },
+   {
+    "label": "US Federal Funds Rate",
+    "when": "Wed 8:00 PM"
+   },
+   {
+    "label": "US Core CPI m/m",
+    "when": "Thu 2:30 PM"
+   }
+  ]
+ },
+ "categories": [
+  "Indices",
+  "Currencies",
+  "Commodities",
+  "Crypto",
+  "Stocks"
+ ],
+ "markets": [
+  {
+   "id": "US100",
+   "name": "US100",
+   "full": "Nasdaq 100",
+   "cat": "Indices",
+   "ccys": [
+    "USD"
+   ],
+   "last_week": -2.26,
+   "week_so_far": -1.64,
+   "headline": "Federal Funds Rate \u00b7 Wed",
+   "oneliner": "Market fear eased: VIX down 2.1 to 21.7",
+   "story": "US100 moved \u22122.3% last week. Market fear eased: VIX down 2.1 to 21.7. Calmer markets bring buyers back to risk. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for US100. Lower than forecast: bullish.",
+   "drivers": [
+    {
+     "tag": "Fear",
+     "effect": "Bullish pressure",
+     "sign": 1,
+     "title": "Market fear eased: VIX down 2.1 to 21.7",
+     "why": "Calmer markets bring buyers back to risk.",
+     "src": "FRED",
+     "w": 1.0
+    },
+    {
+     "tag": "Yields",
+     "effect": "Bearish pressure",
+     "sign": -1,
+     "title": "US 10-year yields rose 0.07 pts last week, to 5.01%",
+     "why": "Rising yields make future profits worth less, which weighs on growth stocks.",
+     "src": "FRED",
+     "w": 0.9099999999999999
+    }
+   ],
+   "events": [
+    {
+     "event": "Federal Funds Rate",
+     "country": "USD",
+     "day": "Wed",
+     "clock": "8:00 PM",
+     "time": "2026-12-09T20:00:00+01:00",
+     "forecast": "4.25%",
+     "previous": "4.00%",
+     "impact": "High",
+     "strength": 1.0,
+     "hot": {
+      "label": "higher than forecast",
+      "effect": "Bearish",
+      "why": "Raises the odds the Fed keeps rates high, which hits tech hardest."
+     },
+     "soft": {
+      "label": "lower than forecast",
+      "effect": "Bullish",
+      "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
+     },
+     "outcome": null,
+     "key": "USD|Federal Funds Rate|2026-12-09",
+     "related": [
+      "FOMC Economic Projections",
+      "FOMC Statement",
+      "FOMC Press Conference"
+     ]
+    },
+    {
+     "event": "Core CPI m/m",
+     "country": "USD",
+     "day": "Thu",
+     "clock": "2:30 PM",
+     "time": "2026-12-10T14:30:00+01:00",
+     "forecast": "0.2%",
+     "previous": "0.3%",
+     "impact": "High",
+     "strength": 1.0,
+     "hot": {
+      "label": "hotter than expected",
+      "effect": "Bearish",
+      "why": "Raises the odds the Fed keeps rates high, which hits tech hardest."
+     },
+     "soft": {
+      "label": "softer than expected",
+      "effect": "Bullish",
+      "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
+     },
+     "outcome": null,
+     "key": "USD|Core CPI m/m|2026-12-10",
+     "related": [
+      "Core CPI y/y",
+      "CPI m/m",
+      "CPI y/y"
+     ]
+    },
+    {
+     "event": "Broadcom Inc. earnings",
+     "day": "Wed",
+     "clock": "after the close",
+     "hot": {
+      "label": "beats expectations",
+      "effect": "Mildly bullish",
+      "why": "Strong results lift the stock and the index around it."
+     },
+     "soft": {
+      "label": "misses or guides lower",
+      "effect": "Mildly bearish",
+      "why": "A miss from a big name drags its sector down."
+     },
+     "strength": 0.4,
+     "time": "2026-12-09",
+     "forecast": "EPS $3.45",
+     "outcome": null
+    },
+    {
+     "event": "Adobe Inc. earnings",
+     "day": "Wed",
+     "clock": "after the close",
+     "hot": {
+      "label": "beats expectations",
+      "effect": "Mildly bullish",
+      "why": "Strong results lift the stock and the index around it."
+     },
+     "soft": {
+      "label": "misses or guides lower",
+      "effect": "Mildly bearish",
+      "why": "A miss from a big name drags its sector down."
+     },
+     "strength": 0.4,
+     "time": "2026-12-09",
+     "forecast": "EPS $5.11",
+     "outcome": null
+    },
+    {
+     "event": "Costco Wholesale Corporation earnings",
+     "day": "Thu",
+     "clock": "after the close",
+     "hot": {
+      "label": "beats expectations",
+      "effect": "Mildly bullish",
+      "why": "Strong results lift the stock and the index around it."
+     },
+     "soft": {
+      "label": "misses or guides lower",
+      "effect": "Mildly bearish",
+      "why": "A miss from a big name drags its sector down."
+     },
+     "strength": 0.4,
+     "time": "2026-12-10",
+     "forecast": "EPS $4.90",
+     "outcome": null
+    }
+   ],
+   "notes": [
+    {
+     "day": "Mon",
+     "text": "\u22121.64%"
+    }
+   ],
+   "daily": [
+    {
+     "date": "2026-12-07",
+     "pct": -1.64
+    }
+   ]
+  },
+  {
+   "id": "US500",
+   "name": "US500",
+   "full": "S&P 500",
+   "cat": "Indices",
+   "ccys": [
+    "USD"
+   ],
+   "last_week": -1.66,
+   "week_so_far": -1.02,
+   "headline": "Federal Funds Rate \u00b7 Wed",
+   "oneliner": "Market fear eased: VIX down 2.1 to 21.7",
+   "story": "US500 moved \u22121.7% last week. Market fear eased: VIX down 2.1 to 21.7. Calmer markets bring buyers back to risk. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for US500. Lower than forecast: bullish.",
+   "drivers": [
+    {
+     "tag": "Fear",
+     "effect": "Bullish pressure",
+     "sign": 1,
+     "title": "Market fear eased: VIX down 2.1 to 21.7",
+     "why": "Calmer markets bring buyers back to risk.",
+     "src": "FRED",
+     "w": 1.0
+    },
+    {
+     "tag": "Yields",
+     "effect": "Bearish pressure",
+     "sign": -1,
+     "title": "US 10-year yields rose 0.07 pts last week, to 5.01%",
+     "why": "Rising yields make future profits worth less, which weighs on growth stocks.",
+     "src": "FRED",
+     "w": 0.7
+    }
+   ],
+   "events": [
+    {
+     "event": "Federal Funds Rate",
+     "country": "USD",
+     "day": "Wed",
+     "clock": "8:00 PM",
+     "time": "2026-12-09T20:00:00+01:00",
+     "forecast": "4.25%",
+     "previous": "4.00%",
+     "impact": "High",
+     "strength": 1.0,
+     "hot": {
+      "label": "higher than forecast",
+      "effect": "Bearish",
+      "why": "Raises the odds the Fed keeps rates high, which hits stocks hardest."
+     },
+     "soft": {
+      "label": "lower than forecast",
+      "effect": "Bullish",
+      "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
+     },
+     "outcome": null,
+     "key": "USD|Federal Funds Rate|2026-12-09",
+     "related": [
+      "FOMC Economic Projections",
+      "FOMC Statement",
+      "FOMC Press Conference"
+     ]
+    },
+    {
+     "event": "Core CPI m/m",
+     "country": "USD",
+     "day": "Thu",
+     "clock": "2:30 PM",
+     "time": "2026-12-10T14:30:00+01:00",
+     "forecast": "0.2%",
+     "previous": "0.3%",
+     "impact": "High",
+     "strength": 1.0,
+     "hot": {
+      "label": "hotter than expected",
+      "effect": "Bearish",
+      "why": "Raises the odds the Fed keeps rates high, which hits stocks hardest."
+     },
+     "soft": {
+      "label": "softer than expected",
+      "effect": "Bullish",
+      "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
+     },
+     "outcome": null,
+     "key": "USD|Core CPI m/m|2026-12-10",
+     "related": [
+      "Core CPI y/y",
+      "CPI m/m",
+      "CPI y/y"
+     ]
+    },
+    {
+     "event": "Broadcom Inc. earnings",
+     "day": "Wed",
+     "clock": "after the close",
+     "hot": {
+      "label": "beats expectations",
+      "effect": "Mildly bullish",
+      "why": "Strong results lift the stock and the index around it."
+     },
+     "soft": {
+      "label": "misses or guides lower",
+      "effect": "Mildly bearish",
+      "why": "A miss from a big name drags its sector down."
+     },
+     "strength": 0.4,
+     "time": "2026-12-09",
+     "forecast": "EPS $3.45",
+     "outcome": null
+    },
+    {
+     "event": "Adobe Inc. earnings",
+     "day": "Wed",
+     "clock": "after the close",
+     "hot": {
+      "label": "beats expectations",
+      "effect": "Mildly bullish",
+      "why": "Strong results lift the stock and the index around it."
+     },
+     "soft": {
+      "label": "misses or guides lower",
+      "effect": "Mildly bearish",
+      "why": "A miss from a big name drags its sector down."
+     },
+     "strength": 0.4,
+     "time": "2026-12-09",
+     "forecast": "EPS $5.11",
+     "outcome": null
+    },
+    {
+     "event": "Costco Wholesale Corporation earnings",
+     "day": "Thu",
+     "clock": "after the close",
+     "hot": {
+      "label": "beats expectations",
+      "effect": "Mildly bullish",
+      "why": "Strong results lift the stock and the index around it."
+     },
+     "soft": {
+      "label": "misses or guides lower",
+      "effect": "Mildly bearish",
+      "why": "A miss from a big name drags its sector down."
+     },
+     "strength": 0.4,
+     "time": "2026-12-10",
+     "forecast": "EPS $4.90",
+     "outcome": null
+    }
+   ],
+   "notes": [
+    {
+     "day": "Mon",
+     "text": "\u22121.02%"
+    }
+   ],
+   "daily": [
+    {
+     "date": "2026-12-07",
+     "pct": -1.02
+    }
+   ]
+  },
+  {
+   "id": "US30",
+   "name": "US30",
+   "full": "Dow Jones",
+   "cat": "Indices",
+   "ccys": [
+    "USD"
+   ],
+   "last_week": -0.79,
+   "week_so_far": -0.67,
+   "headline": "Federal Funds Rate \u00b7 Wed",
+   "oneliner": "Market fear eased: VIX down 2.1 to 21.7",
+   "story": "US30 moved \u22120.8% last week. Market fear eased: VIX down 2.1 to 21.7. Calmer markets bring buyers back to risk. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for US30. Lower than forecast: bullish.",
+   "drivers": [
+    {
+     "tag": "Fear",
+     "effect": "Bullish pressure",
+     "sign": 1,
+     "title": "Market fear eased: VIX down 2.1 to 21.7",
+     "why": "Calmer markets bring buyers back to risk.",
+     "src": "FRED",
+     "w": 1.0
+    },
+    {
+     "tag": "Yields",
+     "effect": "Bearish pressure",
+     "sign": -1,
+     "title": "US 10-year yields rose 0.07 pts last week, to 5.01%",
+     "why": "Rising yields make future profits worth less, which weighs on growth stocks.",
+     "src": "FRED",
+     "w": 0.48999999999999994
+    }
+   ],
+   "events": [
+    {
+     "event": "Federal Funds Rate",
+     "country": "USD",
+     "day": "Wed",
+     "clock": "8:00 PM",
+     "time": "2026-12-09T20:00:00+01:00",
+     "forecast": "4.25%",
+     "previous": "4.00%",
+     "impact": "High",
+     "strength": 0.7,
+     "hot": {
+      "label": "higher than forecast",
+      "effect": "Bearish",
+      "why": "Raises the odds the Fed keeps rates high, which hits stocks hardest."
+     },
+     "soft": {
+      "label": "lower than forecast",
+      "effect": "Bullish",
+      "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
+     },
+     "outcome": null,
+     "key": "USD|Federal Funds Rate|2026-12-09",
+     "related": [
+      "FOMC Economic Projections",
+      "FOMC Statement",
+      "FOMC Press Conference"
+     ]
+    },
+    {
+     "event": "Core CPI m/m",
+     "country": "USD",
+     "day": "Thu",
+     "clock": "2:30 PM",
+     "time": "2026-12-10T14:30:00+01:00",
+     "forecast": "0.2%",
+     "previous": "0.3%",
+     "impact": "High",
+     "strength": 0.7,
+     "hot": {
+      "label": "hotter than expected",
+      "effect": "Bearish",
+      "why": "Raises the odds the Fed keeps rates high, which hits stocks hardest."
+     },
+     "soft": {
+      "label": "softer than expected",
+      "effect": "Bullish",
+      "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
+     },
+     "outcome": null,
+     "key": "USD|Core CPI m/m|2026-12-10",
+     "related": [
+      "Core CPI y/y",
+      "CPI m/m",
+      "CPI y/y"
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "day": "Mon",
+     "text": "\u22120.67%"
+    }
+   ],
+   "daily": [
+    {
+     "date": "2026-12-07",
+     "pct": -0.67
+    }
+   ]
+  },
+  {
+   "id": "GER40",
+   "name": "GER40",
+   "full": "DAX 40",
+   "cat": "Indices",
+   "ccys": [
+    "EUR"
+   ],
+   "last_week": 1.87,
+   "week_so_far": null,
+   "headline": "Federal Funds Rate \u00b7 Wed",
+   "oneliner": "Market fear eased: VIX down 2.1 to 21.7",
+   "story": "GER40 moved +1.9% last week. Market fear eased: VIX down 2.1 to 21.7. Calmer markets bring buyers back to risk. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: mildly bearish for GER40. Lower than forecast: mildly bullish.",
+   "drivers": [
+    {
+     "tag": "Fear",
+     "effect": "Bullish pressure",
+     "sign": 1,
+     "title": "Market fear eased: VIX down 2.1 to 21.7",
+     "why": "Calmer markets bring buyers back to risk.",
+     "src": "FRED",
+     "w": 1.0
+    },
+    {
+     "tag": "Yields",
+     "effect": "Bearish pressure",
+     "sign": -1,
+     "title": "US 10-year yields rose 0.07 pts last week, to 5.01%",
+     "why": "Rising yields make future profits worth less, which weighs on growth stocks.",
+     "src": "FRED",
+     "w": 0.5599999999999999
+    }
+   ],
+   "events": [
+    {
+     "event": "ECB President-Designate Hernandez de Cos Speaks",
+     "country": "EUR",
+     "day": "Mon",
+     "clock": "2:30 PM",
+     "time": "2026-12-07T14:30:00+01:00",
+     "forecast": "",
+     "previous": "",
+     "impact": "High",
+     "strength": 0.36000000000000004,
+     "hot": {
+      "label": "hawkish (tough on inflation)",
+      "effect": "Bearish",
+      "why": "Raises the odds the ECB keeps rates high, which hits stocks hardest."
+     },
+     "soft": {
+      "label": "dovish (open to easier policy)",
+      "effect": "Bullish",
+      "why": "Eases pressure on the ECB to keep rates high, which helps stocks."
+     },
+     "outcome": null,
+     "key": "EUR|ECB President-Designate Hernandez de Cos Speaks|2026-12-07"
+    },
+    {
+     "event": "Federal Funds Rate",
+     "country": "USD",
+     "day": "Wed",
+     "clock": "8:00 PM",
+     "time": "2026-12-09T20:00:00+01:00",
+     "forecast": "4.25%",
+     "previous": "4.00%",
+     "impact": "High",
+     "strength": 0.4,
+     "hot": {
+      "label": "higher than forecast",
+      "effect": "Mildly bearish",
+      "why": "Raises the odds the Fed keeps rates high, which hits stocks hardest."
+     },
+     "soft": {
+      "label": "lower than forecast",
+      "effect": "Mildly bullish",
+      "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
+     },
+     "outcome": null,
+     "key": "USD|Federal Funds Rate|2026-12-09",
+     "related": [
+      "FOMC Economic Projections",
+      "FOMC Statement",
+      "FOMC Press Conference"
+     ]
+    },
+    {
+     "event": "Core CPI m/m",
+     "country": "USD",
+     "day": "Thu",
+     "clock": "2:30 PM",
+     "time": "2026-12-10T14:30:00+01:00",
+     "forecast": "0.2%",
+     "previous": "0.3%",
+     "impact": "High",
+     "strength": 0.4,
+     "hot": {
+      "label": "hotter than expected",
+      "effect": "Mildly bearish",
+      "why": "Raises the odds the Fed keeps rates high, which hits stocks hardest."
+     },
+     "soft": {
+      "label": "softer than expected",
+      "effect": "Mildly bullish",
+      "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
+     },
+     "outcome": null,
+     "key": "USD|Core CPI m/m|2026-12-10",
+     "related": [
+      "Core CPI y/y",
+      "CPI m/m",
+      "CPI y/y"
+     ]
+    }
+   ],
+   "notes": [],
+   "daily": []
+  },
+  {
+   "id": "EURUSD",
+   "name": "EUR/USD",
+   "full": "Euro vs US Dollar",
+   "cat": "Currencies",
+   "ccys": [
+    "EUR",
+    "USD"
+   ],
+   "last_week": -0.04,
+   "week_so_far": 0.61,
+   "headline": "Federal Funds Rate \u00b7 Wed",
+   "oneliner": "The US dollar strengthened 0.5% last week",
+   "story": "EUR/USD moved \u22120.0% last week. The US dollar strengthened 0.5% last week. A stronger dollar pushes this pair down. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for EUR/USD. Lower than forecast: bullish.",
+   "drivers": [
+    {
+     "tag": "Dollar",
+     "effect": "Bearish pressure",
+     "sign": -1,
+     "title": "The US dollar strengthened 0.5% last week",
+     "why": "A stronger dollar pushes this pair down.",
+     "src": "FRED",
+     "w": 1
+    },
+    {
+     "tag": "Yields",
+     "effect": "Bearish pressure",
+     "sign": -1,
+     "title": "US 10-year yields rose 0.07 pts last week, to 5.01%",
+     "why": "Higher US yields pull money into the dollar.",
+     "src": "FRED",
+     "w": 0.6
+    }
+   ],
+   "events": [
+    {
+     "event": "Federal Funds Rate",
+     "country": "USD",
+     "day": "Wed",
+     "clock": "8:00 PM",
+     "time": "2026-12-09T20:00:00+01:00",
+     "forecast": "4.25%",
+     "previous": "4.00%",
+     "impact": "High",
+     "strength": 1,
+     "hot": {
+      "label": "higher than forecast",
+      "effect": "Bearish",
+      "why": "Strengthens the USD: the Fed looks tougher on rates."
+     },
+     "soft": {
+      "label": "lower than forecast",
+      "effect": "Bullish",
+      "why": "Weakens the USD: the Fed looks softer on rates."
+     },
+     "outcome": null,
+     "key": "USD|Federal Funds Rate|2026-12-09",
+     "related": [
+      "FOMC Economic Projections",
+      "FOMC Statement",
+      "FOMC Press Conference"
+     ]
+    },
+    {
+     "event": "Core CPI m/m",
+     "country": "USD",
+     "day": "Thu",
+     "clock": "2:30 PM",
+     "time": "2026-12-10T14:30:00+01:00",
+     "forecast": "0.2%",
+     "previous": "0.3%",
+     "impact": "High",
+     "strength": 1,
+     "hot": {
+      "label": "hotter than expected",
+      "effect": "Bearish",
+      "why": "Strengthens the USD: the Fed looks tougher on rates."
+     },
+     "soft": {
+      "label": "softer than expected",
+      "effect": "Bullish",
+      "why": "Weakens the USD: the Fed looks softer on rates."
+     },
+     "outcome": null,
+     "key": "USD|Core CPI m/m|2026-12-10",
+     "related": [
+      "Core CPI y/y",
+      "CPI m/m",
+      "CPI y/y"
+     ]
+    },
+    {
+     "event": "ECB President-Designate Hernandez de Cos Speaks",
+     "country": "EUR",
+     "day": "Mon",
+     "clock": "2:30 PM",
+     "time": "2026-12-07T14:30:00+01:00",
+     "forecast": "",
+     "previous": "",
+     "impact": "High",
+     "strength": 0.45,
+     "hot": {
+      "label": "hawkish (tough on inflation)",
+      "effect": "Bullish",
+      "why": "Strengthens the EUR: the ECB looks tougher on rates."
+     },
+     "soft": {
+      "label": "dovish (open to easier policy)",
+      "effect": "Bearish",
+      "why": "Weakens the EUR: the ECB looks softer on rates."
+     },
+     "outcome": null,
+     "key": "EUR|ECB President-Designate Hernandez de Cos Speaks|2026-12-07"
+    }
+   ],
+   "notes": [
+    {
+     "day": "Mon",
+     "text": "+0.08% \u00b7 ECB President-Designate Hernandez de Cos Speaks"
+    },
+    {
+     "day": "Tue",
+     "text": "+0.53%"
+    }
+   ],
+   "daily": [
+    {
+     "date": "2026-12-07",
+     "pct": 0.08
+    },
+    {
+     "date": "2026-12-08",
+     "pct": 0.53
+    }
+   ]
+  },
+  {
+   "id": "GBPUSD",
+   "name": "GBP/USD",
+   "full": "Pound vs US Dollar",
+   "cat": "Currencies",
+   "ccys": [
+    "GBP",
+    "USD"
+   ],
+   "last_week": -0.32,
+   "week_so_far": 0.26,
+   "headline": "Federal Funds Rate \u00b7 Wed",
+   "oneliner": "The US dollar strengthened 0.5% last week",
+   "story": "GBP/USD moved \u22120.3% last week. The US dollar strengthened 0.5% last week. A stronger dollar pushes this pair down. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for GBP/USD. Lower than forecast: bullish.",
+   "drivers": [
+    {
+     "tag": "Dollar",
+     "effect": "Bearish pressure",
+     "sign": -1,
+     "title": "The US dollar strengthened 0.5% last week",
+     "why": "A stronger dollar pushes this pair down.",
+     "src": "FRED",
+     "w": 1
+    },
+    {
+     "tag": "Yields",
+     "effect": "Bearish pressure",
+     "sign": -1,
+     "title": "US 10-year yields rose 0.07 pts last week, to 5.01%",
+     "why": "Higher US yields pull money into the dollar.",
+     "src": "FRED",
+     "w": 0.6
+    }
+   ],
+   "events": [
+    {
+     "event": "Federal Funds Rate",
+     "country": "USD",
+     "day": "Wed",
+     "clock": "8:00 PM",
+     "time": "2026-12-09T20:00:00+01:00",
+     "forecast": "4.25%",
+     "previous": "4.00%",
+     "impact": "High",
+     "strength": 1,
+     "hot": {
+      "label": "higher than forecast",
+      "effect": "Bearish",
+      "why": "Strengthens the USD: the Fed looks tougher on rates."
+     },
+     "soft": {
+      "label": "lower than forecast",
+      "effect": "Bullish",
+      "why": "Weakens the USD: the Fed looks softer on rates."
+     },
+     "outcome": null,
+     "key": "USD|Federal Funds Rate|2026-12-09",
+     "related": [
+      "FOMC Economic Projections",
+      "FOMC Statement",
+      "FOMC Press Conference"
+     ]
+    },
+    {
+     "event": "Core CPI m/m",
+     "country": "USD",
+     "day": "Thu",
+     "clock": "2:30 PM",
+     "time": "2026-12-10T14:30:00+01:00",
+     "forecast": "0.2%",
+     "previous": "0.3%",
+     "impact": "High",
+     "strength": 1,
+     "hot": {
+      "label": "hotter than expected",
+      "effect": "Bearish",
+      "why": "Strengthens the USD: the Fed looks tougher on rates."
+     },
+     "soft": {
+      "label": "softer than expected",
+      "effect": "Bullish",
+      "why": "Weakens the USD: the Fed looks softer on rates."
+     },
+     "outcome": null,
+     "key": "USD|Core CPI m/m|2026-12-10",
+     "related": [
+      "Core CPI y/y",
+      "CPI m/m",
+      "CPI y/y"
+     ]
+    },
+    {
+     "event": "GDP m/m",
+     "country": "GBP",
+     "day": "Fri",
+     "clock": "8:00 AM",
+     "time": "2026-12-11T08:00:00+01:00",
+     "forecast": "0.1%",
+     "previous": "0.2%",
+     "impact": "High",
+     "strength": 1,
+     "hot": {
+      "label": "stronger than expected",
+      "effect": "Bullish",
+      "why": "Strengthens the GBP: the Bank of England looks tougher on rates."
+     },
+     "soft": {
+      "label": "weaker than expected",
+      "effect": "Bearish",
+      "why": "Weakens the GBP: the Bank of England looks softer on rates."
+     },
+     "outcome": null,
+     "key": "GBP|GDP m/m|2026-12-11"
+    }
+   ],
+   "notes": [
+    {
+     "day": "Mon",
+     "text": "+0.15%"
+    },
+    {
+     "day": "Tue",
+     "text": "+0.11%"
+    }
+   ],
+   "daily": [
+    {
+     "date": "2026-12-07",
+     "pct": 0.15
+    },
+    {
+     "date": "2026-12-08",
+     "pct": 0.11
+    }
+   ]
+  },
+  {
+   "id": "USDJPY",
+   "name": "USD/JPY",
+   "full": "US Dollar vs Yen",
+   "cat": "Currencies",
+   "ccys": [
+    "USD",
+    "JPY"
+   ],
+   "last_week": 0.37,
+   "week_so_far": -0.45,
+   "headline": "Federal Funds Rate \u00b7 Wed",
+   "oneliner": "The US dollar strengthened 0.5% last week",
+   "story": "USD/JPY moved +0.4% last week. The US dollar strengthened 0.5% last week. A stronger dollar pushes this pair up. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bullish for USD/JPY. Lower than forecast: bearish.",
+   "drivers": [
+    {
+     "tag": "Dollar",
+     "effect": "Bullish pressure",
+     "sign": 1,
+     "title": "The US dollar strengthened 0.5% last week",
+     "why": "A stronger dollar pushes this pair up.",
+     "src": "FRED",
+     "w": 1
+    },
+    {
+     "tag": "Yields",
+     "effect": "Bullish pressure",
+     "sign": 1,
+     "title": "US 10-year yields rose 0.07 pts last week, to 5.01%",
+     "why": "Higher US yields pull money into the dollar.",
+     "src": "FRED",
+     "w": 0.6
+    },
+    {
+     "tag": "Fear",
+     "effect": "Mildly bullish pressure",
+     "sign": 1,
+     "title": "Market fear eased: VIX down 2.1 to 21.7",
+     "why": "Calmer markets weaken safe-haven currencies.",
+     "src": "FRED",
+     "w": 0.4
+    }
+   ],
+   "events": [
+    {
+     "event": "Federal Funds Rate",
+     "country": "USD",
+     "day": "Wed",
+     "clock": "8:00 PM",
+     "time": "2026-12-09T20:00:00+01:00",
+     "forecast": "4.25%",
+     "previous": "4.00%",
+     "impact": "High",
+     "strength": 1,
+     "hot": {
+      "label": "higher than forecast",
+      "effect": "Bullish",
+      "why": "Strengthens the USD: the Fed looks tougher on rates."
+     },
+     "soft": {
+      "label": "lower than forecast",
+      "effect": "Bearish",
+      "why": "Weakens the USD: the Fed looks softer on rates."
+     },
+     "outcome": null,
+     "key": "USD|Federal Funds Rate|2026-12-09",
+     "related": [
+      "FOMC Economic Projections",
+      "FOMC Statement",
+      "FOMC Press Conference"
+     ]
+    },
+    {
+     "event": "Core CPI m/m",
+     "country": "USD",
+     "day": "Thu",
+     "clock": "2:30 PM",
+     "time": "2026-12-10T14:30:00+01:00",
+     "forecast": "0.2%",
+     "previous": "0.3%",
+     "impact": "High",
+     "strength": 1,
+     "hot": {
+      "label": "hotter than expected",
+      "effect": "Bullish",
+      "why": "Strengthens the USD: the Fed looks tougher on rates."
+     },
+     "soft": {
+      "label": "softer than expected",
+      "effect": "Bearish",
+      "why": "Weakens the USD: the Fed looks softer on rates."
+     },
+     "outcome": null,
+     "key": "USD|Core CPI m/m|2026-12-10",
+     "related": [
+      "Core CPI y/y",
+      "CPI m/m",
+      "CPI y/y"
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "day": "Mon",
+     "text": "\u22120.12%"
+    },
+    {
+     "day": "Tue",
+     "text": "\u22120.33%"
+    }
+   ],
+   "daily": [
+    {
+     "date": "2026-12-07",
+     "pct": -0.12
+    },
+    {
+     "date": "2026-12-08",
+     "pct": -0.33
+    }
+   ]
+  },
+  {
+   "id": "AUDUSD",
+   "name": "AUD/USD",
+   "full": "Aussie vs US Dollar",
+   "cat": "Currencies",
+   "ccys": [
+    "AUD",
+    "USD"
+   ],
+   "last_week": -0.52,
+   "week_so_far": -0.62,
+   "headline": "Cash Rate \u00b7 Tue",
+   "oneliner": "The US dollar strengthened 0.5% last week",
+   "story": "AUD/USD moved \u22120.5% last week. The US dollar strengthened 0.5% last week. A stronger dollar pushes this pair down. The big one this week is Cash Rate on Tue at 4:30 AM WAT (forecast 4.85%). Higher than forecast: bullish for AUD/USD. Lower than forecast: bearish.",
+   "drivers": [
+    {
+     "tag": "Dollar",
+     "effect": "Bearish pressure",
+     "sign": -1,
+     "title": "The US dollar strengthened 0.5% last week",
+     "why": "A stronger dollar pushes this pair down.",
+     "src": "FRED",
+     "w": 1
+    },
+    {
+     "tag": "Yields",
+     "effect": "Bearish pressure",
+     "sign": -1,
+     "title": "US 10-year yields rose 0.07 pts last week, to 5.01%",
+     "why": "Higher US yields pull money into the dollar.",
+     "src": "FRED",
+     "w": 0.6
+    },
+    {
+     "tag": "Fear",
+     "effect": "Bullish pressure",
+     "sign": 1,
+     "title": "Market fear eased: VIX down 2.1 to 21.7",
+     "why": "Calmer markets bring buyers back to risk.",
+     "src": "FRED",
+     "w": 0.5
+    }
+   ],
+   "events": [
+    {
+     "event": "Cash Rate",
+     "country": "AUD",
+     "day": "Tue",
+     "clock": "4:30 AM",
+     "time": "2026-12-08T04:30:00+01:00",
+     "forecast": "4.85%",
+     "previous": "4.85%",
+     "impact": "High",
+     "strength": 1,
+     "hot": {
+      "label": "higher than forecast",
+      "effect": "Bullish",
+      "why": "Strengthens the AUD: the RBA looks tougher on rates."
+     },
+     "soft": {
+      "label": "lower than forecast",
+      "effect": "Bearish",
+      "why": "Weakens the AUD: the RBA looks softer on rates."
+     },
+     "outcome": null,
+     "key": "AUD|Cash Rate|2026-12-08",
+     "related": [
+      "RBA Rate Statement",
+      "RBA Press Conference"
+     ]
+    },
+    {
+     "event": "Federal Funds Rate",
+     "country": "USD",
+     "day": "Wed",
+     "clock": "8:00 PM",
+     "time": "2026-12-09T20:00:00+01:00",
+     "forecast": "4.25%",
+     "previous": "4.00%",
+     "impact": "High",
+     "strength": 1,
+     "hot": {
+      "label": "higher than forecast",
+      "effect": "Bearish",
+      "why": "Strengthens the USD: the Fed looks tougher on rates."
+     },
+     "soft": {
+      "label": "lower than forecast",
+      "effect": "Bullish",
+      "why": "Weakens the USD: the Fed looks softer on rates."
+     },
+     "outcome": null,
+     "key": "USD|Federal Funds Rate|2026-12-09",
+     "related": [
+      "FOMC Economic Projections",
+      "FOMC Statement",
+      "FOMC Press Conference"
+     ]
+    },
+    {
+     "event": "Core CPI m/m",
+     "country": "USD",
+     "day": "Thu",
+     "clock": "2:30 PM",
+     "time": "2026-12-10T14:30:00+01:00",
+     "forecast": "0.2%",
+     "previous": "0.3%",
+     "impact": "High",
+     "strength": 1,
+     "hot": {
+      "label": "hotter than expected",
+      "effect": "Bearish",
+      "why": "Strengthens the USD: the Fed looks tougher on rates."
+     },
+     "soft": {
+      "label": "softer than expected",
+      "effect": "Bullish",
+      "why": "Weakens the USD: the Fed looks softer on rates."
+     },
+     "outcome": null,
+     "key": "USD|Core CPI m/m|2026-12-10",
+     "related": [
+      "Core CPI y/y",
+      "CPI m/m",
+      "CPI y/y"
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "day": "Mon",
+     "text": "\u22120.51%"
+    },
+    {
+     "day": "Tue",
+     "text": "\u22120.11% \u00b7 Cash Rate"
+    }
+   ],
+   "daily": [
+    {
+     "date": "2026-12-07",
+     "pct": -0.51
+    },
+    {
+     "date": "2026-12-08",
+     "pct": -0.11
+    }
+   ]
+  },
+  {
+   "id": "USDCAD",
+   "name": "USD/CAD",
+   "full": "US Dollar vs Loonie",
+   "cat": "Currencies",
+   "ccys": [
+    "USD",
+    "CAD"
+   ],
+   "last_week": 0.43,
+   "week_so_far": null,
+   "headline": "Overnight Rate \u00b7 Wed",
+   "oneliner": "The US dollar strengthened 0.5% last week",
+   "story": "USD/CAD moved +0.4% last week. The US dollar strengthened 0.5% last week. A stronger dollar pushes this pair up. The big one this week is Overnight Rate on Wed at 3:45 PM WAT (forecast 2.75%). Higher than forecast: bearish for USD/CAD. Lower than forecast: bullish.",
+   "drivers": [
+    {
+     "tag": "Dollar",
+     "effect": "Bullish pressure",
+     "sign": 1,
+     "title": "The US dollar strengthened 0.5% last week",
+     "why": "A stronger dollar pushes this pair up.",
+     "src": "FRED",
+     "w": 1
+    },
+    {
+     "tag": "Yields",
+     "effect": "Bullish pressure",
+     "sign": 1,
+     "title": "US 10-year yields rose 0.07 pts last week, to 5.01%",
+     "why": "Higher US yields pull money into the dollar.",
+     "src": "FRED",
+     "w": 0.6
+    },
+    {
+     "tag": "Oil",
+     "effect": "Bearish pressure",
+     "sign": -1,
+     "title": "Oil rose 5.4% last week, to $86.72",
+     "why": "Canada exports oil, so the loonie tends to follow it.",
+     "src": "FRED",
+     "w": 0.6
+    }
+   ],
+   "events": [
+    {
+     "event": "Overnight Rate",
+     "country": "CAD",
+     "day": "Wed",
+     "clock": "3:45 PM",
+     "time": "2026-12-09T15:45:00+01:00",
+     "forecast": "2.75%",
+     "previous": "2.50%",
+     "impact": "High",
+     "strength": 1,
+     "hot": {
+      "label": "higher than forecast",
+      "effect": "Bearish",
+      "why": "Strengthens the CAD: the Bank of Canada looks tougher on rates."
+     },
+     "soft": {
+      "label": "lower than forecast",
+      "effect": "Bullish",
+      "why": "Weakens the CAD: the Bank of Canada looks softer on rates."
+     },
+     "outcome": null,
+     "key": "CAD|Overnight Rate|2026-12-09",
+     "related": [
+      "BOC Rate Statement",
+      "BOC Press Conference"
+     ]
+    },
+    {
+     "event": "Federal Funds Rate",
+     "country": "USD",
+     "day": "Wed",
+     "clock": "8:00 PM",
+     "time": "2026-12-09T20:00:00+01:00",
+     "forecast": "4.25%",
+     "previous": "4.00%",
+     "impact": "High",
+     "strength": 1,
+     "hot": {
+      "label": "higher than forecast",
+      "effect": "Bullish",
+      "why": "Strengthens the USD: the Fed looks tougher on rates."
+     },
+     "soft": {
+      "label": "lower than forecast",
+      "effect": "Bearish",
+      "why": "Weakens the USD: the Fed looks softer on rates."
+     },
+     "outcome": null,
+     "key": "USD|Federal Funds Rate|2026-12-09",
+     "related": [
+      "FOMC Economic Projections",
+      "FOMC Statement",
+      "FOMC Press Conference"
+     ]
+    },
+    {
+     "event": "Core CPI m/m",
+     "country": "USD",
+     "day": "Thu",
+     "clock": "2:30 PM",
+     "time": "2026-12-10T14:30:00+01:00",
+     "forecast": "0.2%",
+     "previous": "0.3%",
+     "impact": "High",
+     "strength": 1,
+     "hot": {
+      "label": "hotter than expected",
+      "effect": "Bullish",
+      "why": "Strengthens the USD: the Fed looks tougher on rates."
+     },
+     "soft": {
+      "label": "softer than expected",
+      "effect": "Bearish",
+      "why": "Weakens the USD: the Fed looks softer on rates."
+     },
+     "outcome": null,
+     "key": "USD|Core CPI m/m|2026-12-10",
+     "related": [
+      "Core CPI y/y",
+      "CPI m/m",
+      "CPI y/y"
+     ]
+    }
+   ],
+   "notes": [],
+   "daily": []
+  },
+  {
+   "id": "USDCHF",
+   "name": "USD/CHF",
+   "full": "US Dollar vs Franc",
+   "cat": "Currencies",
+   "ccys": [
+    "USD",
+    "CHF"
+   ],
+   "last_week": 1.24,
+   "week_so_far": -0.11,
+   "headline": "Federal Funds Rate \u00b7 Wed",
+   "oneliner": "The US dollar strengthened 0.5% last week",
+   "story": "USD/CHF moved +1.2% last week. The US dollar strengthened 0.5% last week. A stronger dollar pushes this pair up. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bullish for USD/CHF. Lower than forecast: bearish.",
+   "drivers": [
+    {
+     "tag": "Dollar",
+     "effect": "Bullish pressure",
+     "sign": 1,
+     "title": "The US dollar strengthened 0.5% last week",
+     "why": "A stronger dollar pushes this pair up.",
+     "src": "FRED",
+     "w": 1
+    },
+    {
+     "tag": "Yields",
+     "effect": "Bullish pressure",
+     "sign": 1,
+     "title": "US 10-year yields rose 0.07 pts last week, to 5.01%",
+     "why": "Higher US yields pull money into the dollar.",
+     "src": "FRED",
+     "w": 0.6
+    },
+    {
+     "tag": "Fear",
+     "effect": "Mildly bullish pressure",
+     "sign": 1,
+     "title": "Market fear eased: VIX down 2.1 to 21.7",
+     "why": "Calmer markets weaken safe-haven currencies.",
+     "src": "FRED",
+     "w": 0.4
+    }
+   ],
+   "events": [
+    {
+     "event": "Federal Funds Rate",
+     "country": "USD",
+     "day": "Wed",
+     "clock": "8:00 PM",
+     "time": "2026-12-09T20:00:00+01:00",
+     "forecast": "4.25%",
+     "previous": "4.00%",
+     "impact": "High",
+     "strength": 1,
+     "hot": {
+      "label": "higher than forecast",
+      "effect": "Bullish",
+      "why": "Strengthens the USD: the Fed looks tougher on rates."
+     },
+     "soft": {
+      "label": "lower than forecast",
+      "effect": "Bearish",
+      "why": "Weakens the USD: the Fed looks softer on rates."
+     },
+     "outcome": null,
+     "key": "USD|Federal Funds Rate|2026-12-09",
+     "related": [
+      "FOMC Economic Projections",
+      "FOMC Statement",
+      "FOMC Press Conference"
+     ]
+    },
+    {
+     "event": "SNB Policy Rate",
+     "country": "CHF",
+     "day": "Thu",
+     "clock": "9:30 AM",
+     "time": "2026-12-10T09:30:00+01:00",
+     "forecast": "0.00%",
+     "previous": "0.00%",
+     "impact": "High",
+     "strength": 1,
+     "hot": {
+      "label": "higher than forecast",
+      "effect": "Bearish",
+      "why": "Strengthens the CHF: the SNB looks tougher on rates."
+     },
+     "soft": {
+      "label": "lower than forecast",
+      "effect": "Bullish",
+      "why": "Weakens the CHF: the SNB looks softer on rates."
+     },
+     "outcome": null,
+     "key": "CHF|SNB Policy Rate|2026-12-10",
+     "related": [
+      "SNB Monetary Policy Assessment",
+      "SNB Press Conference"
+     ]
+    },
+    {
+     "event": "Core CPI m/m",
+     "country": "USD",
+     "day": "Thu",
+     "clock": "2:30 PM",
+     "time": "2026-12-10T14:30:00+01:00",
+     "forecast": "0.2%",
+     "previous": "0.3%",
+     "impact": "High",
+     "strength": 1,
+     "hot": {
+      "label": "hotter than expected",
+      "effect": "Bullish",
+      "why": "Strengthens the USD: the Fed looks tougher on rates."
+     },
+     "soft": {
+      "label": "softer than expected",
+      "effect": "Bearish",
+      "why": "Weakens the USD: the Fed looks softer on rates."
+     },
+     "outcome": null,
+     "key": "USD|Core CPI m/m|2026-12-10",
+     "related": [
+      "Core CPI y/y",
+      "CPI m/m",
+      "CPI y/y"
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "day": "Mon",
+     "text": "+0.09%"
+    },
+    {
+     "day": "Tue",
+     "text": "\u22120.20%"
+    }
+   ],
+   "daily": [
+    {
+     "date": "2026-12-07",
+     "pct": 0.09
+    },
+    {
+     "date": "2026-12-08",
+     "pct": -0.2
+    }
+   ]
+  },
+  {
+   "id": "NZDUSD",
+   "name": "NZD/USD",
+   "full": "Kiwi vs US Dollar",
+   "cat": "Currencies",
+   "ccys": [
+    "NZD",
+    "USD"
+   ],
+   "last_week": -0.5,
+   "week_so_far": 0.22,
+   "headline": "Official Cash Rate \u00b7 Wed",
+   "oneliner": "The US dollar strengthened 0.5% last week",
+   "story": "NZD/USD moved \u22120.5% last week. The US dollar strengthened 0.5% last week. A stronger dollar pushes this pair down. The big one this week is Official Cash Rate on Wed at 2:00 AM WAT (forecast 3.00%). Higher than forecast: bullish for NZD/USD. Lower than forecast: bearish.",
+   "drivers": [
+    {
+     "tag": "Dollar",
+     "effect": "Bearish pressure",
+     "sign": -1,
+     "title": "The US dollar strengthened 0.5% last week",
+     "why": "A stronger dollar pushes this pair down.",
+     "src": "FRED",
+     "w": 1
+    },
+    {
+     "tag": "Yields",
+     "effect": "Bearish pressure",
+     "sign": -1,
+     "title": "US 10-year yields rose 0.07 pts last week, to 5.01%",
+     "why": "Higher US yields pull money into the dollar.",
+     "src": "FRED",
+     "w": 0.6
+    },
+    {
+     "tag": "Fear",
+     "effect": "Bullish pressure",
+     "sign": 1,
+     "title": "Market fear eased: VIX down 2.1 to 21.7",
+     "why": "Calmer markets bring buyers back to risk.",
+     "src": "FRED",
+     "w": 0.5
+    }
+   ],
+   "events": [
+    {
+     "event": "Official Cash Rate",
+     "country": "NZD",
+     "day": "Wed",
+     "clock": "2:00 AM",
+     "time": "2026-12-09T02:00:00+01:00",
+     "forecast": "3.00%",
+     "previous": "2.75%",
+     "impact": "High",
+     "strength": 1,
+     "hot": {
+      "label": "higher than forecast",
+      "effect": "Bullish",
+      "why": "Strengthens the NZD: the RBNZ looks tougher on rates."
+     },
+     "soft": {
+      "label": "lower than forecast",
+      "effect": "Bearish",
+      "why": "Weakens the NZD: the RBNZ looks softer on rates."
+     },
+     "outcome": null,
+     "key": "NZD|Official Cash Rate|2026-12-09",
+     "related": [
+      "RBNZ Monetary Policy Statement",
+      "RBNZ Rate Statement",
+      "RBNZ Press Conference"
+     ]
+    },
+    {
+     "event": "Federal Funds Rate",
+     "country": "USD",
+     "day": "Wed",
+     "clock": "8:00 PM",
+     "time": "2026-12-09T20:00:00+01:00",
+     "forecast": "4.25%",
+     "previous": "4.00%",
+     "impact": "High",
+     "strength": 1,
+     "hot": {
+      "label": "higher than forecast",
+      "effect": "Bearish",
+      "why": "Strengthens the USD: the Fed looks tougher on rates."
+     },
+     "soft": {
+      "label": "lower than forecast",
+      "effect": "Bullish",
+      "why": "Weakens the USD: the Fed looks softer on rates."
+     },
+     "outcome": null,
+     "key": "USD|Federal Funds Rate|2026-12-09",
+     "related": [
+      "FOMC Economic Projections",
+      "FOMC Statement",
+      "FOMC Press Conference"
+     ]
+    },
+    {
+     "event": "Core CPI m/m",
+     "country": "USD",
+     "day": "Thu",
+     "clock": "2:30 PM",
+     "time": "2026-12-10T14:30:00+01:00",
+     "forecast": "0.2%",
+     "previous": "0.3%",
+     "impact": "High",
+     "strength": 1,
+     "hot": {
+      "label": "hotter than expected",
+      "effect": "Bearish",
+      "why": "Strengthens the USD: the Fed looks tougher on rates."
+     },
+     "soft": {
+      "label": "softer than expected",
+      "effect": "Bullish",
+      "why": "Weakens the USD: the Fed looks softer on rates."
+     },
+     "outcome": null,
+     "key": "USD|Core CPI m/m|2026-12-10",
+     "related": [
+      "Core CPI y/y",
+      "CPI m/m",
+      "CPI y/y"
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "day": "Mon",
+     "text": "\u22120.20%"
+    },
+    {
+     "day": "Tue",
+     "text": "+0.42%"
+    }
+   ],
+   "daily": [
+    {
+     "date": "2026-12-07",
+     "pct": -0.2
+    },
+    {
+     "date": "2026-12-08",
+     "pct": 0.42
+    }
+   ]
+  },
+  {
+   "id": "XAUUSD",
+   "name": "Gold",
+   "full": "XAU/USD",
+   "cat": "Commodities",
+   "ccys": [
+    "USD"
+   ],
+   "last_week": 3.84,
+   "week_so_far": 0.61,
+   "headline": "Federal Funds Rate \u00b7 Wed",
+   "oneliner": "US 10-year yields rose 0.07 pts last week, to 5.01%",
+   "story": "Gold moved +3.8% last week. US 10-year yields rose 0.07 pts last week, to 5.01%. Gold pays no interest, so higher yields make it less attractive. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Gold. Lower than forecast: bullish.",
+   "drivers": [
+    {
+     "tag": "Yields",
+     "effect": "Bearish pressure",
+     "sign": -1,
+     "title": "US 10-year yields rose 0.07 pts last week, to 5.01%",
+     "why": "Gold pays no interest, so higher yields make it less attractive.",
+     "src": "FRED",
+     "w": 0.8
+    },
+    {
+     "tag": "Dollar",
+     "effect": "Bearish pressure",
+     "sign": -1,
+     "title": "The US dollar strengthened 0.5% last week",
+     "why": "Things priced in dollars get dearer for the rest of the world.",
+     "src": "FRED",
+     "w": 0.7
+    },
+    {
+     "tag": "Fear",
+     "effect": "Mildly bearish pressure",
+     "sign": -1,
+     "title": "Market fear eased: VIX down 2.1 to 21.7",
+     "why": "Less fear means less need for safe havens.",
+     "src": "FRED",
+     "w": 0.4
+    }
+   ],
+   "events": [
+    {
+     "event": "Federal Funds Rate",
+     "country": "USD",
+     "day": "Wed",
+     "clock": "8:00 PM",
+     "time": "2026-12-09T20:00:00+01:00",
+     "forecast": "4.25%",
+     "previous": "4.00%",
+     "impact": "High",
+     "strength": 1.0,
+     "hot": {
+      "label": "higher than forecast",
+      "effect": "Bearish",
+      "why": "Higher yields and a stronger dollar make gold less attractive."
+     },
+     "soft": {
+      "label": "lower than forecast",
+      "effect": "Bullish",
+      "why": "Lower yields and a softer dollar help gold."
+     },
+     "outcome": null,
+     "key": "USD|Federal Funds Rate|2026-12-09",
+     "related": [
+      "FOMC Economic Projections",
+      "FOMC Statement",
+      "FOMC Press Conference"
+     ]
+    },
+    {
+     "event": "Core CPI m/m",
+     "country": "USD",
+     "day": "Thu",
+     "clock": "2:30 PM",
+     "time": "2026-12-10T14:30:00+01:00",
+     "forecast": "0.2%",
+     "previous": "0.3%",
+     "impact": "High",
+     "strength": 1.0,
+     "hot": {
+      "label": "hotter than expected",
+      "effect": "Bearish",
+      "why": "Higher yields and a stronger dollar make gold less attractive."
+     },
+     "soft": {
+      "label": "softer than expected",
+      "effect": "Bullish",
+      "why": "Lower yields and a softer dollar help gold."
+     },
+     "outcome": null,
+     "key": "USD|Core CPI m/m|2026-12-10",
+     "related": [
+      "Core CPI y/y",
+      "CPI m/m",
+      "CPI y/y"
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "day": "Mon",
+     "text": "+0.61%"
+    }
+   ],
+   "daily": [
+    {
+     "date": "2026-12-07",
+     "pct": 0.61
+    }
+   ]
+  },
+  {
+   "id": "XAGUSD",
+   "name": "Silver",
+   "full": "XAG/USD",
+   "cat": "Commodities",
+   "ccys": [
+    "USD"
+   ],
+   "last_week": 6.18,
+   "week_so_far": -0.25,
+   "headline": "Federal Funds Rate \u00b7 Wed",
+   "oneliner": "US 10-year yields rose 0.07 pts last week, to 5.01%",
+   "story": "Silver moved +6.2% last week. US 10-year yields rose 0.07 pts last week, to 5.01%. Gold pays no interest, so higher yields make it less attractive. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Silver. Lower than forecast: bullish.",
+   "drivers": [
+    {
+     "tag": "Yields",
+     "effect": "Bearish pressure",
+     "sign": -1,
+     "title": "US 10-year yields rose 0.07 pts last week, to 5.01%",
+     "why": "Gold pays no interest, so higher yields make it less attractive.",
+     "src": "FRED",
+     "w": 0.8
+    },
+    {
+     "tag": "Dollar",
+     "effect": "Bearish pressure",
+     "sign": -1,
+     "title": "The US dollar strengthened 0.5% last week",
+     "why": "Things priced in dollars get dearer for the rest of the world.",
+     "src": "FRED",
+     "w": 0.7
+    },
+    {
+     "tag": "Fear",
+     "effect": "Mildly bearish pressure",
+     "sign": -1,
+     "title": "Market fear eased: VIX down 2.1 to 21.7",
+     "why": "Less fear means less need for safe havens.",
+     "src": "FRED",
+     "w": 0.4
+    }
+   ],
+   "events": [
+    {
+     "event": "Federal Funds Rate",
+     "country": "USD",
+     "day": "Wed",
+     "clock": "8:00 PM",
+     "time": "2026-12-09T20:00:00+01:00",
+     "forecast": "4.25%",
+     "previous": "4.00%",
+     "impact": "High",
+     "strength": 1.0,
+     "hot": {
+      "label": "higher than forecast",
+      "effect": "Bearish",
+      "why": "Higher yields and a stronger dollar make gold less attractive."
+     },
+     "soft": {
+      "label": "lower than forecast",
+      "effect": "Bullish",
+      "why": "Lower yields and a softer dollar help gold."
+     },
+     "outcome": null,
+     "key": "USD|Federal Funds Rate|2026-12-09",
+     "related": [
+      "FOMC Economic Projections",
+      "FOMC Statement",
+      "FOMC Press Conference"
+     ]
+    },
+    {
+     "event": "Core CPI m/m",
+     "country": "USD",
+     "day": "Thu",
+     "clock": "2:30 PM",
+     "time": "2026-12-10T14:30:00+01:00",
+     "forecast": "0.2%",
+     "previous": "0.3%",
+     "impact": "High",
+     "strength": 1.0,
+     "hot": {
+      "label": "hotter than expected",
+      "effect": "Bearish",
+      "why": "Higher yields and a stronger dollar make gold less attractive."
+     },
+     "soft": {
+      "label": "softer than expected",
+      "effect": "Bullish",
+      "why": "Lower yields and a softer dollar help gold."
+     },
+     "outcome": null,
+     "key": "USD|Core CPI m/m|2026-12-10",
+     "related": [
+      "Core CPI y/y",
+      "CPI m/m",
+      "CPI y/y"
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "day": "Mon",
+     "text": "\u22120.25%"
+    }
+   ],
+   "daily": [
+    {
+     "date": "2026-12-07",
+     "pct": -0.25
+    }
+   ]
+  },
+  {
+   "id": "USOIL",
+   "name": "Oil",
+   "full": "US crude (WTI)",
+   "cat": "Commodities",
+   "ccys": [
+    "USD"
+   ],
+   "last_week": -1.52,
+   "week_so_far": -2.41,
+   "headline": "Federal Funds Rate \u00b7 Wed",
+   "oneliner": "Oil rose 5.4% last week, to $86.72",
+   "story": "Oil moved \u22121.5% last week. Oil rose 5.4% last week, to $86.72. Momentum from last week\u2019s move, watch Wednesday\u2019s stockpile report. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Oil. Lower than forecast: bullish.",
+   "drivers": [
+    {
+     "tag": "Oil",
+     "effect": "Bullish pressure",
+     "sign": 1,
+     "title": "Oil rose 5.4% last week, to $86.72",
+     "why": "Momentum from last week\u2019s move, watch Wednesday\u2019s stockpile report.",
+     "src": "FRED",
+     "w": 0.8
+    },
+    {
+     "tag": "Dollar",
+     "effect": "Bearish pressure",
+     "sign": -1,
+     "title": "The US dollar strengthened 0.5% last week",
+     "why": "Things priced in dollars get dearer for the rest of the world.",
+     "src": "FRED",
+     "w": 0.7
+    },
+    {
+     "tag": "Fear",
+     "effect": "Bullish pressure",
+     "sign": 1,
+     "title": "Market fear eased: VIX down 2.1 to 21.7",
+     "why": "Calmer markets bring buyers back to risk.",
+     "src": "FRED",
+     "w": 0.6
+    }
+   ],
+   "events": [
+    {
+     "event": "Federal Funds Rate",
+     "country": "USD",
+     "day": "Wed",
+     "clock": "8:00 PM",
+     "time": "2026-12-09T20:00:00+01:00",
+     "forecast": "4.25%",
+     "previous": "4.00%",
+     "impact": "High",
+     "strength": 0.5,
+     "hot": {
+      "label": "higher than forecast",
+      "effect": "Bearish",
+      "why": "Tighter policy slows demand for fuel."
+     },
+     "soft": {
+      "label": "lower than forecast",
+      "effect": "Bullish",
+      "why": "Easier policy supports demand."
+     },
+     "outcome": null,
+     "key": "USD|Federal Funds Rate|2026-12-09",
+     "related": [
+      "FOMC Economic Projections",
+      "FOMC Statement",
+      "FOMC Press Conference"
+     ]
+    },
+    {
+     "event": "Core CPI m/m",
+     "country": "USD",
+     "day": "Thu",
+     "clock": "2:30 PM",
+     "time": "2026-12-10T14:30:00+01:00",
+     "forecast": "0.2%",
+     "previous": "0.3%",
+     "impact": "High",
+     "strength": 0.3,
+     "hot": {
+      "label": "hotter than expected",
+      "effect": "Mildly bearish",
+      "why": "Tighter policy slows demand for fuel."
+     },
+     "soft": {
+      "label": "softer than expected",
+      "effect": "Mildly bullish",
+      "why": "Easier policy supports demand."
+     },
+     "outcome": null,
+     "key": "USD|Core CPI m/m|2026-12-10",
+     "related": [
+      "Core CPI y/y",
+      "CPI m/m",
+      "CPI y/y"
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "day": "Mon",
+     "text": "\u22122.41%"
+    }
+   ],
+   "daily": [
+    {
+     "date": "2026-12-07",
+     "pct": -2.41
+    }
+   ]
+  },
+  {
+   "id": "BTC",
+   "name": "Bitcoin",
+   "full": "BTC/USD",
+   "cat": "Crypto",
+   "ccys": [
+    "USD"
+   ],
+   "last_week": -20.44,
+   "week_so_far": 2.21,
+   "headline": "Federal Funds Rate \u00b7 Wed",
+   "oneliner": "Market fear eased: VIX down 2.1 to 21.7",
+   "story": "Bitcoin moved \u221220.4% last week. Market fear eased: VIX down 2.1 to 21.7. Calmer markets bring buyers back to risk. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Bitcoin. Lower than forecast: bullish.",
+   "drivers": [
+    {
+     "tag": "Fear",
+     "effect": "Bullish pressure",
+     "sign": 1,
+     "title": "Market fear eased: VIX down 2.1 to 21.7",
+     "why": "Calmer markets bring buyers back to risk.",
+     "src": "FRED",
+     "w": 1
+    },
+    {
+     "tag": "Yields",
+     "effect": "Bearish pressure",
+     "sign": -1,
+     "title": "US 10-year yields rose 0.07 pts last week, to 5.01%",
+     "why": "Rising yields make future profits worth less, which weighs on growth stocks.",
+     "src": "FRED",
+     "w": 0.7
+    },
+    {
+     "tag": "Dollar",
+     "effect": "Bearish pressure",
+     "sign": -1,
+     "title": "The US dollar strengthened 0.5% last week",
+     "why": "Things priced in dollars get dearer for the rest of the world.",
+     "src": "FRED",
+     "w": 0.7
+    }
+   ],
+   "events": [
+    {
+     "event": "Federal Funds Rate",
+     "country": "USD",
+     "day": "Wed",
+     "clock": "8:00 PM",
+     "time": "2026-12-09T20:00:00+01:00",
+     "forecast": "4.25%",
+     "previous": "4.00%",
+     "impact": "High",
+     "strength": 1.0,
+     "hot": {
+      "label": "higher than forecast",
+      "effect": "Bearish",
+      "why": "Tighter money drains appetite for risky assets."
+     },
+     "soft": {
+      "label": "lower than forecast",
+      "effect": "Bullish",
+      "why": "Easier money brings buyers back to risk."
+     },
+     "outcome": null,
+     "key": "USD|Federal Funds Rate|2026-12-09",
+     "related": [
+      "FOMC Economic Projections",
+      "FOMC Statement",
+      "FOMC Press Conference"
+     ]
+    },
+    {
+     "event": "Core CPI m/m",
+     "country": "USD",
+     "day": "Thu",
+     "clock": "2:30 PM",
+     "time": "2026-12-10T14:30:00+01:00",
+     "forecast": "0.2%",
+     "previous": "0.3%",
+     "impact": "High",
+     "strength": 1.0,
+     "hot": {
+      "label": "hotter than expected",
+      "effect": "Bearish",
+      "why": "Tighter money drains appetite for risky assets."
+     },
+     "soft": {
+      "label": "softer than expected",
+      "effect": "Bullish",
+      "why": "Easier money brings buyers back to risk."
+     },
+     "outcome": null,
+     "key": "USD|Core CPI m/m|2026-12-10",
+     "related": [
+      "Core CPI y/y",
+      "CPI m/m",
+      "CPI y/y"
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "day": "Tue",
+     "text": "+2.21%"
+    }
+   ],
+   "daily": [
+    {
+     "date": "2026-12-08",
+     "pct": 2.21
+    }
+   ]
+  },
+  {
+   "id": "ETH",
+   "name": "Ethereum",
+   "full": "ETH/USD",
+   "cat": "Crypto",
+   "ccys": [
+    "USD"
+   ],
+   "last_week": -13.18,
+   "week_so_far": 0.79,
+   "headline": "Federal Funds Rate \u00b7 Wed",
+   "oneliner": "Market fear eased: VIX down 2.1 to 21.7",
+   "story": "Ethereum moved \u221213.2% last week. Market fear eased: VIX down 2.1 to 21.7. Calmer markets bring buyers back to risk. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Ethereum. Lower than forecast: bullish.",
+   "drivers": [
+    {
+     "tag": "Fear",
+     "effect": "Bullish pressure",
+     "sign": 1,
+     "title": "Market fear eased: VIX down 2.1 to 21.7",
+     "why": "Calmer markets bring buyers back to risk.",
+     "src": "FRED",
+     "w": 1
+    },
+    {
+     "tag": "Yields",
+     "effect": "Bearish pressure",
+     "sign": -1,
+     "title": "US 10-year yields rose 0.07 pts last week, to 5.01%",
+     "why": "Rising yields make future profits worth less, which weighs on growth stocks.",
+     "src": "FRED",
+     "w": 0.7
+    },
+    {
+     "tag": "Dollar",
+     "effect": "Bearish pressure",
+     "sign": -1,
+     "title": "The US dollar strengthened 0.5% last week",
+     "why": "Things priced in dollars get dearer for the rest of the world.",
+     "src": "FRED",
+     "w": 0.7
+    }
+   ],
+   "events": [
+    {
+     "event": "Federal Funds Rate",
+     "country": "USD",
+     "day": "Wed",
+     "clock": "8:00 PM",
+     "time": "2026-12-09T20:00:00+01:00",
+     "forecast": "4.25%",
+     "previous": "4.00%",
+     "impact": "High",
+     "strength": 1.0,
+     "hot": {
+      "label": "higher than forecast",
+      "effect": "Bearish",
+      "why": "Tighter money drains appetite for risky assets."
+     },
+     "soft": {
+      "label": "lower than forecast",
+      "effect": "Bullish",
+      "why": "Easier money brings buyers back to risk."
+     },
+     "outcome": null,
+     "key": "USD|Federal Funds Rate|2026-12-09",
+     "related": [
+      "FOMC Economic Projections",
+      "FOMC Statement",
+      "FOMC Press Conference"
+     ]
+    },
+    {
+     "event": "Core CPI m/m",
+     "country": "USD",
+     "day": "Thu",
+     "clock": "2:30 PM",
+     "time": "2026-12-10T14:30:00+01:00",
+     "forecast": "0.2%",
+     "previous": "0.3%",
+     "impact": "High",
+     "strength": 1.0,
+     "hot": {
+      "label": "hotter than expected",
+      "effect": "Bearish",
+      "why": "Tighter money drains appetite for risky assets."
+     },
+     "soft": {
+      "label": "softer than expected",
+      "effect": "Bullish",
+      "why": "Easier money brings buyers back to risk."
+     },
+     "outcome": null,
+     "key": "USD|Core CPI m/m|2026-12-10",
+     "related": [
+      "Core CPI y/y",
+      "CPI m/m",
+      "CPI y/y"
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "day": "Tue",
+     "text": "+0.79%"
+    }
+   ],
+   "daily": [
+    {
+     "date": "2026-12-08",
+     "pct": 0.79
+    }
+   ]
+  },
+  {
+   "id": "NVDA",
+   "name": "Nvidia",
+   "full": "NVDA",
+   "cat": "Stocks",
+   "ccys": [
+    "USD"
+   ],
+   "last_week": -14.21,
+   "week_so_far": -5.72,
+   "headline": "Federal Funds Rate \u00b7 Wed",
+   "oneliner": "Market fear eased: VIX down 2.1 to 21.7",
+   "story": "Nvidia moved \u221214.2% last week. Market fear eased: VIX down 2.1 to 21.7. Calmer markets bring buyers back to risk. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Nvidia. Lower than forecast: bullish.",
+   "drivers": [
+    {
+     "tag": "Fear",
+     "effect": "Bullish pressure",
+     "sign": 1,
+     "title": "Market fear eased: VIX down 2.1 to 21.7",
+     "why": "Calmer markets bring buyers back to risk.",
+     "src": "FRED",
+     "w": 1
+    },
+    {
+     "tag": "Yields",
+     "effect": "Bearish pressure",
+     "sign": -1,
+     "title": "US 10-year yields rose 0.07 pts last week, to 5.01%",
+     "why": "Rising yields make future profits worth less, which weighs on growth stocks.",
+     "src": "FRED",
+     "w": 0.9099999999999999
+    }
+   ],
+   "events": [
+    {
+     "event": "Federal Funds Rate",
+     "country": "USD",
+     "day": "Wed",
+     "clock": "8:00 PM",
+     "time": "2026-12-09T20:00:00+01:00",
+     "forecast": "4.25%",
+     "previous": "4.00%",
+     "impact": "High",
+     "strength": 1.0,
+     "hot": {
+      "label": "higher than forecast",
+      "effect": "Bearish",
+      "why": "Raises the odds the Fed keeps rates high, which hits tech hardest."
+     },
+     "soft": {
+      "label": "lower than forecast",
+      "effect": "Bullish",
+      "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
+     },
+     "outcome": null,
+     "key": "USD|Federal Funds Rate|2026-12-09",
+     "related": [
+      "FOMC Economic Projections",
+      "FOMC Statement",
+      "FOMC Press Conference"
+     ]
+    },
+    {
+     "event": "Core CPI m/m",
+     "country": "USD",
+     "day": "Thu",
+     "clock": "2:30 PM",
+     "time": "2026-12-10T14:30:00+01:00",
+     "forecast": "0.2%",
+     "previous": "0.3%",
+     "impact": "High",
+     "strength": 1.0,
+     "hot": {
+      "label": "hotter than expected",
+      "effect": "Bearish",
+      "why": "Raises the odds the Fed keeps rates high, which hits tech hardest."
+     },
+     "soft": {
+      "label": "softer than expected",
+      "effect": "Bullish",
+      "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
+     },
+     "outcome": null,
+     "key": "USD|Core CPI m/m|2026-12-10",
+     "related": [
+      "Core CPI y/y",
+      "CPI m/m",
+      "CPI y/y"
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "day": "Mon",
+     "text": "\u22125.72%"
+    }
+   ],
+   "daily": [
+    {
+     "date": "2026-12-07",
+     "pct": -5.72
+    }
+   ]
+  },
+  {
+   "id": "AAPL",
+   "name": "Apple",
+   "full": "AAPL",
+   "cat": "Stocks",
+   "ccys": [
+    "USD"
+   ],
+   "last_week": -1.28,
+   "week_so_far": 1.04,
+   "headline": "Federal Funds Rate \u00b7 Wed",
+   "oneliner": "Market fear eased: VIX down 2.1 to 21.7",
+   "story": "Apple moved \u22121.3% last week. Market fear eased: VIX down 2.1 to 21.7. Calmer markets bring buyers back to risk. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Apple. Lower than forecast: bullish.",
+   "drivers": [
+    {
+     "tag": "Fear",
+     "effect": "Bullish pressure",
+     "sign": 1,
+     "title": "Market fear eased: VIX down 2.1 to 21.7",
+     "why": "Calmer markets bring buyers back to risk.",
+     "src": "FRED",
+     "w": 1.0
+    },
+    {
+     "tag": "Yields",
+     "effect": "Bearish pressure",
+     "sign": -1,
+     "title": "US 10-year yields rose 0.07 pts last week, to 5.01%",
+     "why": "Rising yields make future profits worth less, which weighs on growth stocks.",
+     "src": "FRED",
+     "w": 0.77
+    }
+   ],
+   "events": [
+    {
+     "event": "Federal Funds Rate",
+     "country": "USD",
+     "day": "Wed",
+     "clock": "8:00 PM",
+     "time": "2026-12-09T20:00:00+01:00",
+     "forecast": "4.25%",
+     "previous": "4.00%",
+     "impact": "High",
+     "strength": 1.0,
+     "hot": {
+      "label": "higher than forecast",
+      "effect": "Bearish",
+      "why": "Raises the odds the Fed keeps rates high, which hits stocks hardest."
+     },
+     "soft": {
+      "label": "lower than forecast",
+      "effect": "Bullish",
+      "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
+     },
+     "outcome": null,
+     "key": "USD|Federal Funds Rate|2026-12-09",
+     "related": [
+      "FOMC Economic Projections",
+      "FOMC Statement",
+      "FOMC Press Conference"
+     ]
+    },
+    {
+     "event": "Core CPI m/m",
+     "country": "USD",
+     "day": "Thu",
+     "clock": "2:30 PM",
+     "time": "2026-12-10T14:30:00+01:00",
+     "forecast": "0.2%",
+     "previous": "0.3%",
+     "impact": "High",
+     "strength": 1.0,
+     "hot": {
+      "label": "hotter than expected",
+      "effect": "Bearish",
+      "why": "Raises the odds the Fed keeps rates high, which hits stocks hardest."
+     },
+     "soft": {
+      "label": "softer than expected",
+      "effect": "Bullish",
+      "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
+     },
+     "outcome": null,
+     "key": "USD|Core CPI m/m|2026-12-10",
+     "related": [
+      "Core CPI y/y",
+      "CPI m/m",
+      "CPI y/y"
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "day": "Mon",
+     "text": "+1.04%"
+    }
+   ],
+   "daily": [
+    {
+     "date": "2026-12-07",
+     "pct": 1.04
+    }
+   ]
+  },
+  {
+   "id": "MSFT",
+   "name": "Microsoft",
+   "full": "MSFT",
+   "cat": "Stocks",
+   "ccys": [
+    "USD"
+   ],
+   "last_week": -5.88,
+   "week_so_far": 1.9,
+   "headline": "Federal Funds Rate \u00b7 Wed",
+   "oneliner": "Market fear eased: VIX down 2.1 to 21.7",
+   "story": "Microsoft moved \u22125.9% last week. Market fear eased: VIX down 2.1 to 21.7. Calmer markets bring buyers back to risk. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Microsoft. Lower than forecast: bullish.",
+   "drivers": [
+    {
+     "tag": "Fear",
+     "effect": "Bullish pressure",
+     "sign": 1,
+     "title": "Market fear eased: VIX down 2.1 to 21.7",
+     "why": "Calmer markets bring buyers back to risk.",
+     "src": "FRED",
+     "w": 1.0
+    },
+    {
+     "tag": "Yields",
+     "effect": "Bearish pressure",
+     "sign": -1,
+     "title": "US 10-year yields rose 0.07 pts last week, to 5.01%",
+     "why": "Rising yields make future profits worth less, which weighs on growth stocks.",
+     "src": "FRED",
+     "w": 0.77
+    }
+   ],
+   "events": [
+    {
+     "event": "Federal Funds Rate",
+     "country": "USD",
+     "day": "Wed",
+     "clock": "8:00 PM",
+     "time": "2026-12-09T20:00:00+01:00",
+     "forecast": "4.25%",
+     "previous": "4.00%",
+     "impact": "High",
+     "strength": 1.0,
+     "hot": {
+      "label": "higher than forecast",
+      "effect": "Bearish",
+      "why": "Raises the odds the Fed keeps rates high, which hits stocks hardest."
+     },
+     "soft": {
+      "label": "lower than forecast",
+      "effect": "Bullish",
+      "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
+     },
+     "outcome": null,
+     "key": "USD|Federal Funds Rate|2026-12-09",
+     "related": [
+      "FOMC Economic Projections",
+      "FOMC Statement",
+      "FOMC Press Conference"
+     ]
+    },
+    {
+     "event": "Core CPI m/m",
+     "country": "USD",
+     "day": "Thu",
+     "clock": "2:30 PM",
+     "time": "2026-12-10T14:30:00+01:00",
+     "forecast": "0.2%",
+     "previous": "0.3%",
+     "impact": "High",
+     "strength": 1.0,
+     "hot": {
+      "label": "hotter than expected",
+      "effect": "Bearish",
+      "why": "Raises the odds the Fed keeps rates high, which hits stocks hardest."
+     },
+     "soft": {
+      "label": "softer than expected",
+      "effect": "Bullish",
+      "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
+     },
+     "outcome": null,
+     "key": "USD|Core CPI m/m|2026-12-10",
+     "related": [
+      "Core CPI y/y",
+      "CPI m/m",
+      "CPI y/y"
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "day": "Mon",
+     "text": "+1.90%"
+    }
+   ],
+   "daily": [
+    {
+     "date": "2026-12-07",
+     "pct": 1.9
+    }
+   ]
+  },
+  {
+   "id": "AMZN",
+   "name": "Amazon",
+   "full": "AMZN",
+   "cat": "Stocks",
+   "ccys": [
+    "USD"
+   ],
+   "last_week": -1.34,
+   "week_so_far": 0.29,
+   "headline": "Federal Funds Rate \u00b7 Wed",
+   "oneliner": "Market fear eased: VIX down 2.1 to 21.7",
+   "story": "Amazon moved \u22121.3% last week. Market fear eased: VIX down 2.1 to 21.7. Calmer markets bring buyers back to risk. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Amazon. Lower than forecast: bullish.",
+   "drivers": [
+    {
+     "tag": "Fear",
+     "effect": "Bullish pressure",
+     "sign": 1,
+     "title": "Market fear eased: VIX down 2.1 to 21.7",
+     "why": "Calmer markets bring buyers back to risk.",
+     "src": "FRED",
+     "w": 1
+    },
+    {
+     "tag": "Yields",
+     "effect": "Bearish pressure",
+     "sign": -1,
+     "title": "US 10-year yields rose 0.07 pts last week, to 5.01%",
+     "why": "Rising yields make future profits worth less, which weighs on growth stocks.",
+     "src": "FRED",
+     "w": 0.84
+    }
+   ],
+   "events": [
+    {
+     "event": "Federal Funds Rate",
+     "country": "USD",
+     "day": "Wed",
+     "clock": "8:00 PM",
+     "time": "2026-12-09T20:00:00+01:00",
+     "forecast": "4.25%",
+     "previous": "4.00%",
+     "impact": "High",
+     "strength": 1.0,
+     "hot": {
+      "label": "higher than forecast",
+      "effect": "Bearish",
+      "why": "Raises the odds the Fed keeps rates high, which hits tech hardest."
+     },
+     "soft": {
+      "label": "lower than forecast",
+      "effect": "Bullish",
+      "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
+     },
+     "outcome": null,
+     "key": "USD|Federal Funds Rate|2026-12-09",
+     "related": [
+      "FOMC Economic Projections",
+      "FOMC Statement",
+      "FOMC Press Conference"
+     ]
+    },
+    {
+     "event": "Core CPI m/m",
+     "country": "USD",
+     "day": "Thu",
+     "clock": "2:30 PM",
+     "time": "2026-12-10T14:30:00+01:00",
+     "forecast": "0.2%",
+     "previous": "0.3%",
+     "impact": "High",
+     "strength": 1.0,
+     "hot": {
+      "label": "hotter than expected",
+      "effect": "Bearish",
+      "why": "Raises the odds the Fed keeps rates high, which hits tech hardest."
+     },
+     "soft": {
+      "label": "softer than expected",
+      "effect": "Bullish",
+      "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
+     },
+     "outcome": null,
+     "key": "USD|Core CPI m/m|2026-12-10",
+     "related": [
+      "Core CPI y/y",
+      "CPI m/m",
+      "CPI y/y"
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "day": "Mon",
+     "text": "+0.29%"
+    }
+   ],
+   "daily": [
+    {
+     "date": "2026-12-07",
+     "pct": 0.29
+    }
+   ]
+  },
+  {
+   "id": "GOOGL",
+   "name": "Alphabet (Google)",
+   "full": "GOOGL",
+   "cat": "Stocks",
+   "ccys": [
+    "USD"
+   ],
+   "last_week": -2.51,
+   "week_so_far": 0.83,
+   "headline": "Federal Funds Rate \u00b7 Wed",
+   "oneliner": "Market fear eased: VIX down 2.1 to 21.7",
+   "story": "Alphabet (Google) moved \u22122.5% last week. Market fear eased: VIX down 2.1 to 21.7. Calmer markets bring buyers back to risk. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Alphabet (Google). Lower than forecast: bullish.",
+   "drivers": [
+    {
+     "tag": "Fear",
+     "effect": "Bullish pressure",
+     "sign": 1,
+     "title": "Market fear eased: VIX down 2.1 to 21.7",
+     "why": "Calmer markets bring buyers back to risk.",
+     "src": "FRED",
+     "w": 1
+    },
+    {
+     "tag": "Yields",
+     "effect": "Bearish pressure",
+     "sign": -1,
+     "title": "US 10-year yields rose 0.07 pts last week, to 5.01%",
+     "why": "Rising yields make future profits worth less, which weighs on growth stocks.",
+     "src": "FRED",
+     "w": 0.84
+    }
+   ],
+   "events": [
+    {
+     "event": "Federal Funds Rate",
+     "country": "USD",
+     "day": "Wed",
+     "clock": "8:00 PM",
+     "time": "2026-12-09T20:00:00+01:00",
+     "forecast": "4.25%",
+     "previous": "4.00%",
+     "impact": "High",
+     "strength": 1.0,
+     "hot": {
+      "label": "higher than forecast",
+      "effect": "Bearish",
+      "why": "Raises the odds the Fed keeps rates high, which hits tech hardest."
+     },
+     "soft": {
+      "label": "lower than forecast",
+      "effect": "Bullish",
+      "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
+     },
+     "outcome": null,
+     "key": "USD|Federal Funds Rate|2026-12-09",
+     "related": [
+      "FOMC Economic Projections",
+      "FOMC Statement",
+      "FOMC Press Conference"
+     ]
+    },
+    {
+     "event": "Core CPI m/m",
+     "country": "USD",
+     "day": "Thu",
+     "clock": "2:30 PM",
+     "time": "2026-12-10T14:30:00+01:00",
+     "forecast": "0.2%",
+     "previous": "0.3%",
+     "impact": "High",
+     "strength": 1.0,
+     "hot": {
+      "label": "hotter than expected",
+      "effect": "Bearish",
+      "why": "Raises the odds the Fed keeps rates high, which hits tech hardest."
+     },
+     "soft": {
+      "label": "softer than expected",
+      "effect": "Bullish",
+      "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
+     },
+     "outcome": null,
+     "key": "USD|Core CPI m/m|2026-12-10",
+     "related": [
+      "Core CPI y/y",
+      "CPI m/m",
+      "CPI y/y"
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "day": "Mon",
+     "text": "+0.83%"
+    }
+   ],
+   "daily": [
+    {
+     "date": "2026-12-07",
+     "pct": 0.83
+    }
+   ]
+  },
+  {
+   "id": "META",
+   "name": "Meta",
+   "full": "META",
+   "cat": "Stocks",
+   "ccys": [
+    "USD"
+   ],
+   "last_week": 2.7,
+   "week_so_far": 3.98,
+   "headline": "Federal Funds Rate \u00b7 Wed",
+   "oneliner": "Market fear eased: VIX down 2.1 to 21.7",
+   "story": "Meta moved +2.7% last week. Market fear eased: VIX down 2.1 to 21.7. Calmer markets bring buyers back to risk. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Meta. Lower than forecast: bullish.",
+   "drivers": [
+    {
+     "tag": "Fear",
+     "effect": "Bullish pressure",
+     "sign": 1,
+     "title": "Market fear eased: VIX down 2.1 to 21.7",
+     "why": "Calmer markets bring buyers back to risk.",
+     "src": "FRED",
+     "w": 1
+    },
+    {
+     "tag": "Yields",
+     "effect": "Bearish pressure",
+     "sign": -1,
+     "title": "US 10-year yields rose 0.07 pts last week, to 5.01%",
+     "why": "Rising yields make future profits worth less, which weighs on growth stocks.",
+     "src": "FRED",
+     "w": 0.84
+    }
+   ],
+   "events": [
+    {
+     "event": "Federal Funds Rate",
+     "country": "USD",
+     "day": "Wed",
+     "clock": "8:00 PM",
+     "time": "2026-12-09T20:00:00+01:00",
+     "forecast": "4.25%",
+     "previous": "4.00%",
+     "impact": "High",
+     "strength": 1.0,
+     "hot": {
+      "label": "higher than forecast",
+      "effect": "Bearish",
+      "why": "Raises the odds the Fed keeps rates high, which hits tech hardest."
+     },
+     "soft": {
+      "label": "lower than forecast",
+      "effect": "Bullish",
+      "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
+     },
+     "outcome": null,
+     "key": "USD|Federal Funds Rate|2026-12-09",
+     "related": [
+      "FOMC Economic Projections",
+      "FOMC Statement",
+      "FOMC Press Conference"
+     ]
+    },
+    {
+     "event": "Core CPI m/m",
+     "country": "USD",
+     "day": "Thu",
+     "clock": "2:30 PM",
+     "time": "2026-12-10T14:30:00+01:00",
+     "forecast": "0.2%",
+     "previous": "0.3%",
+     "impact": "High",
+     "strength": 1.0,
+     "hot": {
+      "label": "hotter than expected",
+      "effect": "Bearish",
+      "why": "Raises the odds the Fed keeps rates high, which hits tech hardest."
+     },
+     "soft": {
+      "label": "softer than expected",
+      "effect": "Bullish",
+      "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
+     },
+     "outcome": null,
+     "key": "USD|Core CPI m/m|2026-12-10",
+     "related": [
+      "Core CPI y/y",
+      "CPI m/m",
+      "CPI y/y"
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "day": "Mon",
+     "text": "+3.98%"
+    }
+   ],
+   "daily": [
+    {
+     "date": "2026-12-07",
+     "pct": 3.98
+    }
+   ]
+  },
+  {
+   "id": "AVGO",
+   "name": "Broadcom",
+   "full": "AVGO",
+   "cat": "Stocks",
+   "ccys": [
+    "USD"
+   ],
+   "last_week": -4.34,
+   "week_so_far": -2.19,
+   "headline": "Federal Funds Rate \u00b7 Wed",
+   "oneliner": "Market fear eased: VIX down 2.1 to 21.7",
+   "story": "Broadcom moved \u22124.3% last week. Market fear eased: VIX down 2.1 to 21.7. Calmer markets bring buyers back to risk. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Broadcom. Lower than forecast: bullish.",
+   "drivers": [
+    {
+     "tag": "Fear",
+     "effect": "Bullish pressure",
+     "sign": 1,
+     "title": "Market fear eased: VIX down 2.1 to 21.7",
+     "why": "Calmer markets bring buyers back to risk.",
+     "src": "FRED",
+     "w": 1
+    },
+    {
+     "tag": "Yields",
+     "effect": "Bearish pressure",
+     "sign": -1,
+     "title": "US 10-year yields rose 0.07 pts last week, to 5.01%",
+     "why": "Rising yields make future profits worth less, which weighs on growth stocks.",
+     "src": "FRED",
+     "w": 0.9099999999999999
+    }
+   ],
+   "events": [
+    {
+     "event": "Federal Funds Rate",
+     "country": "USD",
+     "day": "Wed",
+     "clock": "8:00 PM",
+     "time": "2026-12-09T20:00:00+01:00",
+     "forecast": "4.25%",
+     "previous": "4.00%",
+     "impact": "High",
+     "strength": 1.0,
+     "hot": {
+      "label": "higher than forecast",
+      "effect": "Bearish",
+      "why": "Raises the odds the Fed keeps rates high, which hits tech hardest."
+     },
+     "soft": {
+      "label": "lower than forecast",
+      "effect": "Bullish",
+      "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
+     },
+     "outcome": null,
+     "key": "USD|Federal Funds Rate|2026-12-09",
+     "related": [
+      "FOMC Economic Projections",
+      "FOMC Statement",
+      "FOMC Press Conference"
+     ]
+    },
+    {
+     "event": "Core CPI m/m",
+     "country": "USD",
+     "day": "Thu",
+     "clock": "2:30 PM",
+     "time": "2026-12-10T14:30:00+01:00",
+     "forecast": "0.2%",
+     "previous": "0.3%",
+     "impact": "High",
+     "strength": 1.0,
+     "hot": {
+      "label": "hotter than expected",
+      "effect": "Bearish",
+      "why": "Raises the odds the Fed keeps rates high, which hits tech hardest."
+     },
+     "soft": {
+      "label": "softer than expected",
+      "effect": "Bullish",
+      "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
+     },
+     "outcome": null,
+     "key": "USD|Core CPI m/m|2026-12-10",
+     "related": [
+      "Core CPI y/y",
+      "CPI m/m",
+      "CPI y/y"
+     ]
+    },
+    {
+     "event": "Broadcom Inc. earnings",
+     "day": "Wed",
+     "clock": "after the close",
+     "hot": {
+      "label": "beats expectations",
+      "effect": "Bullish",
+      "why": "Strong results lift the stock and the index around it."
+     },
+     "soft": {
+      "label": "misses or guides lower",
+      "effect": "Bearish",
+      "why": "A miss from a big name drags its sector down."
+     },
+     "strength": 0.9,
+     "time": "2026-12-09",
+     "forecast": "EPS $3.45",
+     "outcome": null
+    }
+   ],
+   "notes": [
+    {
+     "day": "Mon",
+     "text": "\u22122.19%"
+    }
+   ],
+   "daily": [
+    {
+     "date": "2026-12-07",
+     "pct": -2.19
+    }
+   ]
+  },
+  {
+   "id": "TSLA",
+   "name": "Tesla",
+   "full": "TSLA",
+   "cat": "Stocks",
+   "ccys": [
+    "USD"
+   ],
+   "last_week": -11.02,
+   "week_so_far": -10.36,
+   "headline": "Federal Funds Rate \u00b7 Wed",
+   "oneliner": "Market fear eased: VIX down 2.1 to 21.7",
+   "story": "Tesla moved \u221211.0% last week. Market fear eased: VIX down 2.1 to 21.7. Calmer markets bring buyers back to risk. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Tesla. Lower than forecast: bullish.",
+   "drivers": [
+    {
+     "tag": "Fear",
+     "effect": "Bullish pressure",
+     "sign": 1,
+     "title": "Market fear eased: VIX down 2.1 to 21.7",
+     "why": "Calmer markets bring buyers back to risk.",
+     "src": "FRED",
+     "w": 1
+    },
+    {
+     "tag": "Yields",
+     "effect": "Bearish pressure",
+     "sign": -1,
+     "title": "US 10-year yields rose 0.07 pts last week, to 5.01%",
+     "why": "Rising yields make future profits worth less, which weighs on growth stocks.",
+     "src": "FRED",
+     "w": 0.9099999999999999
+    }
+   ],
+   "events": [
+    {
+     "event": "Federal Funds Rate",
+     "country": "USD",
+     "day": "Wed",
+     "clock": "8:00 PM",
+     "time": "2026-12-09T20:00:00+01:00",
+     "forecast": "4.25%",
+     "previous": "4.00%",
+     "impact": "High",
+     "strength": 1.0,
+     "hot": {
+      "label": "higher than forecast",
+      "effect": "Bearish",
+      "why": "Raises the odds the Fed keeps rates high, which hits tech hardest."
+     },
+     "soft": {
+      "label": "lower than forecast",
+      "effect": "Bullish",
+      "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
+     },
+     "outcome": null,
+     "key": "USD|Federal Funds Rate|2026-12-09",
+     "related": [
+      "FOMC Economic Projections",
+      "FOMC Statement",
+      "FOMC Press Conference"
+     ]
+    },
+    {
+     "event": "Core CPI m/m",
+     "country": "USD",
+     "day": "Thu",
+     "clock": "2:30 PM",
+     "time": "2026-12-10T14:30:00+01:00",
+     "forecast": "0.2%",
+     "previous": "0.3%",
+     "impact": "High",
+     "strength": 1.0,
+     "hot": {
+      "label": "hotter than expected",
+      "effect": "Bearish",
+      "why": "Raises the odds the Fed keeps rates high, which hits tech hardest."
+     },
+     "soft": {
+      "label": "softer than expected",
+      "effect": "Bullish",
+      "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
+     },
+     "outcome": null,
+     "key": "USD|Core CPI m/m|2026-12-10",
+     "related": [
+      "Core CPI y/y",
+      "CPI m/m",
+      "CPI y/y"
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "day": "Mon",
+     "text": "\u221210.36%"
+    }
+   ],
+   "daily": [
+    {
+     "date": "2026-12-07",
+     "pct": -10.36
+    }
+   ]
+  },
+  {
+   "id": "BRKB",
+   "name": "Berkshire Hathaway",
+   "full": "BRK.B",
+   "cat": "Stocks",
+   "ccys": [
+    "USD"
+   ],
+   "last_week": 0.38,
+   "week_so_far": -0.97,
+   "headline": "Federal Funds Rate \u00b7 Wed",
+   "oneliner": "Market fear eased: VIX down 2.1 to 21.7",
+   "story": "Berkshire Hathaway moved +0.4% last week. Market fear eased: VIX down 2.1 to 21.7. Calmer markets bring buyers back to risk. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Berkshire Hathaway. Lower than forecast: bullish.",
+   "drivers": [
+    {
+     "tag": "Fear",
+     "effect": "Bullish pressure",
+     "sign": 1,
+     "title": "Market fear eased: VIX down 2.1 to 21.7",
+     "why": "Calmer markets bring buyers back to risk.",
+     "src": "FRED",
+     "w": 0.7
+    },
+    {
+     "tag": "Yields",
+     "effect": "Mildly bearish pressure",
+     "sign": -1,
+     "title": "US 10-year yields rose 0.07 pts last week, to 5.01%",
+     "why": "Rising yields make future profits worth less, which weighs on growth stocks.",
+     "src": "FRED",
+     "w": 0.35
+    }
+   ],
+   "events": [
+    {
+     "event": "Federal Funds Rate",
+     "country": "USD",
+     "day": "Wed",
+     "clock": "8:00 PM",
+     "time": "2026-12-09T20:00:00+01:00",
+     "forecast": "4.25%",
+     "previous": "4.00%",
+     "impact": "High",
+     "strength": 0.5,
+     "hot": {
+      "label": "higher than forecast",
+      "effect": "Bearish",
+      "why": "Raises the odds the Fed keeps rates high, which hits stocks hardest."
+     },
+     "soft": {
+      "label": "lower than forecast",
+      "effect": "Bullish",
+      "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
+     },
+     "outcome": null,
+     "key": "USD|Federal Funds Rate|2026-12-09",
+     "related": [
+      "FOMC Economic Projections",
+      "FOMC Statement",
+      "FOMC Press Conference"
+     ]
+    },
+    {
+     "event": "Core CPI m/m",
+     "country": "USD",
+     "day": "Thu",
+     "clock": "2:30 PM",
+     "time": "2026-12-10T14:30:00+01:00",
+     "forecast": "0.2%",
+     "previous": "0.3%",
+     "impact": "High",
+     "strength": 0.5,
+     "hot": {
+      "label": "hotter than expected",
+      "effect": "Bearish",
+      "why": "Raises the odds the Fed keeps rates high, which hits stocks hardest."
+     },
+     "soft": {
+      "label": "softer than expected",
+      "effect": "Bullish",
+      "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
+     },
+     "outcome": null,
+     "key": "USD|Core CPI m/m|2026-12-10",
+     "related": [
+      "Core CPI y/y",
+      "CPI m/m",
+      "CPI y/y"
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "day": "Mon",
+     "text": "\u22120.97%"
+    }
+   ],
+   "daily": [
+    {
+     "date": "2026-12-07",
+     "pct": -0.97
+    }
+   ]
+  },
+  {
+   "id": "JPM",
+   "name": "JPMorgan Chase",
+   "full": "JPM",
+   "cat": "Stocks",
+   "ccys": [
+    "USD"
+   ],
+   "last_week": -2.34,
+   "week_so_far": -0.97,
+   "headline": "Federal Funds Rate \u00b7 Wed",
+   "oneliner": "Market fear eased: VIX down 2.1 to 21.7",
+   "story": "JPMorgan Chase moved \u22122.3% last week. Market fear eased: VIX down 2.1 to 21.7. Calmer markets bring buyers back to risk. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: mildly bearish for JPMorgan Chase. Lower than forecast: mildly bullish.",
+   "drivers": [
+    {
+     "tag": "Fear",
+     "effect": "Bullish pressure",
+     "sign": 1,
+     "title": "Market fear eased: VIX down 2.1 to 21.7",
+     "why": "Calmer markets bring buyers back to risk.",
+     "src": "FRED",
+     "w": 0.9
+    },
+    {
+     "tag": "Yields",
+     "effect": "Mildly bearish pressure",
+     "sign": -1,
+     "title": "US 10-year yields rose 0.07 pts last week, to 5.01%",
+     "why": "Rising yields make future profits worth less, which weighs on growth stocks.",
+     "src": "FRED",
+     "w": 0.27999999999999997
+    }
+   ],
+   "events": [
+    {
+     "event": "Federal Funds Rate",
+     "country": "USD",
+     "day": "Wed",
+     "clock": "8:00 PM",
+     "time": "2026-12-09T20:00:00+01:00",
+     "forecast": "4.25%",
+     "previous": "4.00%",
+     "impact": "High",
+     "strength": 0.4,
+     "hot": {
+      "label": "higher than forecast",
+      "effect": "Mildly bearish",
+      "why": "Raises the odds the Fed keeps rates high, which hits stocks hardest."
+     },
+     "soft": {
+      "label": "lower than forecast",
+      "effect": "Mildly bullish",
+      "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
+     },
+     "outcome": null,
+     "key": "USD|Federal Funds Rate|2026-12-09",
+     "related": [
+      "FOMC Economic Projections",
+      "FOMC Statement",
+      "FOMC Press Conference"
+     ]
+    },
+    {
+     "event": "Core CPI m/m",
+     "country": "USD",
+     "day": "Thu",
+     "clock": "2:30 PM",
+     "time": "2026-12-10T14:30:00+01:00",
+     "forecast": "0.2%",
+     "previous": "0.3%",
+     "impact": "High",
+     "strength": 0.4,
+     "hot": {
+      "label": "hotter than expected",
+      "effect": "Mildly bearish",
+      "why": "Raises the odds the Fed keeps rates high, which hits stocks hardest."
+     },
+     "soft": {
+      "label": "softer than expected",
+      "effect": "Mildly bullish",
+      "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
+     },
+     "outcome": null,
+     "key": "USD|Core CPI m/m|2026-12-10",
+     "related": [
+      "Core CPI y/y",
+      "CPI m/m",
+      "CPI y/y"
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "day": "Mon",
+     "text": "\u22120.97%"
+    }
+   ],
+   "daily": [
+    {
+     "date": "2026-12-07",
+     "pct": -0.97
+    }
+   ]
+  },
+  {
+   "id": "LLY",
+   "name": "Eli Lilly",
+   "full": "LLY",
+   "cat": "Stocks",
+   "ccys": [
+    "USD"
+   ],
+   "last_week": 2.45,
+   "week_so_far": 0.31,
+   "headline": "Federal Funds Rate \u00b7 Wed",
+   "oneliner": "Market fear eased: VIX down 2.1 to 21.7",
+   "story": "Eli Lilly moved +2.5% last week. Market fear eased: VIX down 2.1 to 21.7. Calmer markets bring buyers back to risk. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Eli Lilly. Lower than forecast: bullish.",
+   "drivers": [
+    {
+     "tag": "Fear",
+     "effect": "Bullish pressure",
+     "sign": 1,
+     "title": "Market fear eased: VIX down 2.1 to 21.7",
+     "why": "Calmer markets bring buyers back to risk.",
+     "src": "FRED",
+     "w": 0.8
+    },
+    {
+     "tag": "Yields",
+     "effect": "Bearish pressure",
+     "sign": -1,
+     "title": "US 10-year yields rose 0.07 pts last week, to 5.01%",
+     "why": "Rising yields make future profits worth less, which weighs on growth stocks.",
+     "src": "FRED",
+     "w": 0.5599999999999999
+    }
+   ],
+   "events": [
+    {
+     "event": "Federal Funds Rate",
+     "country": "USD",
+     "day": "Wed",
+     "clock": "8:00 PM",
+     "time": "2026-12-09T20:00:00+01:00",
+     "forecast": "4.25%",
+     "previous": "4.00%",
+     "impact": "High",
+     "strength": 0.8,
+     "hot": {
+      "label": "higher than forecast",
+      "effect": "Bearish",
+      "why": "Raises the odds the Fed keeps rates high, which hits stocks hardest."
+     },
+     "soft": {
+      "label": "lower than forecast",
+      "effect": "Bullish",
+      "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
+     },
+     "outcome": null,
+     "key": "USD|Federal Funds Rate|2026-12-09",
+     "related": [
+      "FOMC Economic Projections",
+      "FOMC Statement",
+      "FOMC Press Conference"
+     ]
+    },
+    {
+     "event": "Core CPI m/m",
+     "country": "USD",
+     "day": "Thu",
+     "clock": "2:30 PM",
+     "time": "2026-12-10T14:30:00+01:00",
+     "forecast": "0.2%",
+     "previous": "0.3%",
+     "impact": "High",
+     "strength": 0.8,
+     "hot": {
+      "label": "hotter than expected",
+      "effect": "Bearish",
+      "why": "Raises the odds the Fed keeps rates high, which hits stocks hardest."
+     },
+     "soft": {
+      "label": "softer than expected",
+      "effect": "Bullish",
+      "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
+     },
+     "outcome": null,
+     "key": "USD|Core CPI m/m|2026-12-10",
+     "related": [
+      "Core CPI y/y",
+      "CPI m/m",
+      "CPI y/y"
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "day": "Mon",
+     "text": "+0.31%"
+    }
+   ],
+   "daily": [
+    {
+     "date": "2026-12-07",
+     "pct": 0.31
+    }
+   ]
+  },
+  {
+   "id": "V",
+   "name": "Visa",
+   "full": "V",
+   "cat": "Stocks",
+   "ccys": [
+    "USD"
+   ],
+   "last_week": 1.12,
+   "week_so_far": 0.6,
+   "headline": "Federal Funds Rate \u00b7 Wed",
+   "oneliner": "Market fear eased: VIX down 2.1 to 21.7",
+   "story": "Visa moved +1.1% last week. Market fear eased: VIX down 2.1 to 21.7. Calmer markets bring buyers back to risk. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Visa. Lower than forecast: bullish.",
+   "drivers": [
+    {
+     "tag": "Fear",
+     "effect": "Bullish pressure",
+     "sign": 1,
+     "title": "Market fear eased: VIX down 2.1 to 21.7",
+     "why": "Calmer markets bring buyers back to risk.",
+     "src": "FRED",
+     "w": 0.9
+    },
+    {
+     "tag": "Yields",
+     "effect": "Bearish pressure",
+     "sign": -1,
+     "title": "US 10-year yields rose 0.07 pts last week, to 5.01%",
+     "why": "Rising yields make future profits worth less, which weighs on growth stocks.",
+     "src": "FRED",
+     "w": 0.5599999999999999
+    }
+   ],
+   "events": [
+    {
+     "event": "Federal Funds Rate",
+     "country": "USD",
+     "day": "Wed",
+     "clock": "8:00 PM",
+     "time": "2026-12-09T20:00:00+01:00",
+     "forecast": "4.25%",
+     "previous": "4.00%",
+     "impact": "High",
+     "strength": 0.8,
+     "hot": {
+      "label": "higher than forecast",
+      "effect": "Bearish",
+      "why": "Raises the odds the Fed keeps rates high, which hits stocks hardest."
+     },
+     "soft": {
+      "label": "lower than forecast",
+      "effect": "Bullish",
+      "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
+     },
+     "outcome": null,
+     "key": "USD|Federal Funds Rate|2026-12-09",
+     "related": [
+      "FOMC Economic Projections",
+      "FOMC Statement",
+      "FOMC Press Conference"
+     ]
+    },
+    {
+     "event": "Core CPI m/m",
+     "country": "USD",
+     "day": "Thu",
+     "clock": "2:30 PM",
+     "time": "2026-12-10T14:30:00+01:00",
+     "forecast": "0.2%",
+     "previous": "0.3%",
+     "impact": "High",
+     "strength": 0.8,
+     "hot": {
+      "label": "hotter than expected",
+      "effect": "Bearish",
+      "why": "Raises the odds the Fed keeps rates high, which hits stocks hardest."
+     },
+     "soft": {
+      "label": "softer than expected",
+      "effect": "Bullish",
+      "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
+     },
+     "outcome": null,
+     "key": "USD|Core CPI m/m|2026-12-10",
+     "related": [
+      "Core CPI y/y",
+      "CPI m/m",
+      "CPI y/y"
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "day": "Mon",
+     "text": "+0.60%"
+    }
+   ],
+   "daily": [
+    {
+     "date": "2026-12-07",
+     "pct": 0.6
+    }
+   ]
+  },
+  {
+   "id": "MA",
+   "name": "Mastercard",
+   "full": "MA",
+   "cat": "Stocks",
+   "ccys": [
+    "USD"
+   ],
+   "last_week": 1.62,
+   "week_so_far": 0.97,
+   "headline": "Federal Funds Rate \u00b7 Wed",
+   "oneliner": "Market fear eased: VIX down 2.1 to 21.7",
+   "story": "Mastercard moved +1.6% last week. Market fear eased: VIX down 2.1 to 21.7. Calmer markets bring buyers back to risk. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Mastercard. Lower than forecast: bullish.",
+   "drivers": [
+    {
+     "tag": "Fear",
+     "effect": "Bullish pressure",
+     "sign": 1,
+     "title": "Market fear eased: VIX down 2.1 to 21.7",
+     "why": "Calmer markets bring buyers back to risk.",
+     "src": "FRED",
+     "w": 0.9
+    },
+    {
+     "tag": "Yields",
+     "effect": "Bearish pressure",
+     "sign": -1,
+     "title": "US 10-year yields rose 0.07 pts last week, to 5.01%",
+     "why": "Rising yields make future profits worth less, which weighs on growth stocks.",
+     "src": "FRED",
+     "w": 0.5599999999999999
+    }
+   ],
+   "events": [
+    {
+     "event": "Federal Funds Rate",
+     "country": "USD",
+     "day": "Wed",
+     "clock": "8:00 PM",
+     "time": "2026-12-09T20:00:00+01:00",
+     "forecast": "4.25%",
+     "previous": "4.00%",
+     "impact": "High",
+     "strength": 0.8,
+     "hot": {
+      "label": "higher than forecast",
+      "effect": "Bearish",
+      "why": "Raises the odds the Fed keeps rates high, which hits stocks hardest."
+     },
+     "soft": {
+      "label": "lower than forecast",
+      "effect": "Bullish",
+      "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
+     },
+     "outcome": null,
+     "key": "USD|Federal Funds Rate|2026-12-09",
+     "related": [
+      "FOMC Economic Projections",
+      "FOMC Statement",
+      "FOMC Press Conference"
+     ]
+    },
+    {
+     "event": "Core CPI m/m",
+     "country": "USD",
+     "day": "Thu",
+     "clock": "2:30 PM",
+     "time": "2026-12-10T14:30:00+01:00",
+     "forecast": "0.2%",
+     "previous": "0.3%",
+     "impact": "High",
+     "strength": 0.8,
+     "hot": {
+      "label": "hotter than expected",
+      "effect": "Bearish",
+      "why": "Raises the odds the Fed keeps rates high, which hits stocks hardest."
+     },
+     "soft": {
+      "label": "softer than expected",
+      "effect": "Bullish",
+      "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
+     },
+     "outcome": null,
+     "key": "USD|Core CPI m/m|2026-12-10",
+     "related": [
+      "Core CPI y/y",
+      "CPI m/m",
+      "CPI y/y"
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "day": "Mon",
+     "text": "+0.97%"
+    }
+   ],
+   "daily": [
+    {
+     "date": "2026-12-07",
+     "pct": 0.97
+    }
+   ]
+  },
+  {
+   "id": "WMT",
+   "name": "Walmart",
+   "full": "WMT",
+   "cat": "Stocks",
+   "ccys": [
+    "USD"
+   ],
+   "last_week": -3.31,
+   "week_so_far": -0.82,
+   "headline": "Federal Funds Rate \u00b7 Wed",
+   "oneliner": "Market fear eased: VIX down 2.1 to 21.7",
+   "story": "Walmart moved \u22123.3% last week. Market fear eased: VIX down 2.1 to 21.7. Calmer markets bring buyers back to risk. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Walmart. Lower than forecast: bullish.",
+   "drivers": [
+    {
+     "tag": "Fear",
+     "effect": "Bullish pressure",
+     "sign": 1,
+     "title": "Market fear eased: VIX down 2.1 to 21.7",
+     "why": "Calmer markets bring buyers back to risk.",
+     "src": "FRED",
+     "w": 0.6
+    },
+    {
+     "tag": "Yields",
+     "effect": "Mildly bearish pressure",
+     "sign": -1,
+     "title": "US 10-year yields rose 0.07 pts last week, to 5.01%",
+     "why": "Rising yields make future profits worth less, which weighs on growth stocks.",
+     "src": "FRED",
+     "w": 0.35
+    }
+   ],
+   "events": [
+    {
+     "event": "Federal Funds Rate",
+     "country": "USD",
+     "day": "Wed",
+     "clock": "8:00 PM",
+     "time": "2026-12-09T20:00:00+01:00",
+     "forecast": "4.25%",
+     "previous": "4.00%",
+     "impact": "High",
+     "strength": 0.5,
+     "hot": {
+      "label": "higher than forecast",
+      "effect": "Bearish",
+      "why": "Raises the odds the Fed keeps rates high, which hits stocks hardest."
+     },
+     "soft": {
+      "label": "lower than forecast",
+      "effect": "Bullish",
+      "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
+     },
+     "outcome": null,
+     "key": "USD|Federal Funds Rate|2026-12-09",
+     "related": [
+      "FOMC Economic Projections",
+      "FOMC Statement",
+      "FOMC Press Conference"
+     ]
+    },
+    {
+     "event": "Core CPI m/m",
+     "country": "USD",
+     "day": "Thu",
+     "clock": "2:30 PM",
+     "time": "2026-12-10T14:30:00+01:00",
+     "forecast": "0.2%",
+     "previous": "0.3%",
+     "impact": "High",
+     "strength": 0.5,
+     "hot": {
+      "label": "hotter than expected",
+      "effect": "Bearish",
+      "why": "Raises the odds the Fed keeps rates high, which hits stocks hardest."
+     },
+     "soft": {
+      "label": "softer than expected",
+      "effect": "Bullish",
+      "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
+     },
+     "outcome": null,
+     "key": "USD|Core CPI m/m|2026-12-10",
+     "related": [
+      "Core CPI y/y",
+      "CPI m/m",
+      "CPI y/y"
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "day": "Mon",
+     "text": "\u22120.82%"
+    }
+   ],
+   "daily": [
+    {
+     "date": "2026-12-07",
+     "pct": -0.82
+    }
+   ]
+  },
+  {
+   "id": "ORCL",
+   "name": "Oracle",
+   "full": "ORCL",
+   "cat": "Stocks",
+   "ccys": [
+    "USD"
+   ],
+   "last_week": -14.16,
+   "week_so_far": -2.79,
+   "headline": "Federal Funds Rate \u00b7 Wed",
+   "oneliner": "Market fear eased: VIX down 2.1 to 21.7",
+   "story": "Oracle moved \u221214.2% last week. Market fear eased: VIX down 2.1 to 21.7. Calmer markets bring buyers back to risk. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Oracle. Lower than forecast: bullish.",
+   "drivers": [
+    {
+     "tag": "Fear",
+     "effect": "Bullish pressure",
+     "sign": 1,
+     "title": "Market fear eased: VIX down 2.1 to 21.7",
+     "why": "Calmer markets bring buyers back to risk.",
+     "src": "FRED",
+     "w": 1
+    },
+    {
+     "tag": "Yields",
+     "effect": "Bearish pressure",
+     "sign": -1,
+     "title": "US 10-year yields rose 0.07 pts last week, to 5.01%",
+     "why": "Rising yields make future profits worth less, which weighs on growth stocks.",
+     "src": "FRED",
+     "w": 0.84
+    }
+   ],
+   "events": [
+    {
+     "event": "Federal Funds Rate",
+     "country": "USD",
+     "day": "Wed",
+     "clock": "8:00 PM",
+     "time": "2026-12-09T20:00:00+01:00",
+     "forecast": "4.25%",
+     "previous": "4.00%",
+     "impact": "High",
+     "strength": 1.0,
+     "hot": {
+      "label": "higher than forecast",
+      "effect": "Bearish",
+      "why": "Raises the odds the Fed keeps rates high, which hits tech hardest."
+     },
+     "soft": {
+      "label": "lower than forecast",
+      "effect": "Bullish",
+      "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
+     },
+     "outcome": null,
+     "key": "USD|Federal Funds Rate|2026-12-09",
+     "related": [
+      "FOMC Economic Projections",
+      "FOMC Statement",
+      "FOMC Press Conference"
+     ]
+    },
+    {
+     "event": "Core CPI m/m",
+     "country": "USD",
+     "day": "Thu",
+     "clock": "2:30 PM",
+     "time": "2026-12-10T14:30:00+01:00",
+     "forecast": "0.2%",
+     "previous": "0.3%",
+     "impact": "High",
+     "strength": 1.0,
+     "hot": {
+      "label": "hotter than expected",
+      "effect": "Bearish",
+      "why": "Raises the odds the Fed keeps rates high, which hits tech hardest."
+     },
+     "soft": {
+      "label": "softer than expected",
+      "effect": "Bullish",
+      "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
+     },
+     "outcome": null,
+     "key": "USD|Core CPI m/m|2026-12-10",
+     "related": [
+      "Core CPI y/y",
+      "CPI m/m",
+      "CPI y/y"
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "day": "Mon",
+     "text": "\u22122.79%"
+    }
+   ],
+   "daily": [
+    {
+     "date": "2026-12-07",
+     "pct": -2.79
+    }
+   ]
+  },
+  {
+   "id": "NFLX",
+   "name": "Netflix",
+   "full": "NFLX",
+   "cat": "Stocks",
+   "ccys": [
+    "USD"
+   ],
+   "last_week": -4.22,
+   "week_so_far": 1.72,
+   "headline": "Federal Funds Rate \u00b7 Wed",
+   "oneliner": "Market fear eased: VIX down 2.1 to 21.7",
+   "story": "Netflix moved \u22124.2% last week. Market fear eased: VIX down 2.1 to 21.7. Calmer markets bring buyers back to risk. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Netflix. Lower than forecast: bullish.",
+   "drivers": [
+    {
+     "tag": "Fear",
+     "effect": "Bullish pressure",
+     "sign": 1,
+     "title": "Market fear eased: VIX down 2.1 to 21.7",
+     "why": "Calmer markets bring buyers back to risk.",
+     "src": "FRED",
+     "w": 1
+    },
+    {
+     "tag": "Yields",
+     "effect": "Bearish pressure",
+     "sign": -1,
+     "title": "US 10-year yields rose 0.07 pts last week, to 5.01%",
+     "why": "Rising yields make future profits worth less, which weighs on growth stocks.",
+     "src": "FRED",
+     "w": 0.77
+    }
+   ],
+   "events": [
+    {
+     "event": "Federal Funds Rate",
+     "country": "USD",
+     "day": "Wed",
+     "clock": "8:00 PM",
+     "time": "2026-12-09T20:00:00+01:00",
+     "forecast": "4.25%",
+     "previous": "4.00%",
+     "impact": "High",
+     "strength": 1.0,
+     "hot": {
+      "label": "higher than forecast",
+      "effect": "Bearish",
+      "why": "Raises the odds the Fed keeps rates high, which hits stocks hardest."
+     },
+     "soft": {
+      "label": "lower than forecast",
+      "effect": "Bullish",
+      "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
+     },
+     "outcome": null,
+     "key": "USD|Federal Funds Rate|2026-12-09",
+     "related": [
+      "FOMC Economic Projections",
+      "FOMC Statement",
+      "FOMC Press Conference"
+     ]
+    },
+    {
+     "event": "Core CPI m/m",
+     "country": "USD",
+     "day": "Thu",
+     "clock": "2:30 PM",
+     "time": "2026-12-10T14:30:00+01:00",
+     "forecast": "0.2%",
+     "previous": "0.3%",
+     "impact": "High",
+     "strength": 1.0,
+     "hot": {
+      "label": "hotter than expected",
+      "effect": "Bearish",
+      "why": "Raises the odds the Fed keeps rates high, which hits stocks hardest."
+     },
+     "soft": {
+      "label": "softer than expected",
+      "effect": "Bullish",
+      "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
+     },
+     "outcome": null,
+     "key": "USD|Core CPI m/m|2026-12-10",
+     "related": [
+      "Core CPI y/y",
+      "CPI m/m",
+      "CPI y/y"
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "day": "Mon",
+     "text": "+1.72%"
+    }
+   ],
+   "daily": [
+    {
+     "date": "2026-12-07",
+     "pct": 1.72
+    }
+   ]
+  },
+  {
+   "id": "XOM",
+   "name": "Exxon Mobil",
+   "full": "XOM",
+   "cat": "Stocks",
+   "ccys": [
+    "USD"
+   ],
+   "last_week": 0.4,
+   "week_so_far": -0.09,
+   "headline": "Federal Funds Rate \u00b7 Wed",
+   "oneliner": "Market fear eased: VIX down 2.1 to 21.7",
+   "story": "Exxon Mobil moved +0.4% last week. Market fear eased: VIX down 2.1 to 21.7. Calmer markets bring buyers back to risk. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: mildly bearish for Exxon Mobil. Lower than forecast: mildly bullish.",
+   "drivers": [
+    {
+     "tag": "Fear",
+     "effect": "Bullish pressure",
+     "sign": 1,
+     "title": "Market fear eased: VIX down 2.1 to 21.7",
+     "why": "Calmer markets bring buyers back to risk.",
+     "src": "FRED",
+     "w": 0.7
+    }
+   ],
+   "events": [
+    {
+     "event": "Federal Funds Rate",
+     "country": "USD",
+     "day": "Wed",
+     "clock": "8:00 PM",
+     "time": "2026-12-09T20:00:00+01:00",
+     "forecast": "4.25%",
+     "previous": "4.00%",
+     "impact": "High",
+     "strength": 0.3,
+     "hot": {
+      "label": "higher than forecast",
+      "effect": "Mildly bearish",
+      "why": "Raises the odds the Fed keeps rates high, which hits stocks hardest."
+     },
+     "soft": {
+      "label": "lower than forecast",
+      "effect": "Mildly bullish",
+      "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
+     },
+     "outcome": null,
+     "key": "USD|Federal Funds Rate|2026-12-09",
+     "related": [
+      "FOMC Economic Projections",
+      "FOMC Statement",
+      "FOMC Press Conference"
+     ]
+    },
+    {
+     "event": "Core CPI m/m",
+     "country": "USD",
+     "day": "Thu",
+     "clock": "2:30 PM",
+     "time": "2026-12-10T14:30:00+01:00",
+     "forecast": "0.2%",
+     "previous": "0.3%",
+     "impact": "High",
+     "strength": 0.3,
+     "hot": {
+      "label": "hotter than expected",
+      "effect": "Mildly bearish",
+      "why": "Raises the odds the Fed keeps rates high, which hits stocks hardest."
+     },
+     "soft": {
+      "label": "softer than expected",
+      "effect": "Mildly bullish",
+      "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
+     },
+     "outcome": null,
+     "key": "USD|Core CPI m/m|2026-12-10",
+     "related": [
+      "Core CPI y/y",
+      "CPI m/m",
+      "CPI y/y"
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "day": "Mon",
+     "text": "\u22120.09%"
+    }
+   ],
+   "daily": [
+    {
+     "date": "2026-12-07",
+     "pct": -0.09
+    }
+   ]
+  },
+  {
+   "id": "COST",
+   "name": "Costco",
+   "full": "COST",
+   "cat": "Stocks",
+   "ccys": [
+    "USD"
+   ],
+   "last_week": 1.57,
+   "week_so_far": -0.75,
+   "headline": "Costco Wholesale Corporation earnings \u00b7 Thu",
+   "oneliner": "Market fear eased: VIX down 2.1 to 21.7",
+   "story": "Costco moved +1.6% last week. Market fear eased: VIX down 2.1 to 21.7. Calmer markets bring buyers back to risk. The big one this week is Costco Wholesale Corporation earnings on Thu (forecast EPS $4.90). Beats expectations: bullish for Costco. Misses or guides lower: bearish.",
+   "drivers": [
+    {
+     "tag": "Fear",
+     "effect": "Bullish pressure",
+     "sign": 1,
+     "title": "Market fear eased: VIX down 2.1 to 21.7",
+     "why": "Calmer markets bring buyers back to risk.",
+     "src": "FRED",
+     "w": 0.7
+    },
+    {
+     "tag": "Yields",
+     "effect": "Bearish pressure",
+     "sign": -1,
+     "title": "US 10-year yields rose 0.07 pts last week, to 5.01%",
+     "why": "Rising yields make future profits worth less, which weighs on growth stocks.",
+     "src": "FRED",
+     "w": 0.5599999999999999
+    }
+   ],
+   "events": [
+    {
+     "event": "Costco Wholesale Corporation earnings",
+     "day": "Thu",
+     "clock": "after the close",
+     "hot": {
+      "label": "beats expectations",
+      "effect": "Bullish",
+      "why": "Strong results lift the stock and the index around it."
+     },
+     "soft": {
+      "label": "misses or guides lower",
+      "effect": "Bearish",
+      "why": "A miss from a big name drags its sector down."
+     },
+     "strength": 0.9,
+     "time": "2026-12-10",
+     "forecast": "EPS $4.90",
+     "outcome": null
+    },
+    {
+     "event": "Federal Funds Rate",
+     "country": "USD",
+     "day": "Wed",
+     "clock": "8:00 PM",
+     "time": "2026-12-09T20:00:00+01:00",
+     "forecast": "4.25%",
+     "previous": "4.00%",
+     "impact": "High",
+     "strength": 0.8,
+     "hot": {
+      "label": "higher than forecast",
+      "effect": "Bearish",
+      "why": "Raises the odds the Fed keeps rates high, which hits stocks hardest."
+     },
+     "soft": {
+      "label": "lower than forecast",
+      "effect": "Bullish",
+      "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
+     },
+     "outcome": null,
+     "key": "USD|Federal Funds Rate|2026-12-09",
+     "related": [
+      "FOMC Economic Projections",
+      "FOMC Statement",
+      "FOMC Press Conference"
+     ]
+    },
+    {
+     "event": "Core CPI m/m",
+     "country": "USD",
+     "day": "Thu",
+     "clock": "2:30 PM",
+     "time": "2026-12-10T14:30:00+01:00",
+     "forecast": "0.2%",
+     "previous": "0.3%",
+     "impact": "High",
+     "strength": 0.8,
+     "hot": {
+      "label": "hotter than expected",
+      "effect": "Bearish",
+      "why": "Raises the odds the Fed keeps rates high, which hits stocks hardest."
+     },
+     "soft": {
+      "label": "softer than expected",
+      "effect": "Bullish",
+      "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
+     },
+     "outcome": null,
+     "key": "USD|Core CPI m/m|2026-12-10",
+     "related": [
+      "Core CPI y/y",
+      "CPI m/m",
+      "CPI y/y"
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "day": "Mon",
+     "text": "\u22120.75%"
+    }
+   ],
+   "daily": [
+    {
+     "date": "2026-12-07",
+     "pct": -0.75
+    }
+   ]
+  },
+  {
+   "id": "AMD",
+   "name": "AMD",
+   "full": "AMD",
+   "cat": "Stocks",
+   "ccys": [
+    "USD"
+   ],
+   "last_week": 0.21,
+   "week_so_far": -4.98,
+   "headline": "Federal Funds Rate \u00b7 Wed",
+   "oneliner": "Market fear eased: VIX down 2.1 to 21.7",
+   "story": "AMD moved +0.2% last week. Market fear eased: VIX down 2.1 to 21.7. Calmer markets bring buyers back to risk. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for AMD. Lower than forecast: bullish.",
+   "drivers": [
+    {
+     "tag": "Fear",
+     "effect": "Bullish pressure",
+     "sign": 1,
+     "title": "Market fear eased: VIX down 2.1 to 21.7",
+     "why": "Calmer markets bring buyers back to risk.",
+     "src": "FRED",
+     "w": 1
+    },
+    {
+     "tag": "Yields",
+     "effect": "Bearish pressure",
+     "sign": -1,
+     "title": "US 10-year yields rose 0.07 pts last week, to 5.01%",
+     "why": "Rising yields make future profits worth less, which weighs on growth stocks.",
+     "src": "FRED",
+     "w": 0.9099999999999999
+    }
+   ],
+   "events": [
+    {
+     "event": "Federal Funds Rate",
+     "country": "USD",
+     "day": "Wed",
+     "clock": "8:00 PM",
+     "time": "2026-12-09T20:00:00+01:00",
+     "forecast": "4.25%",
+     "previous": "4.00%",
+     "impact": "High",
+     "strength": 1.0,
+     "hot": {
+      "label": "higher than forecast",
+      "effect": "Bearish",
+      "why": "Raises the odds the Fed keeps rates high, which hits tech hardest."
+     },
+     "soft": {
+      "label": "lower than forecast",
+      "effect": "Bullish",
+      "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
+     },
+     "outcome": null,
+     "key": "USD|Federal Funds Rate|2026-12-09",
+     "related": [
+      "FOMC Economic Projections",
+      "FOMC Statement",
+      "FOMC Press Conference"
+     ]
+    },
+    {
+     "event": "Core CPI m/m",
+     "country": "USD",
+     "day": "Thu",
+     "clock": "2:30 PM",
+     "time": "2026-12-10T14:30:00+01:00",
+     "forecast": "0.2%",
+     "previous": "0.3%",
+     "impact": "High",
+     "strength": 1.0,
+     "hot": {
+      "label": "hotter than expected",
+      "effect": "Bearish",
+      "why": "Raises the odds the Fed keeps rates high, which hits tech hardest."
+     },
+     "soft": {
+      "label": "softer than expected",
+      "effect": "Bullish",
+      "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
+     },
+     "outcome": null,
+     "key": "USD|Core CPI m/m|2026-12-10",
+     "related": [
+      "Core CPI y/y",
+      "CPI m/m",
+      "CPI y/y"
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "day": "Mon",
+     "text": "\u22124.98%"
+    }
+   ],
+   "daily": [
+    {
+     "date": "2026-12-07",
+     "pct": -4.98
+    }
+   ]
+  },
+  {
+   "id": "PLTR",
+   "name": "Palantir",
+   "full": "PLTR",
+   "cat": "Stocks",
+   "ccys": [
+    "USD"
+   ],
+   "last_week": 5.45,
+   "week_so_far": -0.2,
+   "headline": "Federal Funds Rate \u00b7 Wed",
+   "oneliner": "Market fear eased: VIX down 2.1 to 21.7",
+   "story": "Palantir moved +5.4% last week. Market fear eased: VIX down 2.1 to 21.7. Calmer markets bring buyers back to risk. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Palantir. Lower than forecast: bullish.",
+   "drivers": [
+    {
+     "tag": "Fear",
+     "effect": "Bullish pressure",
+     "sign": 1,
+     "title": "Market fear eased: VIX down 2.1 to 21.7",
+     "why": "Calmer markets bring buyers back to risk.",
+     "src": "FRED",
+     "w": 1
+    },
+    {
+     "tag": "Yields",
+     "effect": "Bearish pressure",
+     "sign": -1,
+     "title": "US 10-year yields rose 0.07 pts last week, to 5.01%",
+     "why": "Rising yields make future profits worth less, which weighs on growth stocks.",
+     "src": "FRED",
+     "w": 0.9099999999999999
+    }
+   ],
+   "events": [
+    {
+     "event": "Federal Funds Rate",
+     "country": "USD",
+     "day": "Wed",
+     "clock": "8:00 PM",
+     "time": "2026-12-09T20:00:00+01:00",
+     "forecast": "4.25%",
+     "previous": "4.00%",
+     "impact": "High",
+     "strength": 1.0,
+     "hot": {
+      "label": "higher than forecast",
+      "effect": "Bearish",
+      "why": "Raises the odds the Fed keeps rates high, which hits tech hardest."
+     },
+     "soft": {
+      "label": "lower than forecast",
+      "effect": "Bullish",
+      "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
+     },
+     "outcome": null,
+     "key": "USD|Federal Funds Rate|2026-12-09",
+     "related": [
+      "FOMC Economic Projections",
+      "FOMC Statement",
+      "FOMC Press Conference"
+     ]
+    },
+    {
+     "event": "Core CPI m/m",
+     "country": "USD",
+     "day": "Thu",
+     "clock": "2:30 PM",
+     "time": "2026-12-10T14:30:00+01:00",
+     "forecast": "0.2%",
+     "previous": "0.3%",
+     "impact": "High",
+     "strength": 1.0,
+     "hot": {
+      "label": "hotter than expected",
+      "effect": "Bearish",
+      "why": "Raises the odds the Fed keeps rates high, which hits tech hardest."
+     },
+     "soft": {
+      "label": "softer than expected",
+      "effect": "Bullish",
+      "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
+     },
+     "outcome": null,
+     "key": "USD|Core CPI m/m|2026-12-10",
+     "related": [
+      "Core CPI y/y",
+      "CPI m/m",
+      "CPI y/y"
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "day": "Mon",
+     "text": "\u22120.20%"
+    }
+   ],
+   "daily": [
+    {
+     "date": "2026-12-07",
+     "pct": -0.2
+    }
+   ]
+  }
+ ]
+}

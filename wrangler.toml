@@ -1,0 +1,8 @@
+name = "bias-desk"
+pages_build_output_dir = "site"
+compatibility_date = "2026-11-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "bias-desk"
+database_id = "PASTE_D1_DATABASE_ID"

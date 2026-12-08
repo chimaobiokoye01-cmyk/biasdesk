@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bias Desk – the week's market news in plain English</title>
+<meta name="description" content="Free weekly macro news for traders. What's on the calendar, what could move each market, and why, in plain English.">
+<meta name="theme-color" content="#EDEFF2">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icons/icon-192.png">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Bias Desk">
+<meta property="og:title" content="Bias Desk – the week's market news in plain English">
+<meta property="og:description" content="What's on the calendar this week, what could move your market, and why.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="top">
+  <a href="#/" class="brand" aria-label="Bias Desk home">
+    <svg class="mark" viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="8"/><path d="M7 19.5h14M9 15.5l10-7"/></svg>
+    <span>Bias Desk</span>
+  </a>
+  <button class="bell" id="bell" aria-label="Alerts"><svg viewBox="0 0 24 24"><path d="M6 16V11a6 6 0 0112 0v5l1.5 2h-15z"/><path d="M10 20.5a2 2 0 004 0"/></svg></button>
+  <a href="#/join" class="subscribe" id="joinTop">Subscribe</a>
+</header>
+  <nav class="tabs" aria-label="Sections">
+    <a href="#/" data-tab="week"><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8.5 3v4M15.5 3v4"/></svg><span>Week</span></a>
+    <a href="#/news" data-tab="news"><svg viewBox="0 0 24 24"><path d="M5 5h11v14H6.5A1.5 1.5 0 015 17.5z"/><path d="M16 9h3v8.5a1.5 1.5 0 01-3 0M8 9h5M8 12.5h5M8 16h3"/></svg><span>News</span></a>
+    <a href="#/learn" data-tab="learn"><svg viewBox="0 0 24 24"><path d="M3.5 7L12 3.5 20.5 7 12 10.5z"/><path d="M7 9v5c1.5 1.5 3 2 5 2s3.5-.5 5-2V9M20.5 7v5"/></svg><span>Learn</span></a>
+    <a href="#/recap" data-tab="recap"><svg viewBox="0 0 24 24"><path d="M4 19h16M7 16V11M12 16V6M17 16v-3"/></svg><span>Recap</span></a>
+  </nav>
+
+<main id="view"><noscript><p>Bias Desk needs JavaScript. You can still read <a href="/calendar/">this week’s calendar</a>, <a href="/central-banks/">central bank rates</a>, <a href="/glossary/">the glossary</a> and <a href="/learn/surprise/">the free course</a>.</p></noscript></main>
+
+<div class="sheet" id="sheet" aria-hidden="true"><div class="scrim" data-close-sheet></div><div class="sheet-card" id="sheetBody" role="dialog"></div></div>
+<div class="toast" id="toast" role="status"></div>
+
+<script src="glossary.js"></script>
+<script src="learn.js"></script>
+<script src="app.js"></script>
+<!-- Cloudflare Web Analytics: paste your token after enabling it in the Cloudflare dashboard -->
+<!-- <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "YOUR_TOKEN"}'></script> -->
+</body>
+</html>
