@@ -32,7 +32,7 @@ const touchesMine = e => myCcys().includes(e.country) || e.moves.some(id => myMk
 const CNAME = { USD: 'US dollar', EUR: 'Euro', GBP: 'British pound', JPY: 'Japanese yen', AUD: 'Australian dollar', CAD: 'Canadian dollar', CHF: 'Swiss franc', NZD: 'New Zealand dollar' };
 const myLabel = x => x.startsWith('C:') ? x.slice(2) : ((W?.markets.find(m => m.id === x) || {}).name || x);
 let SENT = null;
-async function loadSent() { if (SENT) return SENT; for (const u of ['/api/sentiment', 'data/sentiment.json']) { try { const r = await fetch(u, { cache: 'no-cache' }); if (r.ok) { const d = await r.json(); if (d.items && Object.keys(d.items).length) return (SENT = d); } } catch (e) {} } return (SENT = { items: {} }); }
+async function loadSent() { if (SENT) return SENT; const get = u => fetch(u, { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).catch(() => null); const [live, saved] = await Promise.all([get('/api/sentiment'), get('data/sentiment.json')]); return (SENT = { updated: (live && live.updated) || (saved && saved.updated), items: { ...((saved && saved.items) || {}), ...((live && live.items) || {}) } }); }
 const sentBar = (name, x) => `<div class="sb"><div class="sb-t"><b>${esc(name)}</b><span><span class="up">${x.long}% buying</span> · <span class="dn">${x.short}% selling</span></span></div><div class="sb-bar"><i style="width:${x.long}%"></i></div></div>`;
 let cat = sessionStorage.getItem('cat') || (getMy().length ? 'Mine' : 'Indices');
 let onlyMine = localStorage.getItem('onlyMine') !== '0';

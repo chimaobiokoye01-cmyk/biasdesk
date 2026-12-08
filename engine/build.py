@@ -53,7 +53,17 @@ def fred(series, start):
     return rows
 
 def yahoo(sym, rng='1mo'):
-    j = json.loads(get(f'https://query1.finance.yahoo.com/v8/finance/chart/{urllib.parse.quote(sym)}?range={rng}&interval=1d'))
+    import time
+    j = None
+    for attempt in range(4):   # Yahoo refuses bursts: pace requests and back off when told to slow down
+        time.sleep(0.6 + attempt * 3)
+        host = 'query1' if attempt % 2 == 0 else 'query2'
+        try:
+            j = json.loads(get(f'https://{host}.finance.yahoo.com/v8/finance/chart/{urllib.parse.quote(sym)}?range={rng}&interval=1d'))
+            break
+        except urllib.error.HTTPError as e:
+            if e.code not in (429, 503) or attempt == 3:
+                raise
     res = j['chart']['result'][0]
     ts, cl = res['timestamp'], res['indicators']['quote'][0]['close']
     return [(dt.datetime.fromtimestamp(t, WAT).strftime('%Y-%m-%d'), c) for t, c in zip(ts, cl) if c is not None]
