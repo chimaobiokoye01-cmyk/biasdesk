@@ -74,8 +74,17 @@ def nasdaq_prices(ticker):
     req = urllib.request.Request(f'https://api.nasdaq.com/api/quote/{urllib.parse.quote(ticker)}/historical?assetclass=stocks&fromdate={start}&limit=40',
                                  headers={'User-Agent': 'Mozilla/5.0', 'Accept': 'application/json'})
     rows = json.loads(urllib.request.urlopen(req, timeout=40).read())['data']['tradesTable']['rows']
-    out = [(dt.datetime.strptime(r['date'], '%m/%d/%Y').date().isoformat(), float(r['close'].replace('$', '').replace(',', ''))) for r in rows]
-    return sorted(out)
+    out = sorted((dt.datetime.strptime(r['date'], '%m/%d/%Y').date().isoformat(), float(r['close'].replace('$', '').replace(',', ''))) for r in rows)
+    try:   # the history lags a day; add the latest close from the quote page
+        req = urllib.request.Request(f'https://api.nasdaq.com/api/quote/{urllib.parse.quote(ticker)}/info?assetclass=stocks',
+                                     headers={'User-Agent': 'Mozilla/5.0', 'Accept': 'application/json'})
+        p = json.loads(urllib.request.urlopen(req, timeout=40).read())['data']['primaryData']
+        d = dt.datetime.strptime(p['lastTradeTimestamp'].replace('.', '').split(' ET')[0].strip()[:12].strip(), '%b %d, %Y').date().isoformat()
+        if out and d > out[-1][0]:
+            out.append((d, float(p['lastSalePrice'].replace('$', '').replace(',', ''))))
+    except Exception:
+        pass
+    return out
 
 def earnings(days):
     found = []
