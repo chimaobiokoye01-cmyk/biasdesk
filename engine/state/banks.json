@@ -50,8 +50,11 @@
   }
  },
  "NZD": {
-  "rate": 2.75,
-  "last_decision": "2026-10-28",
-  "last_change": null
+  "rate": 3.0,
+  "last_decision": "2026-12-09",
+  "last_change": {
+   "date": "2026-12-09",
+   "bps": 25
+  }
  }
 }
