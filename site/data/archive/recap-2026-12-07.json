@@ -1,7 +1,7 @@
 {
  "week": "Dec 7 \u2013 Dec 11, 2026",
  "monday": "2026-12-07",
- "written": "Wed Dec 9, 11:29 PM WAT",
+ "written": "Fri Dec 11, 4:59 AM WAT",
  "events": [
   {
    "event": "Federal Funds Rate",
@@ -39,57 +39,43 @@
      "id": "EURUSD",
      "name": "EUR/USD",
      "pointed": 1,
-     "did": 0.21,
-     "match": true
+     "did": -0.05,
+     "match": false
     },
     {
      "id": "GBPUSD",
      "name": "GBP/USD",
      "pointed": 1,
-     "did": 0.39,
+     "did": 0.14,
      "match": true
     },
     {
      "id": "USDJPY",
      "name": "USD/JPY",
      "pointed": -1,
-     "did": 0.4,
+     "did": 0.25,
      "match": false
     },
     {
      "id": "AUDUSD",
      "name": "AUD/USD",
      "pointed": 1,
-     "did": 0.28,
-     "match": true
+     "did": -0.05,
+     "match": false
     },
     {
      "id": "USDCAD",
      "name": "USD/CAD",
      "pointed": -1,
-     "did": 0.25,
-     "match": false
+     "did": -0.02,
+     "match": null
     }
    ]
   }
  ],
- "followed": 4,
- "against": 2,
+ "followed": 2,
+ "against": 3,
  "upcoming": [
-  {
-   "title": "SNB Policy Rate",
-   "country": "CHF",
-   "day": "Thu",
-   "clock": "9:30 AM",
-   "time": "2026-12-10T09:30:00+01:00"
-  },
-  {
-   "title": "Core CPI m/m",
-   "country": "USD",
-   "day": "Thu",
-   "clock": "2:30 PM",
-   "time": "2026-12-10T14:30:00+01:00"
-  },
   {
    "title": "GDP m/m",
    "country": "GBP",

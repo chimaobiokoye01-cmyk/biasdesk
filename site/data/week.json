@@ -4,16 +4,16 @@
    "code": "USD",
    "name": "US dollar",
    "country": "United States",
-   "move": 0.01,
+   "move": 0.9,
    "vs": "vs major currencies",
-   "headline": "Core CPI m/m, Thu",
+   "headline": "No big releases left this week",
    "events": 10
   },
   {
    "code": "EUR",
    "name": "Euro",
    "country": "Euro area",
-   "move": 0.52,
+   "move": -0.37,
    "vs": "vs US dollar",
    "headline": "No big releases left this week",
    "events": 2
@@ -22,7 +22,7 @@
    "code": "GBP",
    "name": "British pound",
    "country": "United Kingdom",
-   "move": 0.5,
+   "move": -0.48,
    "vs": "vs US dollar",
    "headline": "GDP m/m, Fri",
    "events": 2
@@ -31,7 +31,7 @@
    "code": "JPY",
    "name": "Japanese yen",
    "country": "Japan",
-   "move": -0.1,
+   "move": -0.43,
    "vs": "vs US dollar",
    "headline": "No big releases this week",
    "events": 0
@@ -40,7 +40,7 @@
    "code": "AUD",
    "name": "Australian dollar",
    "country": "Australia",
-   "move": -0.57,
+   "move": -1.94,
    "vs": "vs US dollar",
    "headline": "No big releases left this week",
    "events": 3
@@ -49,7 +49,7 @@
    "code": "CAD",
    "name": "Canadian dollar",
    "country": "Canada",
-   "move": -0.31,
+   "move": -0.96,
    "vs": "vs US dollar",
    "headline": "No big releases left this week",
    "events": 3
@@ -58,7 +58,7 @@
    "code": "CHF",
    "name": "Swiss franc",
    "country": "Switzerland",
-   "move": -0.62,
+   "move": -1.42,
    "vs": "vs US dollar",
    "headline": "No big releases left this week",
    "events": 3
@@ -67,7 +67,7 @@
    "code": "NZD",
    "name": "New Zealand dollar",
    "country": "New Zealand",
-   "move": 0.48,
+   "move": -0.71,
    "vs": "vs US dollar",
    "headline": "No big releases left this week",
    "events": 4
@@ -427,7 +427,7 @@
    "time": "2026-12-10T14:30:00+01:00",
    "forecast": "0.2%",
    "previous": "0.3%",
-   "actual": "",
+   "actual": "0.2%",
    "moves": [
     "US100",
     "US500",
@@ -478,7 +478,7 @@
    "time": "2026-12-10T14:30:00+01:00",
    "forecast": "2.9%",
    "previous": "2.6%",
-   "actual": "",
+   "actual": "2.9%",
    "moves": []
   },
   {
@@ -492,7 +492,7 @@
    "time": "2026-12-10T14:30:00+01:00",
    "forecast": "-0.1%",
    "previous": "0.4%",
-   "actual": "",
+   "actual": "-0.1%",
    "moves": []
   },
   {
@@ -506,7 +506,7 @@
    "time": "2026-12-10T14:30:00+01:00",
    "forecast": "3.7%",
    "previous": "3.7%",
-   "actual": "",
+   "actual": "3.7%",
    "moves": []
   },
   {
@@ -549,7 +549,7 @@
  ],
  "week": "Dec 7 \u2013 Dec 11, 2026",
  "monday": "2026-12-07",
- "updated": "Thu Dec 10, 10:53 AM WAT",
+ "updated": "Fri Dec 11, 4:59 AM WAT",
  "big_picture": {
   "text": "Rate decisions: RBA Tue, RBNZ & BoC & Fed Wed, SNB Thu. US inflation Thu.",
   "chips": [
@@ -583,17 +583,17 @@
    "ccys": [
     "USD"
    ],
-   "last_week": -1.88,
-   "week_so_far": -0.14,
+   "last_week": -5.91,
+   "week_so_far": -3.39,
    "headline": "Federal Funds Rate \u00b7 Wed",
-   "oneliner": "Market fear rose: VIX up 2.8 to 21.8",
-   "story": "US100 moved \u22121.9% last week. Market fear rose: VIX up 2.8 to 21.8. When fear rises, traders sell risky assets first. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for US100. Lower than forecast: bullish.",
+   "oneliner": "Market fear rose: VIX up 2.5 to 20.7",
+   "story": "US100 moved \u22125.9% last week. Market fear rose: VIX up 2.5 to 20.7. When fear rises, traders sell risky assets first. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for US100. Lower than forecast: bullish.",
    "drivers": [
     {
      "tag": "Fear",
      "effect": "Bearish pressure",
      "sign": -1,
-     "title": "Market fear rose: VIX up 2.8 to 21.8",
+     "title": "Market fear rose: VIX up 2.5 to 20.7",
      "why": "When fear rises, traders sell risky assets first.",
      "src": "FRED",
      "w": 1.0
@@ -602,7 +602,7 @@
      "tag": "Yields",
      "effect": "Bullish pressure",
      "sign": 1,
-     "title": "US 10-year yields fell 0.05 pts last week, to 5.01%",
+     "title": "US 10-year yields fell 0.15 pts last week, to 4.92%",
      "why": "Falling yields make stocks more attractive, especially tech.",
      "src": "FRED",
      "w": 0.9099999999999999
@@ -662,7 +662,12 @@
       "effect": "Bullish",
       "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
      },
-     "outcome": null,
+     "outcome": {
+      "result": "in line with forecast",
+      "actual": "0.2%",
+      "src": "FRED",
+      "effect": "Little effect"
+     },
      "key": "USD|Core CPI m/m|2026-12-10",
      "related": [
       "Core CPI y/y",
@@ -673,7 +678,7 @@
     {
      "event": "Broadcom Inc. earnings",
      "day": "Wed",
-     "clock": "after the close",
+     "clock": "",
      "hot": {
       "label": "beats expectations",
       "effect": "Mildly bullish",
@@ -692,7 +697,7 @@
     {
      "event": "Adobe Inc. earnings",
      "day": "Wed",
-     "clock": "after the close",
+     "clock": "",
      "hot": {
       "label": "beats expectations",
       "effect": "Mildly bullish",
@@ -724,7 +729,7 @@
      },
      "strength": 0.4,
      "time": "2026-12-10",
-     "forecast": "EPS $4.90",
+     "forecast": "EPS $4.92",
      "outcome": null
     }
    ],
@@ -740,6 +745,10 @@
     {
      "day": "Wed",
      "text": "+0.60% \u00b7 Federal Funds Rate, Broadcom Inc. earnings"
+    },
+    {
+     "day": "Thu",
+     "text": "\u22123.25% \u00b7 Core CPI m/m, Costco Wholesale Corporation earnings"
     }
    ],
    "daily": [
@@ -754,6 +763,10 @@
     {
      "date": "2026-12-09",
      "pct": 0.6
+    },
+    {
+     "date": "2026-12-10",
+     "pct": -3.25
     }
    ]
   },
@@ -765,17 +778,17 @@
    "ccys": [
     "USD"
    ],
-   "last_week": -1.93,
-   "week_so_far": -0.53,
+   "last_week": -4.85,
+   "week_so_far": -3.44,
    "headline": "Federal Funds Rate \u00b7 Wed",
-   "oneliner": "Market fear rose: VIX up 2.8 to 21.8",
-   "story": "US500 moved \u22121.9% last week. Market fear rose: VIX up 2.8 to 21.8. When fear rises, traders sell risky assets first. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for US500. Lower than forecast: bullish.",
+   "oneliner": "Market fear rose: VIX up 2.5 to 20.7",
+   "story": "US500 moved \u22124.9% last week. Market fear rose: VIX up 2.5 to 20.7. When fear rises, traders sell risky assets first. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for US500. Lower than forecast: bullish.",
    "drivers": [
     {
      "tag": "Fear",
      "effect": "Bearish pressure",
      "sign": -1,
-     "title": "Market fear rose: VIX up 2.8 to 21.8",
+     "title": "Market fear rose: VIX up 2.5 to 20.7",
      "why": "When fear rises, traders sell risky assets first.",
      "src": "FRED",
      "w": 1.0
@@ -784,7 +797,7 @@
      "tag": "Yields",
      "effect": "Bullish pressure",
      "sign": 1,
-     "title": "US 10-year yields fell 0.05 pts last week, to 5.01%",
+     "title": "US 10-year yields fell 0.15 pts last week, to 4.92%",
      "why": "Falling yields make stocks more attractive, especially tech.",
      "src": "FRED",
      "w": 0.7
@@ -844,7 +857,12 @@
       "effect": "Bullish",
       "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
      },
-     "outcome": null,
+     "outcome": {
+      "result": "in line with forecast",
+      "actual": "0.2%",
+      "src": "FRED",
+      "effect": "Little effect"
+     },
      "key": "USD|Core CPI m/m|2026-12-10",
      "related": [
       "Core CPI y/y",
@@ -855,7 +873,7 @@
     {
      "event": "Broadcom Inc. earnings",
      "day": "Wed",
-     "clock": "after the close",
+     "clock": "",
      "hot": {
       "label": "beats expectations",
       "effect": "Mildly bullish",
@@ -874,7 +892,7 @@
     {
      "event": "Adobe Inc. earnings",
      "day": "Wed",
-     "clock": "after the close",
+     "clock": "",
      "hot": {
       "label": "beats expectations",
       "effect": "Mildly bullish",
@@ -906,7 +924,7 @@
      },
      "strength": 0.4,
      "time": "2026-12-10",
-     "forecast": "EPS $4.90",
+     "forecast": "EPS $4.92",
      "outcome": null
     }
    ],
@@ -922,6 +940,10 @@
     {
      "day": "Wed",
      "text": "+0.01% \u00b7 Federal Funds Rate, Broadcom Inc. earnings"
+    },
+    {
+     "day": "Thu",
+     "text": "\u22122.91% \u00b7 Core CPI m/m, Costco Wholesale Corporation earnings"
     }
    ],
    "daily": [
@@ -936,6 +958,10 @@
     {
      "date": "2026-12-09",
      "pct": 0.01
+    },
+    {
+     "date": "2026-12-10",
+     "pct": -2.91
     }
    ]
   },
@@ -947,17 +973,17 @@
    "ccys": [
     "USD"
    ],
-   "last_week": -1.02,
-   "week_so_far": -0.05,
+   "last_week": -3.93,
+   "week_so_far": -3.17,
    "headline": "Federal Funds Rate \u00b7 Wed",
-   "oneliner": "Market fear rose: VIX up 2.8 to 21.8",
-   "story": "US30 moved \u22121.0% last week. Market fear rose: VIX up 2.8 to 21.8. When fear rises, traders sell risky assets first. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for US30. Lower than forecast: bullish.",
+   "oneliner": "Market fear rose: VIX up 2.5 to 20.7",
+   "story": "US30 moved \u22123.9% last week. Market fear rose: VIX up 2.5 to 20.7. When fear rises, traders sell risky assets first. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for US30. Lower than forecast: bullish.",
    "drivers": [
     {
      "tag": "Fear",
      "effect": "Bearish pressure",
      "sign": -1,
-     "title": "Market fear rose: VIX up 2.8 to 21.8",
+     "title": "Market fear rose: VIX up 2.5 to 20.7",
      "why": "When fear rises, traders sell risky assets first.",
      "src": "FRED",
      "w": 1.0
@@ -966,7 +992,7 @@
      "tag": "Yields",
      "effect": "Bullish pressure",
      "sign": 1,
-     "title": "US 10-year yields fell 0.05 pts last week, to 5.01%",
+     "title": "US 10-year yields fell 0.15 pts last week, to 4.92%",
      "why": "Falling yields make stocks more attractive, especially tech.",
      "src": "FRED",
      "w": 0.48999999999999994
@@ -1026,7 +1052,12 @@
       "effect": "Bullish",
       "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
      },
-     "outcome": null,
+     "outcome": {
+      "result": "in line with forecast",
+      "actual": "0.2%",
+      "src": "FRED",
+      "effect": "Little effect"
+     },
      "key": "USD|Core CPI m/m|2026-12-10",
      "related": [
       "Core CPI y/y",
@@ -1047,6 +1078,10 @@
     {
      "day": "Wed",
      "text": "\u22120.01% \u00b7 Federal Funds Rate"
+    },
+    {
+     "day": "Thu",
+     "text": "\u22123.13% \u00b7 Core CPI m/m"
     }
    ],
    "daily": [
@@ -1061,6 +1096,10 @@
     {
      "date": "2026-12-09",
      "pct": -0.01
+    },
+    {
+     "date": "2026-12-10",
+     "pct": -3.13
     }
    ]
   },
@@ -1072,17 +1111,17 @@
    "ccys": [
     "EUR"
    ],
-   "last_week": 0.17,
-   "week_so_far": -0.22,
+   "last_week": -0.8,
+   "week_so_far": -1.2,
    "headline": "Federal Funds Rate \u00b7 Wed",
-   "oneliner": "Market fear rose: VIX up 2.8 to 21.8",
-   "story": "GER40 moved +0.2% last week. Market fear rose: VIX up 2.8 to 21.8. When fear rises, traders sell risky assets first. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: mildly bearish for GER40. Lower than forecast: mildly bullish.",
+   "oneliner": "Market fear rose: VIX up 2.5 to 20.7",
+   "story": "GER40 moved \u22120.8% last week. Market fear rose: VIX up 2.5 to 20.7. When fear rises, traders sell risky assets first. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: mildly bearish for GER40. Lower than forecast: mildly bullish.",
    "drivers": [
     {
      "tag": "Fear",
      "effect": "Bearish pressure",
      "sign": -1,
-     "title": "Market fear rose: VIX up 2.8 to 21.8",
+     "title": "Market fear rose: VIX up 2.5 to 20.7",
      "why": "When fear rises, traders sell risky assets first.",
      "src": "FRED",
      "w": 1.0
@@ -1091,7 +1130,7 @@
      "tag": "Yields",
      "effect": "Bullish pressure",
      "sign": 1,
-     "title": "US 10-year yields fell 0.05 pts last week, to 5.01%",
+     "title": "US 10-year yields fell 0.15 pts last week, to 4.92%",
      "why": "Falling yields make stocks more attractive, especially tech.",
      "src": "FRED",
      "w": 0.5599999999999999
@@ -1174,7 +1213,12 @@
       "effect": "Mildly bullish",
       "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
      },
-     "outcome": null,
+     "outcome": {
+      "result": "in line with forecast",
+      "actual": "0.2%",
+      "src": "FRED",
+      "effect": "Little effect"
+     },
      "key": "USD|Core CPI m/m|2026-12-10",
      "related": [
       "Core CPI y/y",
@@ -1198,7 +1242,7 @@
     },
     {
      "day": "Thu",
-     "text": "\u22120.45% \u00b7 Core CPI m/m"
+     "text": "\u22121.43% \u00b7 Core CPI m/m"
     }
    ],
    "daily": [
@@ -1216,7 +1260,7 @@
     },
     {
      "date": "2026-12-10",
-     "pct": -0.45
+     "pct": -1.43
     }
    ]
   },
@@ -1229,11 +1273,11 @@
     "EUR",
     "USD"
    ],
-   "last_week": 0.23,
-   "week_so_far": 0.52,
+   "last_week": -0.38,
+   "week_so_far": -0.37,
    "headline": "Federal Funds Rate \u00b7 Wed",
    "oneliner": "The US dollar strengthened 0.5% last week",
-   "story": "EUR/USD moved +0.2% last week. The US dollar strengthened 0.5% last week. A stronger dollar pushes this pair down. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for EUR/USD. Lower than forecast: bullish.",
+   "story": "EUR/USD moved \u22120.4% last week. The US dollar strengthened 0.5% last week. A stronger dollar pushes this pair down. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for EUR/USD. Lower than forecast: bullish.",
    "drivers": [
     {
      "tag": "Dollar",
@@ -1248,7 +1292,7 @@
      "tag": "Yields",
      "effect": "Bullish pressure",
      "sign": 1,
-     "title": "US 10-year yields fell 0.05 pts last week, to 5.01%",
+     "title": "US 10-year yields fell 0.15 pts last week, to 4.92%",
      "why": "Lower US yields make the dollar less attractive.",
      "src": "FRED",
      "w": 0.6
@@ -1308,7 +1352,12 @@
       "effect": "Bullish",
       "why": "Weakens the USD: the Fed looks softer on rates."
      },
-     "outcome": null,
+     "outcome": {
+      "result": "in line with forecast",
+      "actual": "0.2%",
+      "src": "FRED",
+      "effect": "Little effect"
+     },
      "key": "USD|Core CPI m/m|2026-12-10",
      "related": [
       "Core CPI y/y",
@@ -1355,7 +1404,11 @@
     },
     {
      "day": "Thu",
-     "text": "+0.03% \u00b7 Core CPI m/m"
+     "text": "+0.24% \u00b7 Core CPI m/m"
+    },
+    {
+     "day": "Fri",
+     "text": "\u22121.10%"
     }
    ],
    "daily": [
@@ -1373,7 +1426,11 @@
     },
     {
      "date": "2026-12-10",
-     "pct": 0.03
+     "pct": 0.24
+    },
+    {
+     "date": "2026-12-11",
+     "pct": -1.1
     }
    ]
   },
@@ -1386,11 +1443,11 @@
     "GBP",
     "USD"
    ],
-   "last_week": 0.1,
-   "week_so_far": 0.5,
+   "last_week": -0.48,
+   "week_so_far": -0.48,
    "headline": "Federal Funds Rate \u00b7 Wed",
    "oneliner": "The US dollar strengthened 0.5% last week",
-   "story": "GBP/USD moved +0.1% last week. The US dollar strengthened 0.5% last week. A stronger dollar pushes this pair down. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for GBP/USD. Lower than forecast: bullish.",
+   "story": "GBP/USD moved \u22120.5% last week. The US dollar strengthened 0.5% last week. A stronger dollar pushes this pair down. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for GBP/USD. Lower than forecast: bullish.",
    "drivers": [
     {
      "tag": "Dollar",
@@ -1405,7 +1462,7 @@
      "tag": "Yields",
      "effect": "Bullish pressure",
      "sign": 1,
-     "title": "US 10-year yields fell 0.05 pts last week, to 5.01%",
+     "title": "US 10-year yields fell 0.15 pts last week, to 4.92%",
      "why": "Lower US yields make the dollar less attractive.",
      "src": "FRED",
      "w": 0.6
@@ -1465,7 +1522,12 @@
       "effect": "Bullish",
       "why": "Weakens the USD: the Fed looks softer on rates."
      },
-     "outcome": null,
+     "outcome": {
+      "result": "in line with forecast",
+      "actual": "0.2%",
+      "src": "FRED",
+      "effect": "Little effect"
+     },
      "key": "USD|Core CPI m/m|2026-12-10",
      "related": [
       "Core CPI y/y",
@@ -1512,7 +1574,11 @@
     },
     {
      "day": "Thu",
-     "text": "+0.11% \u00b7 Core CPI m/m"
+     "text": "+0.26% \u00b7 Core CPI m/m"
+    },
+    {
+     "day": "Fri",
+     "text": "\u22121.13% \u00b7 GDP m/m"
     }
    ],
    "daily": [
@@ -1530,7 +1596,11 @@
     },
     {
      "date": "2026-12-10",
-     "pct": 0.11
+     "pct": 0.26
+    },
+    {
+     "date": "2026-12-11",
+     "pct": -1.13
     }
    ]
   },
@@ -1543,11 +1613,11 @@
     "USD",
     "JPY"
    ],
-   "last_week": 0.32,
-   "week_so_far": 0.1,
+   "last_week": 0.43,
+   "week_so_far": 0.43,
    "headline": "Federal Funds Rate \u00b7 Wed",
    "oneliner": "The US dollar strengthened 0.5% last week",
-   "story": "USD/JPY moved +0.3% last week. The US dollar strengthened 0.5% last week. A stronger dollar pushes this pair up. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bullish for USD/JPY. Lower than forecast: bearish.",
+   "story": "USD/JPY moved +0.4% last week. The US dollar strengthened 0.5% last week. A stronger dollar pushes this pair up. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bullish for USD/JPY. Lower than forecast: bearish.",
    "drivers": [
     {
      "tag": "Dollar",
@@ -1562,7 +1632,7 @@
      "tag": "Yields",
      "effect": "Bearish pressure",
      "sign": -1,
-     "title": "US 10-year yields fell 0.05 pts last week, to 5.01%",
+     "title": "US 10-year yields fell 0.15 pts last week, to 4.92%",
      "why": "Lower US yields make the dollar less attractive.",
      "src": "FRED",
      "w": 0.6
@@ -1571,7 +1641,7 @@
      "tag": "Fear",
      "effect": "Bearish pressure",
      "sign": -1,
-     "title": "Market fear rose: VIX up 2.8 to 21.8",
+     "title": "Market fear rose: VIX up 2.5 to 20.7",
      "why": "The yen and franc are safe havens when fear rises.",
      "src": "FRED",
      "w": 0.5
@@ -1631,7 +1701,12 @@
       "effect": "Bearish",
       "why": "Weakens the USD: the Fed looks softer on rates."
      },
-     "outcome": null,
+     "outcome": {
+      "result": "in line with forecast",
+      "actual": "0.2%",
+      "src": "FRED",
+      "effect": "Little effect"
+     },
      "key": "USD|Core CPI m/m|2026-12-10",
      "related": [
       "Core CPI y/y",
@@ -1656,6 +1731,10 @@
     {
      "day": "Thu",
      "text": "+0.22% \u00b7 Core CPI m/m"
+    },
+    {
+     "day": "Fri",
+     "text": "+0.33%"
     }
    ],
    "daily": [
@@ -1674,6 +1753,10 @@
     {
      "date": "2026-12-10",
      "pct": 0.22
+    },
+    {
+     "date": "2026-12-11",
+     "pct": 0.33
     }
    ]
   },
@@ -1686,11 +1769,11 @@
     "AUD",
     "USD"
    ],
-   "last_week": -0.8,
-   "week_so_far": -0.57,
+   "last_week": -1.94,
+   "week_so_far": -1.94,
    "headline": "Cash Rate \u00b7 Tue",
    "oneliner": "The US dollar strengthened 0.5% last week",
-   "story": "AUD/USD moved \u22120.8% last week. The US dollar strengthened 0.5% last week. A stronger dollar pushes this pair down. The big one this week is Cash Rate on Tue at 4:30 AM WAT (forecast 4.85%). Higher than forecast: bullish for AUD/USD. Lower than forecast: bearish.",
+   "story": "AUD/USD moved \u22121.9% last week. The US dollar strengthened 0.5% last week. A stronger dollar pushes this pair down. The big one this week is Cash Rate on Tue at 4:30 AM WAT (forecast 4.85%). Higher than forecast: bullish for AUD/USD. Lower than forecast: bearish.",
    "drivers": [
     {
      "tag": "Dollar",
@@ -1705,7 +1788,7 @@
      "tag": "Yields",
      "effect": "Bullish pressure",
      "sign": 1,
-     "title": "US 10-year yields fell 0.05 pts last week, to 5.01%",
+     "title": "US 10-year yields fell 0.15 pts last week, to 4.92%",
      "why": "Lower US yields make the dollar less attractive.",
      "src": "FRED",
      "w": 0.6
@@ -1714,7 +1797,7 @@
      "tag": "Fear",
      "effect": "Bearish pressure",
      "sign": -1,
-     "title": "Market fear rose: VIX up 2.8 to 21.8",
+     "title": "Market fear rose: VIX up 2.5 to 20.7",
      "why": "When fear rises, traders sell risky assets first.",
      "src": "FRED",
      "w": 0.5
@@ -1801,7 +1884,12 @@
       "effect": "Bullish",
       "why": "Weakens the USD: the Fed looks softer on rates."
      },
-     "outcome": null,
+     "outcome": {
+      "result": "in line with forecast",
+      "actual": "0.2%",
+      "src": "FRED",
+      "effect": "Little effect"
+     },
      "key": "USD|Core CPI m/m|2026-12-10",
      "related": [
       "Core CPI y/y",
@@ -1825,7 +1913,11 @@
     },
     {
      "day": "Thu",
-     "text": "+0.09% \u00b7 Core CPI m/m"
+     "text": "+0.36% \u00b7 Core CPI m/m"
+    },
+    {
+     "day": "Fri",
+     "text": "\u22121.64%"
     }
    ],
    "daily": [
@@ -1843,7 +1935,11 @@
     },
     {
      "date": "2026-12-10",
-     "pct": 0.09
+     "pct": 0.36
+    },
+    {
+     "date": "2026-12-11",
+     "pct": -1.64
     }
    ]
   },
@@ -1856,11 +1952,11 @@
     "USD",
     "CAD"
    ],
-   "last_week": 0.59,
-   "week_so_far": 0.31,
+   "last_week": 0.96,
+   "week_so_far": 0.96,
    "headline": "Overnight Rate \u00b7 Wed",
    "oneliner": "The US dollar strengthened 0.5% last week",
-   "story": "USD/CAD moved +0.6% last week. The US dollar strengthened 0.5% last week. A stronger dollar pushes this pair up. The big one this week is Overnight Rate on Wed at 3:45 PM WAT (forecast 2.75%). Higher than forecast: bearish for USD/CAD. Lower than forecast: bullish.",
+   "story": "USD/CAD moved +1.0% last week. The US dollar strengthened 0.5% last week. A stronger dollar pushes this pair up. The big one this week is Overnight Rate on Wed at 3:45 PM WAT (forecast 2.75%). Higher than forecast: bearish for USD/CAD. Lower than forecast: bullish.",
    "drivers": [
     {
      "tag": "Dollar",
@@ -1875,7 +1971,7 @@
      "tag": "Yields",
      "effect": "Bearish pressure",
      "sign": -1,
-     "title": "US 10-year yields fell 0.05 pts last week, to 5.01%",
+     "title": "US 10-year yields fell 0.15 pts last week, to 4.92%",
      "why": "Lower US yields make the dollar less attractive.",
      "src": "FRED",
      "w": 0.6
@@ -1971,7 +2067,12 @@
       "effect": "Bearish",
       "why": "Weakens the USD: the Fed looks softer on rates."
      },
-     "outcome": null,
+     "outcome": {
+      "result": "in line with forecast",
+      "actual": "0.2%",
+      "src": "FRED",
+      "effect": "Little effect"
+     },
      "key": "USD|Core CPI m/m|2026-12-10",
      "related": [
       "Core CPI y/y",
@@ -1995,7 +2096,11 @@
     },
     {
      "day": "Thu",
-     "text": "+0.49% \u00b7 Core CPI m/m"
+     "text": "+0.30% \u00b7 Core CPI m/m"
+    },
+    {
+     "day": "Fri",
+     "text": "+0.84%"
     }
    ],
    "daily": [
@@ -2013,7 +2118,11 @@
     },
     {
      "date": "2026-12-10",
-     "pct": 0.49
+     "pct": 0.3
+    },
+    {
+     "date": "2026-12-11",
+     "pct": 0.84
     }
    ]
   },
@@ -2026,11 +2135,11 @@
     "USD",
     "CHF"
    ],
-   "last_week": 1.16,
-   "week_so_far": 0.62,
+   "last_week": 1.42,
+   "week_so_far": 1.42,
    "headline": "Federal Funds Rate \u00b7 Wed",
    "oneliner": "The US dollar strengthened 0.5% last week",
-   "story": "USD/CHF moved +1.2% last week. The US dollar strengthened 0.5% last week. A stronger dollar pushes this pair up. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bullish for USD/CHF. Lower than forecast: bearish.",
+   "story": "USD/CHF moved +1.4% last week. The US dollar strengthened 0.5% last week. A stronger dollar pushes this pair up. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bullish for USD/CHF. Lower than forecast: bearish.",
    "drivers": [
     {
      "tag": "Dollar",
@@ -2045,7 +2154,7 @@
      "tag": "Yields",
      "effect": "Bearish pressure",
      "sign": -1,
-     "title": "US 10-year yields fell 0.05 pts last week, to 5.01%",
+     "title": "US 10-year yields fell 0.15 pts last week, to 4.92%",
      "why": "Lower US yields make the dollar less attractive.",
      "src": "FRED",
      "w": 0.6
@@ -2054,7 +2163,7 @@
      "tag": "Fear",
      "effect": "Bearish pressure",
      "sign": -1,
-     "title": "Market fear rose: VIX up 2.8 to 21.8",
+     "title": "Market fear rose: VIX up 2.5 to 20.7",
      "why": "The yen and franc are safe havens when fear rises.",
      "src": "FRED",
      "w": 0.5
@@ -2146,7 +2255,12 @@
       "effect": "Bearish",
       "why": "Weakens the USD: the Fed looks softer on rates."
      },
-     "outcome": null,
+     "outcome": {
+      "result": "in line with forecast",
+      "actual": "0.2%",
+      "src": "FRED",
+      "effect": "Little effect"
+     },
      "key": "USD|Core CPI m/m|2026-12-10",
      "related": [
       "Core CPI y/y",
@@ -2170,7 +2284,11 @@
     },
     {
      "day": "Thu",
-     "text": "+0.27% \u00b7 SNB Policy Rate, Core CPI m/m"
+     "text": "\u22120.28% \u00b7 SNB Policy Rate, Core CPI m/m"
+    },
+    {
+     "day": "Fri",
+     "text": "+1.35%"
     }
    ],
    "daily": [
@@ -2188,7 +2306,11 @@
     },
     {
      "date": "2026-12-10",
-     "pct": 0.27
+     "pct": -0.28
+    },
+    {
+     "date": "2026-12-11",
+     "pct": 1.35
     }
    ]
   },
@@ -2201,11 +2323,11 @@
     "NZD",
     "USD"
    ],
-   "last_week": -0.29,
-   "week_so_far": 0.48,
+   "last_week": -0.73,
+   "week_so_far": -0.71,
    "headline": "Official Cash Rate \u00b7 Wed",
    "oneliner": "The US dollar strengthened 0.5% last week",
-   "story": "NZD/USD moved \u22120.3% last week. The US dollar strengthened 0.5% last week. A stronger dollar pushes this pair down. The big one this week is Official Cash Rate on Wed at 2:00 AM WAT (forecast 3.00%). Higher than forecast: bullish for NZD/USD. Lower than forecast: bearish.",
+   "story": "NZD/USD moved \u22120.7% last week. The US dollar strengthened 0.5% last week. A stronger dollar pushes this pair down. The big one this week is Official Cash Rate on Wed at 2:00 AM WAT (forecast 3.00%). Higher than forecast: bullish for NZD/USD. Lower than forecast: bearish.",
    "drivers": [
     {
      "tag": "Dollar",
@@ -2220,7 +2342,7 @@
      "tag": "Yields",
      "effect": "Bullish pressure",
      "sign": 1,
-     "title": "US 10-year yields fell 0.05 pts last week, to 5.01%",
+     "title": "US 10-year yields fell 0.15 pts last week, to 4.92%",
      "why": "Lower US yields make the dollar less attractive.",
      "src": "FRED",
      "w": 0.6
@@ -2229,7 +2351,7 @@
      "tag": "Fear",
      "effect": "Bearish pressure",
      "sign": -1,
-     "title": "Market fear rose: VIX up 2.8 to 21.8",
+     "title": "Market fear rose: VIX up 2.5 to 20.7",
      "why": "When fear rises, traders sell risky assets first.",
      "src": "FRED",
      "w": 0.5
@@ -2317,7 +2439,12 @@
       "effect": "Bullish",
       "why": "Weakens the USD: the Fed looks softer on rates."
      },
-     "outcome": null,
+     "outcome": {
+      "result": "in line with forecast",
+      "actual": "0.2%",
+      "src": "FRED",
+      "effect": "Little effect"
+     },
      "key": "USD|Core CPI m/m|2026-12-10",
      "related": [
       "Core CPI y/y",
@@ -2341,7 +2468,11 @@
     },
     {
      "day": "Thu",
-     "text": "+0.04% \u00b7 Core CPI m/m"
+     "text": "+0.47% \u00b7 Core CPI m/m"
+    },
+    {
+     "day": "Fri",
+     "text": "\u22121.62%"
     }
    ],
    "daily": [
@@ -2359,7 +2490,11 @@
     },
     {
      "date": "2026-12-10",
-     "pct": 0.04
+     "pct": 0.47
+    },
+    {
+     "date": "2026-12-11",
+     "pct": -1.62
     }
    ]
   },
@@ -2371,17 +2506,17 @@
    "ccys": [
     "USD"
    ],
-   "last_week": 0.44,
-   "week_so_far": 0.11,
+   "last_week": -3.05,
+   "week_so_far": -3.06,
    "headline": "Federal Funds Rate \u00b7 Wed",
-   "oneliner": "US 10-year yields fell 0.05 pts last week, to 5.01%",
-   "story": "Gold moved +0.4% last week. US 10-year yields fell 0.05 pts last week, to 5.01%. Lower yields make holding gold cheaper. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Gold. Lower than forecast: bullish.",
+   "oneliner": "US 10-year yields fell 0.15 pts last week, to 4.92%",
+   "story": "Gold moved \u22123.0% last week. US 10-year yields fell 0.15 pts last week, to 4.92%. Lower yields make holding gold cheaper. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Gold. Lower than forecast: bullish.",
    "drivers": [
     {
      "tag": "Yields",
      "effect": "Bullish pressure",
      "sign": 1,
-     "title": "US 10-year yields fell 0.05 pts last week, to 5.01%",
+     "title": "US 10-year yields fell 0.15 pts last week, to 4.92%",
      "why": "Lower yields make holding gold cheaper.",
      "src": "FRED",
      "w": 0.8
@@ -2399,7 +2534,7 @@
      "tag": "Fear",
      "effect": "Bullish pressure",
      "sign": 1,
-     "title": "Market fear rose: VIX up 2.8 to 21.8",
+     "title": "Market fear rose: VIX up 2.5 to 20.7",
      "why": "Gold is a safe haven when fear rises.",
      "src": "FRED",
      "w": 0.5
@@ -2459,7 +2594,12 @@
       "effect": "Bullish",
       "why": "Lower yields and a softer dollar help gold."
      },
-     "outcome": null,
+     "outcome": {
+      "result": "in line with forecast",
+      "actual": "0.2%",
+      "src": "FRED",
+      "effect": "Little effect"
+     },
      "key": "USD|Core CPI m/m|2026-12-10",
      "related": [
       "Core CPI y/y",
@@ -2483,7 +2623,11 @@
     },
     {
      "day": "Thu",
-     "text": "\u22120.37% \u00b7 Core CPI m/m"
+     "text": "\u22121.47% \u00b7 Core CPI m/m"
+    },
+    {
+     "day": "Fri",
+     "text": "\u22122.08%"
     }
    ],
    "daily": [
@@ -2501,7 +2645,11 @@
     },
     {
      "date": "2026-12-10",
-     "pct": -0.37
+     "pct": -1.47
+    },
+    {
+     "date": "2026-12-11",
+     "pct": -2.08
     }
    ]
   },
@@ -2513,17 +2661,17 @@
    "ccys": [
     "USD"
    ],
-   "last_week": -1.38,
-   "week_so_far": -0.83,
+   "last_week": -6.55,
+   "week_so_far": -6.64,
    "headline": "Federal Funds Rate \u00b7 Wed",
-   "oneliner": "US 10-year yields fell 0.05 pts last week, to 5.01%",
-   "story": "Silver moved \u22121.4% last week. US 10-year yields fell 0.05 pts last week, to 5.01%. Lower yields make holding gold cheaper. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Silver. Lower than forecast: bullish.",
+   "oneliner": "US 10-year yields fell 0.15 pts last week, to 4.92%",
+   "story": "Silver moved \u22126.6% last week. US 10-year yields fell 0.15 pts last week, to 4.92%. Lower yields make holding gold cheaper. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Silver. Lower than forecast: bullish.",
    "drivers": [
     {
      "tag": "Yields",
      "effect": "Bullish pressure",
      "sign": 1,
-     "title": "US 10-year yields fell 0.05 pts last week, to 5.01%",
+     "title": "US 10-year yields fell 0.15 pts last week, to 4.92%",
      "why": "Lower yields make holding gold cheaper.",
      "src": "FRED",
      "w": 0.8
@@ -2541,7 +2689,7 @@
      "tag": "Fear",
      "effect": "Bullish pressure",
      "sign": 1,
-     "title": "Market fear rose: VIX up 2.8 to 21.8",
+     "title": "Market fear rose: VIX up 2.5 to 20.7",
      "why": "Gold is a safe haven when fear rises.",
      "src": "FRED",
      "w": 0.5
@@ -2601,7 +2749,12 @@
       "effect": "Bullish",
       "why": "Lower yields and a softer dollar help gold."
      },
-     "outcome": null,
+     "outcome": {
+      "result": "in line with forecast",
+      "actual": "0.2%",
+      "src": "FRED",
+      "effect": "Little effect"
+     },
      "key": "USD|Core CPI m/m|2026-12-10",
      "related": [
       "Core CPI y/y",
@@ -2625,7 +2778,11 @@
     },
     {
      "day": "Thu",
-     "text": "\u22120.39% \u00b7 Core CPI m/m"
+     "text": "\u22123.44% \u00b7 Core CPI m/m"
+    },
+    {
+     "day": "Fri",
+     "text": "\u22122.76%"
     }
    ],
    "daily": [
@@ -2643,7 +2800,11 @@
     },
     {
      "date": "2026-12-10",
-     "pct": -0.39
+     "pct": -3.44
+    },
+    {
+     "date": "2026-12-11",
+     "pct": -2.76
     }
    ]
   },
@@ -2655,11 +2816,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": -2.62,
-   "week_so_far": -1.19,
+   "last_week": -3.67,
+   "week_so_far": -3.69,
    "headline": "Federal Funds Rate \u00b7 Wed",
    "oneliner": "Oil fell 2.9% last week, to $84.21",
-   "story": "Oil moved \u22122.6% last week. Oil fell 2.9% last week, to $84.21. Momentum from last week\u2019s move, watch Wednesday\u2019s stockpile report. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Oil. Lower than forecast: bullish.",
+   "story": "Oil moved \u22123.7% last week. Oil fell 2.9% last week, to $84.21. Momentum from last week\u2019s move, watch Wednesday\u2019s stockpile report. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Oil. Lower than forecast: bullish.",
    "drivers": [
     {
      "tag": "Oil",
@@ -2683,7 +2844,7 @@
      "tag": "Fear",
      "effect": "Bearish pressure",
      "sign": -1,
-     "title": "Market fear rose: VIX up 2.8 to 21.8",
+     "title": "Market fear rose: VIX up 2.5 to 20.7",
      "why": "When fear rises, traders sell risky assets first.",
      "src": "FRED",
      "w": 0.6
@@ -2743,7 +2904,12 @@
       "effect": "Mildly bullish",
       "why": "Easier policy supports demand."
      },
-     "outcome": null,
+     "outcome": {
+      "result": "in line with forecast",
+      "actual": "0.2%",
+      "src": "FRED",
+      "effect": "Little effect"
+     },
      "key": "USD|Core CPI m/m|2026-12-10",
      "related": [
       "Core CPI y/y",
@@ -2767,7 +2933,11 @@
     },
     {
      "day": "Thu",
-     "text": "+0.17% \u00b7 Core CPI m/m"
+     "text": "\u22120.12% \u00b7 Core CPI m/m"
+    },
+    {
+     "day": "Fri",
+     "text": "\u22122.21%"
     }
    ],
    "daily": [
@@ -2785,7 +2955,11 @@
     },
     {
      "date": "2026-12-10",
-     "pct": 0.17
+     "pct": -0.12
+    },
+    {
+     "date": "2026-12-11",
+     "pct": -2.21
     }
    ]
   },
@@ -2797,17 +2971,17 @@
    "ccys": [
     "USD"
    ],
-   "last_week": -9.43,
-   "week_so_far": 3.29,
+   "last_week": 2.76,
+   "week_so_far": 0.96,
    "headline": "Federal Funds Rate \u00b7 Wed",
-   "oneliner": "Market fear rose: VIX up 2.8 to 21.8",
-   "story": "Bitcoin moved \u22129.4% last week. Market fear rose: VIX up 2.8 to 21.8. When fear rises, traders sell risky assets first. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Bitcoin. Lower than forecast: bullish.",
+   "oneliner": "Market fear rose: VIX up 2.5 to 20.7",
+   "story": "Bitcoin moved +2.8% last week. Market fear rose: VIX up 2.5 to 20.7. When fear rises, traders sell risky assets first. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Bitcoin. Lower than forecast: bullish.",
    "drivers": [
     {
      "tag": "Fear",
      "effect": "Bearish pressure",
      "sign": -1,
-     "title": "Market fear rose: VIX up 2.8 to 21.8",
+     "title": "Market fear rose: VIX up 2.5 to 20.7",
      "why": "When fear rises, traders sell risky assets first.",
      "src": "FRED",
      "w": 1
@@ -2816,7 +2990,7 @@
      "tag": "Yields",
      "effect": "Bullish pressure",
      "sign": 1,
-     "title": "US 10-year yields fell 0.05 pts last week, to 5.01%",
+     "title": "US 10-year yields fell 0.15 pts last week, to 4.92%",
      "why": "Falling yields make stocks more attractive, especially tech.",
      "src": "FRED",
      "w": 0.7
@@ -2885,7 +3059,12 @@
       "effect": "Bullish",
       "why": "Easier money brings buyers back to risk."
      },
-     "outcome": null,
+     "outcome": {
+      "result": "in line with forecast",
+      "actual": "0.2%",
+      "src": "FRED",
+      "effect": "Little effect"
+     },
      "key": "USD|Core CPI m/m|2026-12-10",
      "related": [
       "Core CPI y/y",
@@ -2908,8 +3087,8 @@
      "text": "+6.60% \u00b7 Federal Funds Rate"
     },
     {
-     "day": "Thu",
-     "text": "\u22125.23% \u00b7 Core CPI m/m"
+     "day": "Fri",
+     "text": "\u22127.56%"
     }
    ],
    "daily": [
@@ -2926,8 +3105,8 @@
      "pct": 6.6
     },
     {
-     "date": "2026-12-10",
-     "pct": -5.23
+     "date": "2026-12-11",
+     "pct": -7.56
     }
    ]
   },
@@ -2939,17 +3118,17 @@
    "ccys": [
     "USD"
    ],
-   "last_week": -9.34,
-   "week_so_far": 2.23,
+   "last_week": 2.54,
+   "week_so_far": 1.42,
    "headline": "Federal Funds Rate \u00b7 Wed",
-   "oneliner": "Market fear rose: VIX up 2.8 to 21.8",
-   "story": "Ethereum moved \u22129.3% last week. Market fear rose: VIX up 2.8 to 21.8. When fear rises, traders sell risky assets first. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Ethereum. Lower than forecast: bullish.",
+   "oneliner": "Market fear rose: VIX up 2.5 to 20.7",
+   "story": "Ethereum moved +2.5% last week. Market fear rose: VIX up 2.5 to 20.7. When fear rises, traders sell risky assets first. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Ethereum. Lower than forecast: bullish.",
    "drivers": [
     {
      "tag": "Fear",
      "effect": "Bearish pressure",
      "sign": -1,
-     "title": "Market fear rose: VIX up 2.8 to 21.8",
+     "title": "Market fear rose: VIX up 2.5 to 20.7",
      "why": "When fear rises, traders sell risky assets first.",
      "src": "FRED",
      "w": 1
@@ -2958,7 +3137,7 @@
      "tag": "Yields",
      "effect": "Bullish pressure",
      "sign": 1,
-     "title": "US 10-year yields fell 0.05 pts last week, to 5.01%",
+     "title": "US 10-year yields fell 0.15 pts last week, to 4.92%",
      "why": "Falling yields make stocks more attractive, especially tech.",
      "src": "FRED",
      "w": 0.7
@@ -3027,7 +3206,12 @@
       "effect": "Bullish",
       "why": "Easier money brings buyers back to risk."
      },
-     "outcome": null,
+     "outcome": {
+      "result": "in line with forecast",
+      "actual": "0.2%",
+      "src": "FRED",
+      "effect": "Little effect"
+     },
      "key": "USD|Core CPI m/m|2026-12-10",
      "related": [
       "Core CPI y/y",
@@ -3050,8 +3234,8 @@
      "text": "+5.65% \u00b7 Federal Funds Rate"
     },
     {
-     "day": "Thu",
-     "text": "\u22123.26% \u00b7 Core CPI m/m"
+     "day": "Fri",
+     "text": "\u22124.07%"
     }
    ],
    "daily": [
@@ -3068,8 +3252,8 @@
      "pct": 5.65
     },
     {
-     "date": "2026-12-10",
-     "pct": -3.26
+     "date": "2026-12-11",
+     "pct": -4.07
     }
    ]
   },
@@ -3081,17 +3265,17 @@
    "ccys": [
     "USD"
    ],
-   "last_week": -11.7,
-   "week_so_far": -4.11,
+   "last_week": -16.6,
+   "week_so_far": -9.67,
    "headline": "Federal Funds Rate \u00b7 Wed",
-   "oneliner": "Market fear rose: VIX up 2.8 to 21.8",
-   "story": "Nvidia moved \u221211.7% last week. Market fear rose: VIX up 2.8 to 21.8. When fear rises, traders sell risky assets first. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Nvidia. Lower than forecast: bullish.",
+   "oneliner": "Market fear rose: VIX up 2.5 to 20.7",
+   "story": "Nvidia moved \u221216.6% last week. Market fear rose: VIX up 2.5 to 20.7. When fear rises, traders sell risky assets first. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Nvidia. Lower than forecast: bullish.",
    "drivers": [
     {
      "tag": "Fear",
      "effect": "Bearish pressure",
      "sign": -1,
-     "title": "Market fear rose: VIX up 2.8 to 21.8",
+     "title": "Market fear rose: VIX up 2.5 to 20.7",
      "why": "When fear rises, traders sell risky assets first.",
      "src": "FRED",
      "w": 1
@@ -3100,7 +3284,7 @@
      "tag": "Yields",
      "effect": "Bullish pressure",
      "sign": 1,
-     "title": "US 10-year yields fell 0.05 pts last week, to 5.01%",
+     "title": "US 10-year yields fell 0.15 pts last week, to 4.92%",
      "why": "Falling yields make stocks more attractive, especially tech.",
      "src": "FRED",
      "w": 0.9099999999999999
@@ -3160,7 +3344,12 @@
       "effect": "Bullish",
       "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
      },
-     "outcome": null,
+     "outcome": {
+      "result": "in line with forecast",
+      "actual": "0.2%",
+      "src": "FRED",
+      "effect": "Little effect"
+     },
      "key": "USD|Core CPI m/m|2026-12-10",
      "related": [
       "Core CPI y/y",
@@ -3184,7 +3373,7 @@
     },
     {
      "day": "Thu",
-     "text": "+0.11% \u00b7 Core CPI m/m"
+     "text": "\u22125.46% \u00b7 Core CPI m/m"
     }
    ],
    "daily": [
@@ -3202,7 +3391,7 @@
     },
     {
      "date": "2026-12-10",
-     "pct": 0.11
+     "pct": -5.46
     }
    ]
   },
@@ -3214,17 +3403,17 @@
    "ccys": [
     "USD"
    ],
-   "last_week": 0.35,
-   "week_so_far": 0.65,
+   "last_week": -1.56,
+   "week_so_far": -1.23,
    "headline": "Federal Funds Rate \u00b7 Wed",
-   "oneliner": "Market fear rose: VIX up 2.8 to 21.8",
-   "story": "Apple moved +0.3% last week. Market fear rose: VIX up 2.8 to 21.8. When fear rises, traders sell risky assets first. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Apple. Lower than forecast: bullish.",
+   "oneliner": "Market fear rose: VIX up 2.5 to 20.7",
+   "story": "Apple moved \u22121.6% last week. Market fear rose: VIX up 2.5 to 20.7. When fear rises, traders sell risky assets first. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Apple. Lower than forecast: bullish.",
    "drivers": [
     {
      "tag": "Fear",
      "effect": "Bearish pressure",
      "sign": -1,
-     "title": "Market fear rose: VIX up 2.8 to 21.8",
+     "title": "Market fear rose: VIX up 2.5 to 20.7",
      "why": "When fear rises, traders sell risky assets first.",
      "src": "FRED",
      "w": 1.0
@@ -3233,7 +3422,7 @@
      "tag": "Yields",
      "effect": "Bullish pressure",
      "sign": 1,
-     "title": "US 10-year yields fell 0.05 pts last week, to 5.01%",
+     "title": "US 10-year yields fell 0.15 pts last week, to 4.92%",
      "why": "Falling yields make stocks more attractive, especially tech.",
      "src": "FRED",
      "w": 0.77
@@ -3293,7 +3482,12 @@
       "effect": "Bullish",
       "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
      },
-     "outcome": null,
+     "outcome": {
+      "result": "in line with forecast",
+      "actual": "0.2%",
+      "src": "FRED",
+      "effect": "Little effect"
+     },
      "key": "USD|Core CPI m/m|2026-12-10",
      "related": [
       "Core CPI y/y",
@@ -3317,7 +3511,7 @@
     },
     {
      "day": "Thu",
-     "text": "\u22121.20% \u00b7 Core CPI m/m"
+     "text": "\u22123.08% \u00b7 Core CPI m/m"
     }
    ],
    "daily": [
@@ -3335,7 +3529,7 @@
     },
     {
      "date": "2026-12-10",
-     "pct": -1.2
+     "pct": -3.08
     }
    ]
   },
@@ -3347,17 +3541,17 @@
    "ccys": [
     "USD"
    ],
-   "last_week": -2.95,
-   "week_so_far": 0.92,
+   "last_week": -5.46,
+   "week_so_far": -1.64,
    "headline": "Federal Funds Rate \u00b7 Wed",
-   "oneliner": "Market fear rose: VIX up 2.8 to 21.8",
-   "story": "Microsoft moved \u22123.0% last week. Market fear rose: VIX up 2.8 to 21.8. When fear rises, traders sell risky assets first. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Microsoft. Lower than forecast: bullish.",
+   "oneliner": "Market fear rose: VIX up 2.5 to 20.7",
+   "story": "Microsoft moved \u22125.5% last week. Market fear rose: VIX up 2.5 to 20.7. When fear rises, traders sell risky assets first. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Microsoft. Lower than forecast: bullish.",
    "drivers": [
     {
      "tag": "Fear",
      "effect": "Bearish pressure",
      "sign": -1,
-     "title": "Market fear rose: VIX up 2.8 to 21.8",
+     "title": "Market fear rose: VIX up 2.5 to 20.7",
      "why": "When fear rises, traders sell risky assets first.",
      "src": "FRED",
      "w": 1.0
@@ -3366,7 +3560,7 @@
      "tag": "Yields",
      "effect": "Bullish pressure",
      "sign": 1,
-     "title": "US 10-year yields fell 0.05 pts last week, to 5.01%",
+     "title": "US 10-year yields fell 0.15 pts last week, to 4.92%",
      "why": "Falling yields make stocks more attractive, especially tech.",
      "src": "FRED",
      "w": 0.77
@@ -3426,7 +3620,12 @@
       "effect": "Bullish",
       "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
      },
-     "outcome": null,
+     "outcome": {
+      "result": "in line with forecast",
+      "actual": "0.2%",
+      "src": "FRED",
+      "effect": "Little effect"
+     },
      "key": "USD|Core CPI m/m|2026-12-10",
      "related": [
       "Core CPI y/y",
@@ -3450,7 +3649,7 @@
     },
     {
      "day": "Thu",
-     "text": "\u22121.00% \u00b7 Core CPI m/m"
+     "text": "\u22123.56% \u00b7 Core CPI m/m"
     }
    ],
    "daily": [
@@ -3468,7 +3667,7 @@
     },
     {
      "date": "2026-12-10",
-     "pct": -1.0
+     "pct": -3.56
     }
    ]
   },
@@ -3480,17 +3679,17 @@
    "ccys": [
     "USD"
    ],
-   "last_week": -1.67,
-   "week_so_far": -0.0,
+   "last_week": -3.44,
+   "week_so_far": -1.77,
    "headline": "Federal Funds Rate \u00b7 Wed",
-   "oneliner": "Market fear rose: VIX up 2.8 to 21.8",
-   "story": "Amazon moved \u22121.7% last week. Market fear rose: VIX up 2.8 to 21.8. When fear rises, traders sell risky assets first. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Amazon. Lower than forecast: bullish.",
+   "oneliner": "Market fear rose: VIX up 2.5 to 20.7",
+   "story": "Amazon moved \u22123.4% last week. Market fear rose: VIX up 2.5 to 20.7. When fear rises, traders sell risky assets first. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Amazon. Lower than forecast: bullish.",
    "drivers": [
     {
      "tag": "Fear",
      "effect": "Bearish pressure",
      "sign": -1,
-     "title": "Market fear rose: VIX up 2.8 to 21.8",
+     "title": "Market fear rose: VIX up 2.5 to 20.7",
      "why": "When fear rises, traders sell risky assets first.",
      "src": "FRED",
      "w": 1
@@ -3499,7 +3698,7 @@
      "tag": "Yields",
      "effect": "Bullish pressure",
      "sign": 1,
-     "title": "US 10-year yields fell 0.05 pts last week, to 5.01%",
+     "title": "US 10-year yields fell 0.15 pts last week, to 4.92%",
      "why": "Falling yields make stocks more attractive, especially tech.",
      "src": "FRED",
      "w": 0.84
@@ -3559,7 +3758,12 @@
       "effect": "Bullish",
       "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
      },
-     "outcome": null,
+     "outcome": {
+      "result": "in line with forecast",
+      "actual": "0.2%",
+      "src": "FRED",
+      "effect": "Little effect"
+     },
      "key": "USD|Core CPI m/m|2026-12-10",
      "related": [
       "Core CPI y/y",
@@ -3583,7 +3787,7 @@
     },
     {
      "day": "Thu",
-     "text": "\u22121.20% \u00b7 Core CPI m/m"
+     "text": "\u22122.97% \u00b7 Core CPI m/m"
     }
    ],
    "daily": [
@@ -3601,7 +3805,7 @@
     },
     {
      "date": "2026-12-10",
-     "pct": -1.2
+     "pct": -2.97
     }
    ]
   },
@@ -3613,17 +3817,17 @@
    "ccys": [
     "USD"
    ],
-   "last_week": -3.84,
-   "week_so_far": -1.71,
+   "last_week": -6.76,
+   "week_so_far": -4.73,
    "headline": "Federal Funds Rate \u00b7 Wed",
-   "oneliner": "Market fear rose: VIX up 2.8 to 21.8",
-   "story": "Alphabet (Google) moved \u22123.8% last week. Market fear rose: VIX up 2.8 to 21.8. When fear rises, traders sell risky assets first. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Alphabet (Google). Lower than forecast: bullish.",
+   "oneliner": "Market fear rose: VIX up 2.5 to 20.7",
+   "story": "Alphabet (Google) moved \u22126.8% last week. Market fear rose: VIX up 2.5 to 20.7. When fear rises, traders sell risky assets first. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Alphabet (Google). Lower than forecast: bullish.",
    "drivers": [
     {
      "tag": "Fear",
      "effect": "Bearish pressure",
      "sign": -1,
-     "title": "Market fear rose: VIX up 2.8 to 21.8",
+     "title": "Market fear rose: VIX up 2.5 to 20.7",
      "why": "When fear rises, traders sell risky assets first.",
      "src": "FRED",
      "w": 1
@@ -3632,7 +3836,7 @@
      "tag": "Yields",
      "effect": "Bullish pressure",
      "sign": 1,
-     "title": "US 10-year yields fell 0.05 pts last week, to 5.01%",
+     "title": "US 10-year yields fell 0.15 pts last week, to 4.92%",
      "why": "Falling yields make stocks more attractive, especially tech.",
      "src": "FRED",
      "w": 0.84
@@ -3692,7 +3896,12 @@
       "effect": "Bullish",
       "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
      },
-     "outcome": null,
+     "outcome": {
+      "result": "in line with forecast",
+      "actual": "0.2%",
+      "src": "FRED",
+      "effect": "Little effect"
+     },
      "key": "USD|Core CPI m/m|2026-12-10",
      "related": [
       "Core CPI y/y",
@@ -3716,7 +3925,7 @@
     },
     {
      "day": "Thu",
-     "text": "\u22120.72% \u00b7 Core CPI m/m"
+     "text": "\u22123.74% \u00b7 Core CPI m/m"
     }
    ],
    "daily": [
@@ -3734,7 +3943,7 @@
     },
     {
      "date": "2026-12-10",
-     "pct": -0.72
+     "pct": -3.74
     }
    ]
   },
@@ -3746,17 +3955,17 @@
    "ccys": [
     "USD"
    ],
-   "last_week": 2.95,
-   "week_so_far": 3.3,
+   "last_week": 3.48,
+   "week_so_far": 3.81,
    "headline": "Federal Funds Rate \u00b7 Wed",
-   "oneliner": "Market fear rose: VIX up 2.8 to 21.8",
-   "story": "Meta moved +2.9% last week. Market fear rose: VIX up 2.8 to 21.8. When fear rises, traders sell risky assets first. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Meta. Lower than forecast: bullish.",
+   "oneliner": "Market fear rose: VIX up 2.5 to 20.7",
+   "story": "Meta moved +3.5% last week. Market fear rose: VIX up 2.5 to 20.7. When fear rises, traders sell risky assets first. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Meta. Lower than forecast: bullish.",
    "drivers": [
     {
      "tag": "Fear",
      "effect": "Bearish pressure",
      "sign": -1,
-     "title": "Market fear rose: VIX up 2.8 to 21.8",
+     "title": "Market fear rose: VIX up 2.5 to 20.7",
      "why": "When fear rises, traders sell risky assets first.",
      "src": "FRED",
      "w": 1
@@ -3765,7 +3974,7 @@
      "tag": "Yields",
      "effect": "Bullish pressure",
      "sign": 1,
-     "title": "US 10-year yields fell 0.05 pts last week, to 5.01%",
+     "title": "US 10-year yields fell 0.15 pts last week, to 4.92%",
      "why": "Falling yields make stocks more attractive, especially tech.",
      "src": "FRED",
      "w": 0.84
@@ -3825,7 +4034,12 @@
       "effect": "Bullish",
       "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
      },
-     "outcome": null,
+     "outcome": {
+      "result": "in line with forecast",
+      "actual": "0.2%",
+      "src": "FRED",
+      "effect": "Little effect"
+     },
      "key": "USD|Core CPI m/m|2026-12-10",
      "related": [
       "Core CPI y/y",
@@ -3849,7 +4063,7 @@
     },
     {
      "day": "Thu",
-     "text": "\u22120.79% \u00b7 Core CPI m/m"
+     "text": "\u22120.28% \u00b7 Core CPI m/m"
     }
    ],
    "daily": [
@@ -3867,7 +4081,7 @@
     },
     {
      "date": "2026-12-10",
-     "pct": -0.79
+     "pct": -0.28
     }
    ]
   },
@@ -3879,17 +4093,17 @@
    "ccys": [
     "USD"
    ],
-   "last_week": -6.92,
-   "week_so_far": 1.01,
+   "last_week": -6.23,
+   "week_so_far": 1.77,
    "headline": "Federal Funds Rate \u00b7 Wed",
-   "oneliner": "Market fear rose: VIX up 2.8 to 21.8",
-   "story": "Broadcom moved \u22126.9% last week. Market fear rose: VIX up 2.8 to 21.8. When fear rises, traders sell risky assets first. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Broadcom. Lower than forecast: bullish.",
+   "oneliner": "Market fear rose: VIX up 2.5 to 20.7",
+   "story": "Broadcom moved \u22126.2% last week. Market fear rose: VIX up 2.5 to 20.7. When fear rises, traders sell risky assets first. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Broadcom. Lower than forecast: bullish.",
    "drivers": [
     {
      "tag": "Fear",
      "effect": "Bearish pressure",
      "sign": -1,
-     "title": "Market fear rose: VIX up 2.8 to 21.8",
+     "title": "Market fear rose: VIX up 2.5 to 20.7",
      "why": "When fear rises, traders sell risky assets first.",
      "src": "FRED",
      "w": 1
@@ -3898,7 +4112,7 @@
      "tag": "Yields",
      "effect": "Bullish pressure",
      "sign": 1,
-     "title": "US 10-year yields fell 0.05 pts last week, to 5.01%",
+     "title": "US 10-year yields fell 0.15 pts last week, to 4.92%",
      "why": "Falling yields make stocks more attractive, especially tech.",
      "src": "FRED",
      "w": 0.9099999999999999
@@ -3958,7 +4172,12 @@
       "effect": "Bullish",
       "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
      },
-     "outcome": null,
+     "outcome": {
+      "result": "in line with forecast",
+      "actual": "0.2%",
+      "src": "FRED",
+      "effect": "Little effect"
+     },
      "key": "USD|Core CPI m/m|2026-12-10",
      "related": [
       "Core CPI y/y",
@@ -3969,7 +4188,7 @@
     {
      "event": "Broadcom Inc. earnings",
      "day": "Wed",
-     "clock": "after the close",
+     "clock": "",
      "hot": {
       "label": "beats expectations",
       "effect": "Bullish",
@@ -4001,7 +4220,7 @@
     },
     {
      "day": "Thu",
-     "text": "+1.23% \u00b7 Core CPI m/m"
+     "text": "+1.99% \u00b7 Core CPI m/m"
     }
    ],
    "daily": [
@@ -4019,7 +4238,7 @@
     },
     {
      "date": "2026-12-10",
-     "pct": 1.23
+     "pct": 1.99
     }
    ]
   },
@@ -4031,17 +4250,17 @@
    "ccys": [
     "USD"
    ],
-   "last_week": -17.48,
-   "week_so_far": -15.16,
+   "last_week": -18.1,
+   "week_so_far": -15.91,
    "headline": "Federal Funds Rate \u00b7 Wed",
-   "oneliner": "Market fear rose: VIX up 2.8 to 21.8",
-   "story": "Tesla moved \u221217.5% last week. Market fear rose: VIX up 2.8 to 21.8. When fear rises, traders sell risky assets first. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Tesla. Lower than forecast: bullish.",
+   "oneliner": "Market fear rose: VIX up 2.5 to 20.7",
+   "story": "Tesla moved \u221218.1% last week. Market fear rose: VIX up 2.5 to 20.7. When fear rises, traders sell risky assets first. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Tesla. Lower than forecast: bullish.",
    "drivers": [
     {
      "tag": "Fear",
      "effect": "Bearish pressure",
      "sign": -1,
-     "title": "Market fear rose: VIX up 2.8 to 21.8",
+     "title": "Market fear rose: VIX up 2.5 to 20.7",
      "why": "When fear rises, traders sell risky assets first.",
      "src": "FRED",
      "w": 1
@@ -4050,7 +4269,7 @@
      "tag": "Yields",
      "effect": "Bullish pressure",
      "sign": 1,
-     "title": "US 10-year yields fell 0.05 pts last week, to 5.01%",
+     "title": "US 10-year yields fell 0.15 pts last week, to 4.92%",
      "why": "Falling yields make stocks more attractive, especially tech.",
      "src": "FRED",
      "w": 0.9099999999999999
@@ -4110,7 +4329,12 @@
       "effect": "Bullish",
       "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
      },
-     "outcome": null,
+     "outcome": {
+      "result": "in line with forecast",
+      "actual": "0.2%",
+      "src": "FRED",
+      "effect": "Little effect"
+     },
      "key": "USD|Core CPI m/m|2026-12-10",
      "related": [
       "Core CPI y/y",
@@ -4134,7 +4358,7 @@
     },
     {
      "day": "Thu",
-     "text": "+0.42% \u00b7 Core CPI m/m"
+     "text": "\u22120.33% \u00b7 Core CPI m/m"
     }
    ],
    "daily": [
@@ -4152,7 +4376,7 @@
     },
     {
      "date": "2026-12-10",
-     "pct": 0.42
+     "pct": -0.33
     }
    ]
   },
@@ -4164,17 +4388,17 @@
    "ccys": [
     "USD"
    ],
-   "last_week": -0.54,
-   "week_so_far": -1.82,
+   "last_week": -1.9,
+   "week_so_far": -3.19,
    "headline": "Federal Funds Rate \u00b7 Wed",
-   "oneliner": "Market fear rose: VIX up 2.8 to 21.8",
-   "story": "Berkshire Hathaway moved \u22120.5% last week. Market fear rose: VIX up 2.8 to 21.8. When fear rises, traders sell risky assets first. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Berkshire Hathaway. Lower than forecast: bullish.",
+   "oneliner": "Market fear rose: VIX up 2.5 to 20.7",
+   "story": "Berkshire Hathaway moved \u22121.9% last week. Market fear rose: VIX up 2.5 to 20.7. When fear rises, traders sell risky assets first. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Berkshire Hathaway. Lower than forecast: bullish.",
    "drivers": [
     {
      "tag": "Fear",
      "effect": "Bearish pressure",
      "sign": -1,
-     "title": "Market fear rose: VIX up 2.8 to 21.8",
+     "title": "Market fear rose: VIX up 2.5 to 20.7",
      "why": "When fear rises, traders sell risky assets first.",
      "src": "FRED",
      "w": 0.7
@@ -4183,7 +4407,7 @@
      "tag": "Yields",
      "effect": "Mildly bullish pressure",
      "sign": 1,
-     "title": "US 10-year yields fell 0.05 pts last week, to 5.01%",
+     "title": "US 10-year yields fell 0.15 pts last week, to 4.92%",
      "why": "Falling yields make stocks more attractive, especially tech.",
      "src": "FRED",
      "w": 0.35
@@ -4243,7 +4467,12 @@
       "effect": "Bullish",
       "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
      },
-     "outcome": null,
+     "outcome": {
+      "result": "in line with forecast",
+      "actual": "0.2%",
+      "src": "FRED",
+      "effect": "Little effect"
+     },
      "key": "USD|Core CPI m/m|2026-12-10",
      "related": [
       "Core CPI y/y",
@@ -4267,7 +4496,7 @@
     },
     {
      "day": "Thu",
-     "text": "\u22120.02% \u00b7 Core CPI m/m"
+     "text": "\u22121.39% \u00b7 Core CPI m/m"
     }
    ],
    "daily": [
@@ -4285,7 +4514,7 @@
     },
     {
      "date": "2026-12-10",
-     "pct": -0.02
+     "pct": -1.39
     }
    ]
   },
@@ -4297,17 +4526,17 @@
    "ccys": [
     "USD"
    ],
-   "last_week": -3.07,
-   "week_so_far": -2.15,
+   "last_week": -5.52,
+   "week_so_far": -4.67,
    "headline": "Federal Funds Rate \u00b7 Wed",
-   "oneliner": "Market fear rose: VIX up 2.8 to 21.8",
-   "story": "JPMorgan Chase moved \u22123.1% last week. Market fear rose: VIX up 2.8 to 21.8. When fear rises, traders sell risky assets first. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: mildly bearish for JPMorgan Chase. Lower than forecast: mildly bullish.",
+   "oneliner": "Market fear rose: VIX up 2.5 to 20.7",
+   "story": "JPMorgan Chase moved \u22125.5% last week. Market fear rose: VIX up 2.5 to 20.7. When fear rises, traders sell risky assets first. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: mildly bearish for JPMorgan Chase. Lower than forecast: mildly bullish.",
    "drivers": [
     {
      "tag": "Fear",
      "effect": "Bearish pressure",
      "sign": -1,
-     "title": "Market fear rose: VIX up 2.8 to 21.8",
+     "title": "Market fear rose: VIX up 2.5 to 20.7",
      "why": "When fear rises, traders sell risky assets first.",
      "src": "FRED",
      "w": 0.9
@@ -4316,7 +4545,7 @@
      "tag": "Yields",
      "effect": "Mildly bullish pressure",
      "sign": 1,
-     "title": "US 10-year yields fell 0.05 pts last week, to 5.01%",
+     "title": "US 10-year yields fell 0.15 pts last week, to 4.92%",
      "why": "Falling yields make stocks more attractive, especially tech.",
      "src": "FRED",
      "w": 0.27999999999999997
@@ -4376,7 +4605,12 @@
       "effect": "Mildly bullish",
       "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
      },
-     "outcome": null,
+     "outcome": {
+      "result": "in line with forecast",
+      "actual": "0.2%",
+      "src": "FRED",
+      "effect": "Little effect"
+     },
      "key": "USD|Core CPI m/m|2026-12-10",
      "related": [
       "Core CPI y/y",
@@ -4400,7 +4634,7 @@
     },
     {
      "day": "Thu",
-     "text": "\u22120.52% \u00b7 Core CPI m/m"
+     "text": "\u22123.04% \u00b7 Core CPI m/m"
     }
    ],
    "daily": [
@@ -4418,7 +4652,7 @@
     },
     {
      "date": "2026-12-10",
-     "pct": -0.52
+     "pct": -3.04
     }
    ]
   },
@@ -4430,17 +4664,17 @@
    "ccys": [
     "USD"
    ],
-   "last_week": 1.22,
-   "week_so_far": -1.13,
+   "last_week": -1.51,
+   "week_so_far": -3.83,
    "headline": "Federal Funds Rate \u00b7 Wed",
-   "oneliner": "Market fear rose: VIX up 2.8 to 21.8",
-   "story": "Eli Lilly moved +1.2% last week. Market fear rose: VIX up 2.8 to 21.8. When fear rises, traders sell risky assets first. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Eli Lilly. Lower than forecast: bullish.",
+   "oneliner": "Market fear rose: VIX up 2.5 to 20.7",
+   "story": "Eli Lilly moved \u22121.5% last week. Market fear rose: VIX up 2.5 to 20.7. When fear rises, traders sell risky assets first. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Eli Lilly. Lower than forecast: bullish.",
    "drivers": [
     {
      "tag": "Fear",
      "effect": "Bearish pressure",
      "sign": -1,
-     "title": "Market fear rose: VIX up 2.8 to 21.8",
+     "title": "Market fear rose: VIX up 2.5 to 20.7",
      "why": "When fear rises, traders sell risky assets first.",
      "src": "FRED",
      "w": 0.8
@@ -4449,7 +4683,7 @@
      "tag": "Yields",
      "effect": "Bullish pressure",
      "sign": 1,
-     "title": "US 10-year yields fell 0.05 pts last week, to 5.01%",
+     "title": "US 10-year yields fell 0.15 pts last week, to 4.92%",
      "why": "Falling yields make stocks more attractive, especially tech.",
      "src": "FRED",
      "w": 0.5599999999999999
@@ -4509,7 +4743,12 @@
       "effect": "Bullish",
       "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
      },
-     "outcome": null,
+     "outcome": {
+      "result": "in line with forecast",
+      "actual": "0.2%",
+      "src": "FRED",
+      "effect": "Little effect"
+     },
      "key": "USD|Core CPI m/m|2026-12-10",
      "related": [
       "Core CPI y/y",
@@ -4533,7 +4772,7 @@
     },
     {
      "day": "Thu",
-     "text": "+0.02% \u00b7 Core CPI m/m"
+     "text": "\u22122.68% \u00b7 Core CPI m/m"
     }
    ],
    "daily": [
@@ -4551,7 +4790,7 @@
     },
     {
      "date": "2026-12-10",
-     "pct": 0.02
+     "pct": -2.68
     }
    ]
   },
@@ -4563,17 +4802,17 @@
    "ccys": [
     "USD"
    ],
-   "last_week": 1.6,
-   "week_so_far": 1.44,
+   "last_week": 0.04,
+   "week_so_far": -0.08,
    "headline": "Federal Funds Rate \u00b7 Wed",
-   "oneliner": "Market fear rose: VIX up 2.8 to 21.8",
-   "story": "Visa moved +1.6% last week. Market fear rose: VIX up 2.8 to 21.8. When fear rises, traders sell risky assets first. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Visa. Lower than forecast: bullish.",
+   "oneliner": "Market fear rose: VIX up 2.5 to 20.7",
+   "story": "Visa moved +0.0% last week. Market fear rose: VIX up 2.5 to 20.7. When fear rises, traders sell risky assets first. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Visa. Lower than forecast: bullish.",
    "drivers": [
     {
      "tag": "Fear",
      "effect": "Bearish pressure",
      "sign": -1,
-     "title": "Market fear rose: VIX up 2.8 to 21.8",
+     "title": "Market fear rose: VIX up 2.5 to 20.7",
      "why": "When fear rises, traders sell risky assets first.",
      "src": "FRED",
      "w": 0.9
@@ -4582,7 +4821,7 @@
      "tag": "Yields",
      "effect": "Bullish pressure",
      "sign": 1,
-     "title": "US 10-year yields fell 0.05 pts last week, to 5.01%",
+     "title": "US 10-year yields fell 0.15 pts last week, to 4.92%",
      "why": "Falling yields make stocks more attractive, especially tech.",
      "src": "FRED",
      "w": 0.5599999999999999
@@ -4642,7 +4881,12 @@
       "effect": "Bullish",
       "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
      },
-     "outcome": null,
+     "outcome": {
+      "result": "in line with forecast",
+      "actual": "0.2%",
+      "src": "FRED",
+      "effect": "Little effect"
+     },
      "key": "USD|Core CPI m/m|2026-12-10",
      "related": [
       "Core CPI y/y",
@@ -4666,7 +4910,7 @@
     },
     {
      "day": "Thu",
-     "text": "\u22120.57% \u00b7 Core CPI m/m"
+     "text": "\u22122.09% \u00b7 Core CPI m/m"
     }
    ],
    "daily": [
@@ -4684,7 +4928,7 @@
     },
     {
      "date": "2026-12-10",
-     "pct": -0.57
+     "pct": -2.09
     }
    ]
   },
@@ -4696,17 +4940,17 @@
    "ccys": [
     "USD"
    ],
-   "last_week": 0.96,
-   "week_so_far": 0.78,
+   "last_week": -0.52,
+   "week_so_far": -0.68,
    "headline": "Federal Funds Rate \u00b7 Wed",
-   "oneliner": "Market fear rose: VIX up 2.8 to 21.8",
-   "story": "Mastercard moved +1.0% last week. Market fear rose: VIX up 2.8 to 21.8. When fear rises, traders sell risky assets first. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Mastercard. Lower than forecast: bullish.",
+   "oneliner": "Market fear rose: VIX up 2.5 to 20.7",
+   "story": "Mastercard moved \u22120.5% last week. Market fear rose: VIX up 2.5 to 20.7. When fear rises, traders sell risky assets first. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Mastercard. Lower than forecast: bullish.",
    "drivers": [
     {
      "tag": "Fear",
      "effect": "Bearish pressure",
      "sign": -1,
-     "title": "Market fear rose: VIX up 2.8 to 21.8",
+     "title": "Market fear rose: VIX up 2.5 to 20.7",
      "why": "When fear rises, traders sell risky assets first.",
      "src": "FRED",
      "w": 0.9
@@ -4715,7 +4959,7 @@
      "tag": "Yields",
      "effect": "Bullish pressure",
      "sign": 1,
-     "title": "US 10-year yields fell 0.05 pts last week, to 5.01%",
+     "title": "US 10-year yields fell 0.15 pts last week, to 4.92%",
      "why": "Falling yields make stocks more attractive, especially tech.",
      "src": "FRED",
      "w": 0.5599999999999999
@@ -4775,7 +5019,12 @@
       "effect": "Bullish",
       "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
      },
-     "outcome": null,
+     "outcome": {
+      "result": "in line with forecast",
+      "actual": "0.2%",
+      "src": "FRED",
+      "effect": "Little effect"
+     },
      "key": "USD|Core CPI m/m|2026-12-10",
      "related": [
       "Core CPI y/y",
@@ -4799,7 +5048,7 @@
     },
     {
      "day": "Thu",
-     "text": "\u22120.51% \u00b7 Core CPI m/m"
+     "text": "\u22121.97% \u00b7 Core CPI m/m"
     }
    ],
    "daily": [
@@ -4817,7 +5066,7 @@
     },
     {
      "date": "2026-12-10",
-     "pct": -0.51
+     "pct": -1.97
     }
    ]
   },
@@ -4829,17 +5078,17 @@
    "ccys": [
     "USD"
    ],
-   "last_week": -0.13,
-   "week_so_far": -0.69,
+   "last_week": -1.13,
+   "week_so_far": -1.69,
    "headline": "Federal Funds Rate \u00b7 Wed",
-   "oneliner": "Market fear rose: VIX up 2.8 to 21.8",
-   "story": "Walmart moved \u22120.1% last week. Market fear rose: VIX up 2.8 to 21.8. When fear rises, traders sell risky assets first. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Walmart. Lower than forecast: bullish.",
+   "oneliner": "Market fear rose: VIX up 2.5 to 20.7",
+   "story": "Walmart moved \u22121.1% last week. Market fear rose: VIX up 2.5 to 20.7. When fear rises, traders sell risky assets first. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Walmart. Lower than forecast: bullish.",
    "drivers": [
     {
      "tag": "Fear",
      "effect": "Bearish pressure",
      "sign": -1,
-     "title": "Market fear rose: VIX up 2.8 to 21.8",
+     "title": "Market fear rose: VIX up 2.5 to 20.7",
      "why": "When fear rises, traders sell risky assets first.",
      "src": "FRED",
      "w": 0.6
@@ -4848,7 +5097,7 @@
      "tag": "Yields",
      "effect": "Mildly bullish pressure",
      "sign": 1,
-     "title": "US 10-year yields fell 0.05 pts last week, to 5.01%",
+     "title": "US 10-year yields fell 0.15 pts last week, to 4.92%",
      "why": "Falling yields make stocks more attractive, especially tech.",
      "src": "FRED",
      "w": 0.35
@@ -4908,7 +5157,12 @@
       "effect": "Bullish",
       "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
      },
-     "outcome": null,
+     "outcome": {
+      "result": "in line with forecast",
+      "actual": "0.2%",
+      "src": "FRED",
+      "effect": "Little effect"
+     },
      "key": "USD|Core CPI m/m|2026-12-10",
      "related": [
       "Core CPI y/y",
@@ -4932,7 +5186,7 @@
     },
     {
      "day": "Thu",
-     "text": "\u22120.27% \u00b7 Core CPI m/m"
+     "text": "\u22121.27% \u00b7 Core CPI m/m"
     }
    ],
    "daily": [
@@ -4950,7 +5204,7 @@
     },
     {
      "date": "2026-12-10",
-     "pct": -0.27
+     "pct": -1.27
     }
    ]
   },
@@ -4962,17 +5216,17 @@
    "ccys": [
     "USD"
    ],
-   "last_week": -8.59,
-   "week_so_far": 1.04,
+   "last_week": -10.15,
+   "week_so_far": -0.65,
    "headline": "Federal Funds Rate \u00b7 Wed",
-   "oneliner": "Market fear rose: VIX up 2.8 to 21.8",
-   "story": "Oracle moved \u22128.6% last week. Market fear rose: VIX up 2.8 to 21.8. When fear rises, traders sell risky assets first. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Oracle. Lower than forecast: bullish.",
+   "oneliner": "Market fear rose: VIX up 2.5 to 20.7",
+   "story": "Oracle moved \u221210.1% last week. Market fear rose: VIX up 2.5 to 20.7. When fear rises, traders sell risky assets first. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Oracle. Lower than forecast: bullish.",
    "drivers": [
     {
      "tag": "Fear",
      "effect": "Bearish pressure",
      "sign": -1,
-     "title": "Market fear rose: VIX up 2.8 to 21.8",
+     "title": "Market fear rose: VIX up 2.5 to 20.7",
      "why": "When fear rises, traders sell risky assets first.",
      "src": "FRED",
      "w": 1
@@ -4981,7 +5235,7 @@
      "tag": "Yields",
      "effect": "Bullish pressure",
      "sign": 1,
-     "title": "US 10-year yields fell 0.05 pts last week, to 5.01%",
+     "title": "US 10-year yields fell 0.15 pts last week, to 4.92%",
      "why": "Falling yields make stocks more attractive, especially tech.",
      "src": "FRED",
      "w": 0.84
@@ -5041,7 +5295,12 @@
       "effect": "Bullish",
       "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
      },
-     "outcome": null,
+     "outcome": {
+      "result": "in line with forecast",
+      "actual": "0.2%",
+      "src": "FRED",
+      "effect": "Little effect"
+     },
      "key": "USD|Core CPI m/m|2026-12-10",
      "related": [
       "Core CPI y/y",
@@ -5065,7 +5324,7 @@
     },
     {
      "day": "Thu",
-     "text": "\u22120.92% \u00b7 Core CPI m/m"
+     "text": "\u22122.61% \u00b7 Core CPI m/m"
     }
    ],
    "daily": [
@@ -5083,7 +5342,7 @@
     },
     {
      "date": "2026-12-10",
-     "pct": -0.92
+     "pct": -2.61
     }
    ]
   },
@@ -5095,17 +5354,17 @@
    "ccys": [
     "USD"
    ],
-   "last_week": -0.38,
-   "week_so_far": 2.7,
+   "last_week": 0.35,
+   "week_so_far": 3.43,
    "headline": "Federal Funds Rate \u00b7 Wed",
-   "oneliner": "Market fear rose: VIX up 2.8 to 21.8",
-   "story": "Netflix moved \u22120.4% last week. Market fear rose: VIX up 2.8 to 21.8. When fear rises, traders sell risky assets first. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Netflix. Lower than forecast: bullish.",
+   "oneliner": "Market fear rose: VIX up 2.5 to 20.7",
+   "story": "Netflix moved +0.4% last week. Market fear rose: VIX up 2.5 to 20.7. When fear rises, traders sell risky assets first. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Netflix. Lower than forecast: bullish.",
    "drivers": [
     {
      "tag": "Fear",
      "effect": "Bearish pressure",
      "sign": -1,
-     "title": "Market fear rose: VIX up 2.8 to 21.8",
+     "title": "Market fear rose: VIX up 2.5 to 20.7",
      "why": "When fear rises, traders sell risky assets first.",
      "src": "FRED",
      "w": 1
@@ -5114,7 +5373,7 @@
      "tag": "Yields",
      "effect": "Bullish pressure",
      "sign": 1,
-     "title": "US 10-year yields fell 0.05 pts last week, to 5.01%",
+     "title": "US 10-year yields fell 0.15 pts last week, to 4.92%",
      "why": "Falling yields make stocks more attractive, especially tech.",
      "src": "FRED",
      "w": 0.77
@@ -5174,7 +5433,12 @@
       "effect": "Bullish",
       "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
      },
-     "outcome": null,
+     "outcome": {
+      "result": "in line with forecast",
+      "actual": "0.2%",
+      "src": "FRED",
+      "effect": "Little effect"
+     },
      "key": "USD|Core CPI m/m|2026-12-10",
      "related": [
       "Core CPI y/y",
@@ -5198,7 +5462,7 @@
     },
     {
      "day": "Thu",
-     "text": "\u22120.65% \u00b7 Core CPI m/m"
+     "text": "+0.08% \u00b7 Core CPI m/m"
     }
    ],
    "daily": [
@@ -5216,7 +5480,7 @@
     },
     {
      "date": "2026-12-10",
-     "pct": -0.65
+     "pct": 0.08
     }
    ]
   },
@@ -5228,17 +5492,17 @@
    "ccys": [
     "USD"
    ],
-   "last_week": 0.91,
-   "week_so_far": 0.33,
+   "last_week": -0.22,
+   "week_so_far": -0.79,
    "headline": "Federal Funds Rate \u00b7 Wed",
-   "oneliner": "Market fear rose: VIX up 2.8 to 21.8",
-   "story": "Exxon Mobil moved +0.9% last week. Market fear rose: VIX up 2.8 to 21.8. When fear rises, traders sell risky assets first. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: mildly bearish for Exxon Mobil. Lower than forecast: mildly bullish.",
+   "oneliner": "Market fear rose: VIX up 2.5 to 20.7",
+   "story": "Exxon Mobil moved \u22120.2% last week. Market fear rose: VIX up 2.5 to 20.7. When fear rises, traders sell risky assets first. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: mildly bearish for Exxon Mobil. Lower than forecast: mildly bullish.",
    "drivers": [
     {
      "tag": "Fear",
      "effect": "Bearish pressure",
      "sign": -1,
-     "title": "Market fear rose: VIX up 2.8 to 21.8",
+     "title": "Market fear rose: VIX up 2.5 to 20.7",
      "why": "When fear rises, traders sell risky assets first.",
      "src": "FRED",
      "w": 0.7
@@ -5298,7 +5562,12 @@
       "effect": "Mildly bullish",
       "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
      },
-     "outcome": null,
+     "outcome": {
+      "result": "in line with forecast",
+      "actual": "0.2%",
+      "src": "FRED",
+      "effect": "Little effect"
+     },
      "key": "USD|Core CPI m/m|2026-12-10",
      "related": [
       "Core CPI y/y",
@@ -5322,7 +5591,7 @@
     },
     {
      "day": "Thu",
-     "text": "\u22120.29% \u00b7 Core CPI m/m"
+     "text": "\u22121.41% \u00b7 Core CPI m/m"
     }
    ],
    "daily": [
@@ -5340,7 +5609,7 @@
     },
     {
      "date": "2026-12-10",
-     "pct": -0.29
+     "pct": -1.41
     }
    ]
   },
@@ -5352,17 +5621,17 @@
    "ccys": [
     "USD"
    ],
-   "last_week": -0.86,
-   "week_so_far": -1.75,
+   "last_week": -2.64,
+   "week_so_far": -3.55,
    "headline": "Costco Wholesale Corporation earnings \u00b7 Thu",
-   "oneliner": "Market fear rose: VIX up 2.8 to 21.8",
-   "story": "Costco moved \u22120.9% last week. Market fear rose: VIX up 2.8 to 21.8. When fear rises, traders sell risky assets first. The big one this week is Costco Wholesale Corporation earnings on Thu (forecast EPS $4.90). Beats expectations: bullish for Costco. Misses or guides lower: bearish.",
+   "oneliner": "Market fear rose: VIX up 2.5 to 20.7",
+   "story": "Costco moved \u22122.6% last week. Market fear rose: VIX up 2.5 to 20.7. When fear rises, traders sell risky assets first. The big one this week is Costco Wholesale Corporation earnings on Thu (forecast EPS $4.92). Beats expectations: bullish for Costco. Misses or guides lower: bearish.",
    "drivers": [
     {
      "tag": "Fear",
      "effect": "Bearish pressure",
      "sign": -1,
-     "title": "Market fear rose: VIX up 2.8 to 21.8",
+     "title": "Market fear rose: VIX up 2.5 to 20.7",
      "why": "When fear rises, traders sell risky assets first.",
      "src": "FRED",
      "w": 0.7
@@ -5371,7 +5640,7 @@
      "tag": "Yields",
      "effect": "Bullish pressure",
      "sign": 1,
-     "title": "US 10-year yields fell 0.05 pts last week, to 5.01%",
+     "title": "US 10-year yields fell 0.15 pts last week, to 4.92%",
      "why": "Falling yields make stocks more attractive, especially tech.",
      "src": "FRED",
      "w": 0.5599999999999999
@@ -5394,7 +5663,7 @@
      },
      "strength": 0.9,
      "time": "2026-12-10",
-     "forecast": "EPS $4.90",
+     "forecast": "EPS $4.92",
      "outcome": null
     },
     {
@@ -5450,7 +5719,12 @@
       "effect": "Bullish",
       "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
      },
-     "outcome": null,
+     "outcome": {
+      "result": "in line with forecast",
+      "actual": "0.2%",
+      "src": "FRED",
+      "effect": "Little effect"
+     },
      "key": "USD|Core CPI m/m|2026-12-10",
      "related": [
       "Core CPI y/y",
@@ -5474,7 +5748,7 @@
     },
     {
      "day": "Thu",
-     "text": "+0.42% \u00b7 Costco Wholesale Corporation earnings, Core CPI m/m"
+     "text": "\u22121.38% \u00b7 Costco Wholesale Corporation earnings, Core CPI m/m"
     }
    ],
    "daily": [
@@ -5492,7 +5766,7 @@
     },
     {
      "date": "2026-12-10",
-     "pct": 0.42
+     "pct": -1.38
     }
    ]
   },
@@ -5504,17 +5778,17 @@
    "ccys": [
     "USD"
    ],
-   "last_week": -13.03,
-   "week_so_far": -5.32,
+   "last_week": -16.92,
+   "week_so_far": -9.68,
    "headline": "Federal Funds Rate \u00b7 Wed",
-   "oneliner": "Market fear rose: VIX up 2.8 to 21.8",
-   "story": "AMD moved \u221213.0% last week. Market fear rose: VIX up 2.8 to 21.8. When fear rises, traders sell risky assets first. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for AMD. Lower than forecast: bullish.",
+   "oneliner": "Market fear rose: VIX up 2.5 to 20.7",
+   "story": "AMD moved \u221216.9% last week. Market fear rose: VIX up 2.5 to 20.7. When fear rises, traders sell risky assets first. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for AMD. Lower than forecast: bullish.",
    "drivers": [
     {
      "tag": "Fear",
      "effect": "Bearish pressure",
      "sign": -1,
-     "title": "Market fear rose: VIX up 2.8 to 21.8",
+     "title": "Market fear rose: VIX up 2.5 to 20.7",
      "why": "When fear rises, traders sell risky assets first.",
      "src": "FRED",
      "w": 1
@@ -5523,7 +5797,7 @@
      "tag": "Yields",
      "effect": "Bullish pressure",
      "sign": 1,
-     "title": "US 10-year yields fell 0.05 pts last week, to 5.01%",
+     "title": "US 10-year yields fell 0.15 pts last week, to 4.92%",
      "why": "Falling yields make stocks more attractive, especially tech.",
      "src": "FRED",
      "w": 0.9099999999999999
@@ -5583,7 +5857,12 @@
       "effect": "Bullish",
       "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
      },
-     "outcome": null,
+     "outcome": {
+      "result": "in line with forecast",
+      "actual": "0.2%",
+      "src": "FRED",
+      "effect": "Little effect"
+     },
      "key": "USD|Core CPI m/m|2026-12-10",
      "related": [
       "Core CPI y/y",
@@ -5607,7 +5886,7 @@
     },
     {
      "day": "Thu",
-     "text": "\u22122.58% \u00b7 Core CPI m/m"
+     "text": "\u22126.94% \u00b7 Core CPI m/m"
     }
    ],
    "daily": [
@@ -5625,7 +5904,7 @@
     },
     {
      "date": "2026-12-10",
-     "pct": -2.58
+     "pct": -6.94
     }
    ]
   },
@@ -5637,17 +5916,17 @@
    "ccys": [
     "USD"
    ],
-   "last_week": 1.7,
-   "week_so_far": 3.94,
+   "last_week": -0.5,
+   "week_so_far": 1.82,
    "headline": "Federal Funds Rate \u00b7 Wed",
-   "oneliner": "Market fear rose: VIX up 2.8 to 21.8",
-   "story": "Palantir moved +1.7% last week. Market fear rose: VIX up 2.8 to 21.8. When fear rises, traders sell risky assets first. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Palantir. Lower than forecast: bullish.",
+   "oneliner": "Market fear rose: VIX up 2.5 to 20.7",
+   "story": "Palantir moved \u22120.5% last week. Market fear rose: VIX up 2.5 to 20.7. When fear rises, traders sell risky assets first. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Palantir. Lower than forecast: bullish.",
    "drivers": [
     {
      "tag": "Fear",
      "effect": "Bearish pressure",
      "sign": -1,
-     "title": "Market fear rose: VIX up 2.8 to 21.8",
+     "title": "Market fear rose: VIX up 2.5 to 20.7",
      "why": "When fear rises, traders sell risky assets first.",
      "src": "FRED",
      "w": 1
@@ -5656,7 +5935,7 @@
      "tag": "Yields",
      "effect": "Bullish pressure",
      "sign": 1,
-     "title": "US 10-year yields fell 0.05 pts last week, to 5.01%",
+     "title": "US 10-year yields fell 0.15 pts last week, to 4.92%",
      "why": "Falling yields make stocks more attractive, especially tech.",
      "src": "FRED",
      "w": 0.9099999999999999
@@ -5716,7 +5995,12 @@
       "effect": "Bullish",
       "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
      },
-     "outcome": null,
+     "outcome": {
+      "result": "in line with forecast",
+      "actual": "0.2%",
+      "src": "FRED",
+      "effect": "Little effect"
+     },
      "key": "USD|Core CPI m/m|2026-12-10",
      "related": [
       "Core CPI y/y",
@@ -5740,7 +6024,7 @@
     },
     {
      "day": "Thu",
-     "text": "\u22121.88% \u00b7 Core CPI m/m"
+     "text": "\u22124.00% \u00b7 Core CPI m/m"
     }
    ],
    "daily": [
@@ -5758,7 +6042,7 @@
     },
     {
      "date": "2026-12-10",
-     "pct": -1.88
+     "pct": -4.0
     }
    ]
   }
