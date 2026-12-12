@@ -43,7 +43,7 @@ jobs:
       - name: Commit
         run: |
           git config user.name "bias-desk-bot"; git config user.email "bot@users.noreply.github.com"
-          git add -A site engine/state; git diff --cached --quiet || git commit -m "data: $(date -u +%F' '%H:%M)"; git push
+          git add -A site engine/state; git diff --cached --quiet || git commit -m "data: $(date -u +%F' '%H:%M)"; git pull --rebase -q origin main || true; git push
       - name: Alerts
         if: github.event.schedule != '10 * * * 6'
         env:
