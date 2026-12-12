@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0d0e10">
+<title>Desk</title>
+<style>
+:root{--bg:#0d0e10;--card:#16181c;--line:#24272d;--tx:#eceef1;--mute:#8b9099;--gold:#f5b700;--red:#ff5a5f;--green:#2fc27a;--blue:#4c8dff}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--tx);font:15px/1.45 Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;padding:20px 16px 60px;max-width:760px;margin:0 auto}
+h1{font-size:22px;font-weight:800;letter-spacing:-.02em;display:flex;align-items:center;gap:10px}
+h1 i{width:10px;height:10px;border-radius:50%;background:var(--gold);display:inline-block}
+.sub{color:var(--mute);font-size:13px;margin-top:2px}
+.tabs{display:flex;gap:6px;margin:22px 0 14px;background:var(--card);padding:5px;border-radius:14px;width:fit-content}
+.tabs button{border:0;background:none;color:var(--mute);font:600 14px inherit;font-family:inherit;padding:8px 16px;border-radius:10px;cursor:pointer}
+.tabs button.on{background:#262a31;color:var(--tx)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;margin-bottom:12px}
+.top{display:flex;align-items:center;gap:10px}
+.mk{font-size:20px;font-weight:800;letter-spacing:-.02em}
+.dir{font-size:13px;font-weight:800;padding:4px 10px;border-radius:999px}
+.Sell{background:rgba(255,90,95,.15);color:var(--red)} .Buy{background:rgba(47,194,122,.15);color:var(--green)}
+.when{margin-left:auto;color:var(--mute);font-size:13px}
+.lv{display:flex;gap:10px;margin-top:14px}
+.lv div{flex:1;background:#1d2025;border-radius:12px;padding:10px 12px}
+.lv small{display:block;color:var(--mute);font-size:12px}
+.lv b{font-size:18px}
+.why{color:#c9ccd2;font-size:14px;margin-top:12px}
+.copy{margin-top:14px;width:100%;border:0;border-radius:12px;padding:12px;font:700 15px inherit;font-family:inherit;background:var(--gold);color:#111;cursor:pointer}
+.copy.done{background:var(--green);color:#fff}
+.empty{color:var(--mute);text-align:center;padding:40px 0}
+.stats{display:flex;gap:10px;margin-bottom:12px}
+.stats div{flex:1;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px}
+.stats small{color:var(--mute);font-size:12px;display:block}.stats b{font-size:20px}
+.bar{display:flex;gap:8px;margin-bottom:12px;flex-wrap:wrap}
+select,.btn{background:var(--card);color:var(--tx);border:1px solid var(--line);border-radius:10px;padding:9px 12px;font:600 14px inherit;font-family:inherit}
+.btn{cursor:pointer;margin-left:auto}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th{color:var(--mute);font-weight:600;text-align:left;padding:8px 6px;border-bottom:1px solid var(--line)}
+td{padding:9px 6px;border-bottom:1px solid var(--line);white-space:nowrap}
+.tw{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:4px 8px}
+.st-hit{color:var(--green);font-weight:700}.st-inv{color:var(--red);font-weight:700}.st-open{color:var(--gold);font-weight:700}
+.bf{color:var(--mute);font-size:11px}
+#lock{max-width:340px;margin:18vh auto 0;text-align:center}
+#lock input{width:100%;margin:18px 0 10px;background:var(--card);border:1px solid var(--line);color:var(--tx);border-radius:12px;padding:13px;font:16px inherit;font-family:inherit;text-align:center}
+#lock .err{color:var(--red);font-size:13px;min-height:18px}
+.hidden{display:none}
+</style>
+</head>
+<body>
+<div id="lock">
+  <h1 style="justify-content:center"><i></i>Desk</h1>
+  <input id="pw" type="password" placeholder="Password" autocomplete="current-password">
+  <button class="copy" id="go">Open</button>
+  <div class="err" id="err"></div>
+</div>
+
+<div id="app" class="hidden">
+  <h1><i></i>Desk</h1>
+  <div class="sub" id="upd"></div>
+  <div class="tabs"><button class="on" data-t="live">Live</button><button data-t="hist">History</button></div>
+  <section id="live"></section>
+  <section id="hist" class="hidden">
+    <div class="stats" id="stats"></div>
+    <div class="bar"><select id="fm"></select><select id="fs"><option value="">All results</option><option>Open</option><option>Target hit</option><option>Invalidated</option></select><button class="btn" id="csv">Export CSV</button></div>
+    <div class="tw"><table><thead><tr><th>Date</th><th>Market</th><th>Dir</th><th>Target</th><th>Invalid.</th><th>Result</th><th>Closed</th></tr></thead><tbody id="rows"></tbody></table></div>
+  </section>
+</div>
+
+<script>
+const $ = s => document.querySelector(s);
+const b64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
+async function decrypt(blob, pw) {
+  const base = await crypto.subtle.importKey('raw', new TextEncoder().encode(pw), 'PBKDF2', false, ['deriveKey']);
+  const key = await crypto.subtle.deriveKey({name:'PBKDF2', salt:b64(blob.salt), iterations:200000, hash:'SHA-256'}, base, {name:'AES-GCM', length:256}, false, ['decrypt']);
+  const pt = await crypto.subtle.decrypt({name:'AES-GCM', iv:b64(blob.iv)}, key, b64(blob.ct));
+  return JSON.parse(new TextDecoder().decode(pt));
+}
+let D = null;
+const fmtT = iso => iso ? new Date(iso).toLocaleString([], {day:'2-digit', month:'short', hour:'2-digit', minute:'2-digit'}) : '';
+const copyText = c => `Date: ${c.date}\nMarket: ${c.market}\nDirection: ${c.direction}\nWhy: ${c.why || '-'}\nTarget: ${c.target_s}\nInvalidation: ${c.invalid_s}`;
+
+function renderLive() {
+  const open = D.calls.filter(c => c.status === 'Open').reverse();
+  $('#live').innerHTML = open.length ? open.map((c, i) => `
+    <div class="card">
+      <div class="top"><span class="mk">${c.market}</span><span class="dir ${c.direction}">${c.direction}</span><span class="when">${fmtT(c.called_at)}</span></div>
+      <div class="lv"><div><small>Target</small><b>${c.target_s}</b></div><div><small>Invalidation</small><b>${c.invalid_s}</b></div></div>
+      ${c.why ? `<div class="why">${c.why.replace(/</g,'&lt;')}</div>` : ''}
+      <button class="copy" data-i="${D.calls.indexOf(c)}">Copy</button>
+    </div>`).join('') : '<div class="empty">No open calls right now.</div>';
+  document.querySelectorAll('.copy[data-i]').forEach(b => b.onclick = async () => {
+    await navigator.clipboard.writeText(copyText(D.calls[b.dataset.i]));
+    b.textContent = 'Copied'; b.classList.add('done'); setTimeout(() => { b.textContent = 'Copy'; b.classList.remove('done'); }, 1500);
+  });
+}
+function filtered() {
+  const m = $('#fm').value, s = $('#fs').value;
+  return D.calls.filter(c => (!m || c.market === m) && (!s || c.status === s)).slice().reverse();
+}
+function renderHist() {
+  const rows = filtered(), done = rows.filter(c => c.status !== 'Open'), hit = done.filter(c => c.status === 'Target hit').length;
+  $('#stats').innerHTML = `<div><small>Calls</small><b>${rows.length}</b></div><div><small>Target hit</small><b>${hit}</b></div><div><small>Right</small><b>${done.length ? Math.round(100 * hit / done.length) + '%' : '–'}</b></div>`;
+  $('#rows').innerHTML = rows.map(c => `<tr><td>${c.date}${c.backfill ? ' <span class="bf">test</span>' : ''}</td><td><b>${c.market}</b></td><td class="${c.direction}" style="background:none">${c.direction}</td><td>${c.target_s}</td><td>${c.invalid_s}</td>
+    <td class="${c.status === 'Target hit' ? 'st-hit' : c.status === 'Open' ? 'st-open' : 'st-inv'}">${c.status}</td><td>${fmtT(c.closed_at)}</td></tr>`).join('');
+}
+function csv() {
+  const head = ['id','date','called_at_utc','market','direction','target','invalidation','price_at_call','status','closed_at_utc','why','backfill'];
+  const esc = v => `"${String(v ?? '').replace(/"/g, '""')}"`;
+  const lines = [head.join(',')].concat(filtered().reverse().map(c => [c.id, c.date, c.called_at, c.market, c.direction, c.target, c.invalid, c.price, c.status, c.closed_at, c.why, c.backfill ? 'yes' : ''].map(esc).join(',')));
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob([lines.join('\n')], {type:'text/csv'}));
+  a.download = `calls-${new Date().toISOString().slice(0, 10)}.csv`; a.click();
+}
+async function open_(pw) {
+  try {
+    const blob = await (await fetch('data.json?' + Date.now(), {cache:'no-store'})).json();
+    D = await decrypt(blob, pw);
+    try { localStorage.setItem('desk_pw', pw); } catch (e) {}
+    $('#lock').classList.add('hidden'); $('#app').classList.remove('hidden');
+    $('#upd').textContent = 'Updated ' + fmtT(D.updated);
+    $('#fm').innerHTML = '<option value="">All markets</option>' + D.markets.map(m => `<option>${m}</option>`).join('');
+    renderLive(); renderHist();
+  } catch (e) { $('#err').textContent = 'Wrong password'; try { localStorage.removeItem('desk_pw'); } catch (_) {} }
+}
+$('#go').onclick = () => open_($('#pw').value);
+$('#pw').onkeydown = e => { if (e.key === 'Enter') open_($('#pw').value); };
+document.querySelectorAll('.tabs button').forEach(b => b.onclick = () => {
+  document.querySelectorAll('.tabs button').forEach(x => x.classList.toggle('on', x === b));
+  $('#live').classList.toggle('hidden', b.dataset.t !== 'live'); $('#hist').classList.toggle('hidden', b.dataset.t !== 'hist');
+});
+$('#fm').onchange = $('#fs').onchange = renderHist;
+$('#csv').onclick = csv;
+let saved = null; try { saved = localStorage.getItem('desk_pw'); } catch (e) {}
+if (saved) open_(saved);
+</script>
+</body>
+</html>

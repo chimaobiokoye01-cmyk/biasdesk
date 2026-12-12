@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
 Disallow: /api/
+Disallow: /desk/
 Sitemap: https://agentboo.app/sitemap.xml

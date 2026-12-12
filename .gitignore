@@ -3,3 +3,5 @@ __pycache__/
 email_preview.html
 site/assets/
 *.pyc
+
+engine/state/calls_config.json
