@@ -5,7 +5,6 @@ on:
     - cron: '30 21 * * 1-5'       # Mon–Fri 10:30 PM WAT, after the US close: refresh prices and notes
     - cron: '45 22 * * 5'         # Friday 11:45 PM WAT: write the recap
     - cron: '*/20 * * * 0-5'      # Every 20 min: send alerts, pick up new results (publishes only if one came out)
-    - cron: '10 * * * 6'          # Saturday hourly: private desk calls only (crypto trades on weekends)
   workflow_dispatch: {}
 permissions:
   contents: write
@@ -19,16 +18,10 @@ jobs:
         with: { python-version: '3.12' }
       - uses: actions/setup-node@v4
         with: { node-version: '22' }
-      - run: pip install pywebpush==2.0.3 numpy pandas cryptography
+      - run: pip install pywebpush==2.0.3
       - name: News snapshot (used to read rate decisions; fallback copy for the site)
         run: node engine/news_snapshot.mjs || true
-      - name: Desk calls (private)
-        env:
-          CALLS_PASSWORD: ${{ secrets.CALLS_PASSWORD }}
-          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
-        run: python engine/calls.py || echo "calls step failed"
       - name: Build data and search pages
-        if: github.event.schedule != '10 * * * 6'
         env:
           SITE_URL: ${{ vars.SITE_URL }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -45,7 +38,6 @@ jobs:
           git config user.name "bias-desk-bot"; git config user.email "bot@users.noreply.github.com"
           git add -A site engine/state; git diff --cached --quiet || git commit -m "data: $(date -u +%F' '%H:%M)"; git pull --rebase -q origin main || true; git push
       - name: Alerts
-        if: github.event.schedule != '10 * * * 6'
         env:
           SITE_URL: ${{ vars.SITE_URL }}
           ADMIN_KEY: ${{ secrets.ADMIN_KEY }}
