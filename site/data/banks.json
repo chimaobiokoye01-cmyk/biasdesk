@@ -1,5 +1,5 @@
 {
- "updated": "Fri Dec 11, 12:01 PM WAT",
+ "updated": "Sat Dec 12, 4:55 AM WAT",
  "banks": [
   {
    "ccy": "USD",
@@ -15,7 +15,7 @@
     "time": "2027-01-27T20:00:00+01:00",
     "clock": "8:00 PM",
     "approx": false,
-    "days": 47,
+    "days": 46,
     "forecast": ""
    }
   },
@@ -36,7 +36,7 @@
     "time": "2026-12-17T14:15:00+01:00",
     "clock": "2:15 PM",
     "approx": false,
-    "days": 6,
+    "days": 5,
     "forecast": ""
    }
   },
@@ -57,7 +57,7 @@
     "time": "2026-12-17T13:00:00+01:00",
     "clock": "1:00 PM",
     "approx": false,
-    "days": 6,
+    "days": 5,
     "forecast": ""
    }
   },
@@ -78,7 +78,7 @@
     "time": "2026-12-18T04:00:00+01:00",
     "clock": "4:00 AM",
     "approx": true,
-    "days": 7,
+    "days": 6,
     "forecast": ""
    }
   },
@@ -96,7 +96,7 @@
     "time": "2027-02-09T04:30:00+01:00",
     "clock": "4:30 AM",
     "approx": false,
-    "days": 60,
+    "days": 59,
     "forecast": ""
    }
   },
@@ -117,7 +117,7 @@
     "time": "2027-01-27T15:45:00+01:00",
     "clock": "3:45 PM",
     "approx": false,
-    "days": 47,
+    "days": 46,
     "forecast": ""
    }
   },
@@ -138,7 +138,7 @@
     "time": "2027-03-18T09:30:00+01:00",
     "clock": "9:30 AM",
     "approx": false,
-    "days": 97,
+    "days": 96,
     "forecast": ""
    }
   },
@@ -159,7 +159,7 @@
     "time": "2027-02-10T02:00:00+01:00",
     "clock": "2:00 AM",
     "approx": false,
-    "days": 61,
+    "days": 60,
     "forecast": ""
    }
   }
