@@ -22,6 +22,11 @@ jobs:
       - run: pip install pywebpush==2.0.3 numpy pandas cryptography
       - name: News snapshot (used to read rate decisions; fallback copy for the site)
         run: node engine/news_snapshot.mjs || true
+      - name: Desk calls (private)
+        env:
+          CALLS_PASSWORD: ${{ secrets.CALLS_PASSWORD }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: python engine/calls.py || echo "calls step failed"
       - name: Build data and search pages
         if: github.event.schedule != '10 * * * 6'
         env:
@@ -35,11 +40,6 @@ jobs:
             "*/20 * * * 0-5")   python engine/build.py --if-new-results --recap; git checkout -- site/data/news.json 2>/dev/null || true ;;
             *)                  python engine/build.py ;;
           esac
-      - name: Desk calls (private)
-        env:
-          CALLS_PASSWORD: ${{ secrets.CALLS_PASSWORD }}
-          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
-        run: python engine/calls.py || echo "calls step failed"
       - name: Commit
         run: |
           git config user.name "bias-desk-bot"; git config user.email "bot@users.noreply.github.com"
