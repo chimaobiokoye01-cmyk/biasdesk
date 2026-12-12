@@ -1,87 +1,9 @@
 {
- "week": "Dec 7 \u2013 Dec 11, 2026",
- "monday": "2026-12-07",
- "written": "Fri Dec 11, 4:59 AM WAT",
- "events": [
-  {
-   "event": "Federal Funds Rate",
-   "country": "USD",
-   "day": "Wed",
-   "clock": "8:00 PM",
-   "time": "2026-12-09T20:00:00+01:00",
-   "actual": "4.00%",
-   "forecast": "4.25%",
-   "result": "came in lower than forecast",
-   "src": "FRED",
-   "markets": [
-    {
-     "id": "US100",
-     "name": "US100",
-     "pointed": 1,
-     "did": 0.6,
-     "match": true
-    },
-    {
-     "id": "US500",
-     "name": "US500",
-     "pointed": 1,
-     "did": 0.01,
-     "match": null
-    },
-    {
-     "id": "US30",
-     "name": "US30",
-     "pointed": 1,
-     "did": -0.01,
-     "match": null
-    },
-    {
-     "id": "EURUSD",
-     "name": "EUR/USD",
-     "pointed": 1,
-     "did": -0.05,
-     "match": false
-    },
-    {
-     "id": "GBPUSD",
-     "name": "GBP/USD",
-     "pointed": 1,
-     "did": 0.14,
-     "match": true
-    },
-    {
-     "id": "USDJPY",
-     "name": "USD/JPY",
-     "pointed": -1,
-     "did": 0.25,
-     "match": false
-    },
-    {
-     "id": "AUDUSD",
-     "name": "AUD/USD",
-     "pointed": 1,
-     "did": -0.05,
-     "match": false
-    },
-    {
-     "id": "USDCAD",
-     "name": "USD/CAD",
-     "pointed": -1,
-     "did": -0.02,
-     "match": null
-    }
-   ]
-  }
- ],
- "followed": 2,
- "against": 3,
- "upcoming": [
-  {
-   "title": "GDP m/m",
-   "country": "GBP",
-   "day": "Fri",
-   "clock": "8:00 AM",
-   "time": "2026-12-11T08:00:00+01:00"
-  }
- ]
+ "week": "Dec 14 \u2013 Dec 18, 2026",
+ "monday": "2026-12-14",
+ "written": "Sat Dec 12, 12:59 PM WAT",
+ "events": [],
+ "followed": 0,
+ "against": 0,
+ "upcoming": []
 }
