@@ -549,7 +549,7 @@
  ],
  "week": "Dec 14 \u2013 Dec 18, 2026",
  "monday": "2026-12-14",
- "updated": "Sat Dec 12, 4:55 AM WAT",
+ "updated": "Sat Dec 12, 12:20 PM WAT",
  "big_picture": {
   "text": "Rate decisions: RBA Tue, RBNZ & BoC & Fed Wed, SNB Thu. US inflation Thu.",
   "chips": [
@@ -1425,11 +1425,11 @@
     "USD",
     "CHF"
    ],
-   "last_week": 1.43,
+   "last_week": 1.13,
    "week_so_far": null,
    "headline": "Federal Funds Rate \u00b7 Wed",
    "oneliner": "All eyes on Federal Funds Rate.",
-   "story": "USD/CHF moved +1.4% last week. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bullish for USD/CHF. Lower than forecast: bearish.",
+   "story": "USD/CHF moved +1.1% last week. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bullish for USD/CHF. Lower than forecast: bearish.",
    "drivers": [],
    "events": [
     {
@@ -1636,11 +1636,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": -0.79,
+   "last_week": -1.05,
    "week_so_far": null,
    "headline": "Federal Funds Rate \u00b7 Wed",
    "oneliner": "All eyes on Federal Funds Rate.",
-   "story": "Gold moved \u22120.8% last week. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Gold. Lower than forecast: bullish.",
+   "story": "Gold moved \u22121.0% last week. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Gold. Lower than forecast: bullish.",
    "drivers": [],
    "events": [
     {
@@ -1711,11 +1711,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": -4.38,
+   "last_week": -5.23,
    "week_so_far": null,
    "headline": "Federal Funds Rate \u00b7 Wed",
    "oneliner": "All eyes on Federal Funds Rate.",
-   "story": "Silver moved \u22124.4% last week. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Silver. Lower than forecast: bullish.",
+   "story": "Silver moved \u22125.2% last week. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Silver. Lower than forecast: bullish.",
    "drivers": [],
    "events": [
     {
@@ -1786,11 +1786,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": -7.46,
+   "last_week": -7.16,
    "week_so_far": null,
    "headline": "Federal Funds Rate \u00b7 Wed",
    "oneliner": "All eyes on Federal Funds Rate.",
-   "story": "Oil moved \u22127.5% last week. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Oil. Lower than forecast: bullish.",
+   "story": "Oil moved \u22127.2% last week. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Oil. Lower than forecast: bullish.",
    "drivers": [],
    "events": [
     {
@@ -1861,11 +1861,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": 10.29,
+   "last_week": 10.97,
    "week_so_far": null,
    "headline": "Federal Funds Rate \u00b7 Wed",
    "oneliner": "All eyes on Federal Funds Rate.",
-   "story": "Bitcoin moved +10.3% last week. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Bitcoin. Lower than forecast: bullish.",
+   "story": "Bitcoin moved +11.0% last week. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Bitcoin. Lower than forecast: bullish.",
    "drivers": [],
    "events": [
     {
@@ -1936,11 +1936,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": 9.72,
+   "last_week": 10.2,
    "week_so_far": null,
    "headline": "Federal Funds Rate \u00b7 Wed",
    "oneliner": "All eyes on Federal Funds Rate.",
-   "story": "Ethereum moved +9.7% last week. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Ethereum. Lower than forecast: bullish.",
+   "story": "Ethereum moved +10.2% last week. The big one this week is Federal Funds Rate on Wed at 8:00 PM WAT (forecast 4.25%). Higher than forecast: bearish for Ethereum. Lower than forecast: bullish.",
    "drivers": [],
    "events": [
     {
