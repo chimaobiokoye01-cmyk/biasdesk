@@ -115,7 +115,9 @@ function csv() {
 }
 async function open_(pw) {
   try {
-    const blob = await (await fetch('data.json?' + Date.now(), {cache:'no-store'})).json();
+    let blob;
+    try { blob = await (await fetch('data.json?' + Date.now(), {cache:'no-store'})).json(); }
+    catch (e) { $('#err').textContent = 'No data yet. The first update has not run.'; return; }
     D = await decrypt(blob, pw);
     try { localStorage.setItem('desk_pw', pw); } catch (e) {}
     $('#lock').classList.add('hidden'); $('#app').classList.remove('hidden');
