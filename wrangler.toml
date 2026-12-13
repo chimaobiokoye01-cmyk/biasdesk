@@ -1,0 +1,16 @@
+name = "biasdesk"
+pages_build_output_dir = "site"
+compatibility_date = "2026-11-01"
+
+[vars]
+SITE_URL = "https://tradewithdera.com"
+VAPID_PUBLIC_KEY = "BKkcjphNZ8xpxml9Hw_I54vPUH0DtBJMfV0kIu73gNYFRADcZW1v3PH54-fitGV6KsaKTaGuPWwhT9-S7hxtnDk"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "bias-desk"
+database_id = "3a2f28da-eb5f-456e-b0c0-e9dfc61a9857"
+
+[[kv_namespaces]]
+binding = "VIP"
+id = "21949f440cb94e779d7c5929731f1953"

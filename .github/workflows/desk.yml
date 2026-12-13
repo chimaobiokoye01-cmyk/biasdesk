@@ -1,0 +1,49 @@
+name: Desk calls
+# Triggered every hour by cron-job.org (GitHub's own timer skips runs). Manual "Run workflow" also works.
+on:
+  workflow_dispatch: {}
+  repository_dispatch: { types: [desk] }
+permissions:
+  contents: write
+concurrency: { group: desk, cancel-in-progress: false }
+jobs:
+  calls:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - run: pip install numpy pandas cryptography
+      - name: Fresh news for the "Why" line
+        run: node engine/news_snapshot.mjs || true
+      - name: Get the private engine
+        uses: actions/checkout@v4
+        with:
+          repository: chimaobiokoye01-cmyk/dera-desk
+          token: ${{ secrets.DESK_TOKEN }}
+          path: private
+      - name: Scan the 10 markets
+        env:
+          CALLS_PASSWORD: ${{ secrets.CALLS_PASSWORD }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          SITE_ROOT: ${{ github.workspace }}
+        run: python private/calls.py > /dev/null
+      - name: Save call history (private)
+        working-directory: private
+        run: |
+          git config user.name "bias-desk-bot"; git config user.email "bot@users.noreply.github.com"
+          git add state/calls.json
+          git diff --cached --quiet && exit 0
+          git commit -q -m "desk: $(date -u +%F' '%H:%M)"
+          for i in 1 2 3; do git pull --rebase -q origin main && git push -q && break; sleep 5; done
+      - name: Save desk page (encrypted)
+        run: |
+          git checkout -- site/data/news.json 2>/dev/null || true
+          git config user.name "bias-desk-bot"; git config user.email "bot@users.noreply.github.com"
+          git add site/desk
+          git diff --cached --quiet && exit 0
+          git commit -m "desk: $(date -u +%F' '%H:%M)"
+          for i in 1 2 3; do git pull --rebase -q origin main && git push && break; sleep 5; done

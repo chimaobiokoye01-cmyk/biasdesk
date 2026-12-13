@@ -1,0 +1,10 @@
+engine/data/
+__pycache__/
+email_preview.html
+site/assets/
+*.pyc
+
+engine/state/calls_config.json
+engine/calls.py
+engine/state/calls.json
+private/
