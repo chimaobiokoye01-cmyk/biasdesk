@@ -11,7 +11,8 @@ export async function onRequestPost({ request, env }) {
   if (!env.VIP) return ok({ error: 'Form not connected yet. Try again later.' }, 503);
   const at = new Date(Date.now() + 3600e3).toISOString().slice(0, 16).replace('T', ' '); // Lagos time
   // the key itself holds everything, so the KV list in Cloudflare reads like a table
-  await env.VIP.put(`${at} | ${cid} | ${phone} | ${name}`, 'pending');
+  // the value repeats it as lines, so tapping a key in Cloudflare shows the full details
+  await env.VIP.put(`${at} | ${cid} | ${phone} | ${name}`, `Name: ${name}\nWhatsApp: ${phone}\nPrimeXBT User ID: ${cid}\nRequested: ${at} (Lagos)`);
   // VIP_LINK is set in Cloudflare (Pages > Settings > Variables), never in this public code
   return ok({ ok: true, go: env.VIP_LINK || '' });
 }
