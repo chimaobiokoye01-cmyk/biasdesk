@@ -5,16 +5,16 @@
   "last_change": null
  },
  "EUR": {
-  "rate": 2.5,
-  "last_decision": "2026-10-29",
+  "rate": 2.0,
+  "last_decision": "2026-12-17",
   "last_change": {
-   "date": "2026-09-10",
-   "bps": 25
+   "date": "2026-12-17",
+   "bps": -50
   }
  },
  "GBP": {
   "rate": 4.0,
-  "last_decision": "2026-11-05",
+  "last_decision": "2026-12-17",
   "last_change": {
    "date": "2026-11-05",
    "bps": 25

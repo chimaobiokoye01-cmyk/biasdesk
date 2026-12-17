@@ -1,5 +1,5 @@
 {
- "updated": "Thu Dec 17, 2:53 AM WAT",
+ "updated": "Thu Dec 17, 5:53 PM WAT",
  "banks": [
   {
    "ccy": "USD",
@@ -24,20 +24,20 @@
    "name": "European Central Bank",
    "short": "ECB",
    "country": "Eurozone",
-   "rate": 2.5,
-   "shown": "2.50%",
+   "rate": 2.0,
+   "shown": "2.00%",
    "last_change": {
-    "date": "2026-09-10",
-    "bps": 25
-   },
-   "last_decision": "2026-10-29",
-   "next": {
     "date": "2026-12-17",
-    "time": "2026-12-17T14:15:00+01:00",
+    "bps": -50
+   },
+   "last_decision": "2026-12-17",
+   "next": {
+    "date": "2027-02-04",
+    "time": "2027-02-04T14:15:00+01:00",
     "clock": "2:15 PM",
     "approx": false,
-    "days": 0,
-    "forecast": "2.90%"
+    "days": 49,
+    "forecast": ""
    }
   },
   {
@@ -51,14 +51,14 @@
     "date": "2026-11-05",
     "bps": 25
    },
-   "last_decision": "2026-11-05",
+   "last_decision": "2026-12-17",
    "next": {
-    "date": "2026-12-17",
-    "time": "2026-12-17T13:00:00+01:00",
+    "date": "2027-02-04",
+    "time": "2027-02-04T13:00:00+01:00",
     "clock": "1:00 PM",
     "approx": false,
-    "days": 0,
-    "forecast": "5-0-4"
+    "days": 49,
+    "forecast": ""
    }
   },
   {
