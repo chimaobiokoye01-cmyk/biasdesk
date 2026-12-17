@@ -1,7 +1,7 @@
 {
  "week": "Dec 14 \u2013 Dec 18, 2026",
  "monday": "2026-12-14",
- "written": "Thu Dec 17, 5:53 PM WAT",
+ "written": "Thu Dec 17, 9:51 PM WAT",
  "events": [
   {
    "event": "Main Refinancing Rate",
@@ -25,7 +25,7 @@
      "id": "EURUSD",
      "name": "EUR/USD",
      "pointed": -1,
-     "did": -0.41,
+     "did": -0.26,
      "match": true
     }
    ]
