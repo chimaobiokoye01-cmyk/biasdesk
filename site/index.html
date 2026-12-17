@@ -222,27 +222,31 @@ h2{font-size:clamp(30px,4.4vw,52px)}
 .callcard .lv{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
 .callcard .lv div{background:#fff;border-radius:14px;padding:10px 14px}.callcard .lv small{display:block;color:#666;font-size:13px}.callcard .lv b{font:700 20px 'Plus Jakarta Sans',sans-serif}
 .callcard button{margin-top:16px;width:100%;min-height:48px;border:0;border-radius:14px;background:#111;color:var(--gold);font:700 16px Inter,sans-serif;cursor:pointer}
-.sample{font-size:13px;color:var(--mute);margin-top:12px;text-align:center}
+.callcard.perks .mk{font-size:22px}.callcard.perks ul{list-style:none;margin:0 0 20px;padding:0;display:grid;gap:12px}.callcard.perks li{display:flex;gap:10px;font-weight:600}.callcard.perks li::before{content:"";flex:none;width:8px;height:8px;border-radius:50%;background:#111;margin-top:.55em}.callcard.perks .btn{width:100%;justify-content:center;border-color:#111}
 </style>
-<section class="band calls solidbg" id="calls"><div class="wrap">
+<section class="band calls solidbg" id="mentorship"><div class="wrap">
   <div>
-    <div class="kicker">How the calls work</div>
-    <h2>Direction and target. Your entry.</h2>
-    <p class="lead">Every call says where price is heading, why, where it should reach and where the idea is wrong. You choose your own entry and risk.</p>
+    <div class="kicker">Mentorship</div>
+    <h2>Learn to trade imbalances.</h2>
+    <p class="lead">I teach one strategy, step by step, until you can find and plan your own trades.</p>
     <div class="steps">
-      <div class="step"><i>1</i><div><b>Join the channel</b><span>Free on WhatsApp. Calls are posted there first.</span></div></div>
-      <div class="step"><i>2</i><div><b>Read the call</b><span>Market, direction, reason, target and invalidation in one message.</span></div></div>
-      <div class="step"><i>3</i><div><b>Plan your trade</b><span>Pick your entry on your own timeframe and size it to your risk.</span></div></div>
+      <div class="step"><i>1</i><div><b>Read the chart</b><span>Spot real imbalances and skip balanced price.</span></div></div>
+      <div class="step"><i>2</i><div><b>Time the pullback</b><span>Know where the pullback ends before you enter.</span></div></div>
+      <div class="step"><i>3</i><div><b>Plan the trade</b><span>Entry, stop and target on your own timeframe.</span></div></div>
+      <div class="step"><i>4</i><div><b>Protect your account</b><span>Size every trade to a fixed risk.</span></div></div>
     </div>
   </div>
   <div>
-    <div class="callcard">
-      <div class="top"><span class="mk">EURUSD</span><span class="dir">Sell</span><span class="when">11 Dec 2026</span></div>
-      <dl><dt>Why</dt><dd>Fed rate-hike talk is lifting the dollar, and the 2H chart has just finished its pullback.</dd></dl>
-      <div class="lv"><div><small>Target</small><b>1.0758</b></div><div><small>Invalidation</small><b>1.0852</b></div></div>
-      <button type="button" id="copyBtn">Copy call</button>
+    <div class="callcard perks">
+      <div class="top"><span class="mk">Imbalance trader perks</span></div>
+      <ul>
+        <li>Access to the Practicks Room, opening January</li>
+        <li>Video library of the full strategy</li>
+        <li>Live chart guidance from me in a WhatsApp group</li>
+        <li>Traders practising the same strategy together</li>
+      </ul>
+      <a class="btn solid" href="#" data-link="mentor">Message me on WhatsApp</a>
     </div>
-    <div class="sample">Example call layout</div>
   </div>
 </div></section>
 
@@ -291,7 +295,6 @@ footer .row{display:flex;flex-wrap:wrap;align-items:center;gap:18px;justify-cont
       <a href="#" data-link="whatsapp" aria-label="WhatsApp channel"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Z"/></svg></a>
     </div>
   </div>
-  <p class="contact">Mentorship enquiries on WhatsApp: <a href="#" data-link="whatsappdm" id="waNum">+234 810 601 6731</a></p>
   <p class="risk">Trading forex, indices, commodities and crypto carries a high risk of losing money. Calls and content here are my own market views for education, not financial advice. Past calls do not guarantee future results. Only trade money you can afford to lose.</p>
   <div class="copy">© <span id="yr"></span> TradeWithDera.com by Chidera Okoye · @tradewithderai</div>
 </div></footer>
@@ -301,7 +304,7 @@ footer .row{display:flex;flex-wrap:wrap;align-items:center;gap:18px;justify-cont
 {
 const LINKS = {
   whatsapp: 'https://whatsapp.com/channel/0029VbDhVhaLY6d74p8KFx0M',
-  whatsappdm: 'https://wa.me/2348106016731',
+  mentor: 'https://wa.me/2348106016731?text='+encodeURIComponent("Hi Dera, I'm interested in your mentorship and the Practicks Room."),
   primexbt: 'https://go.primexbt.direct/visit/?bta=59976&nci=10615',
   biasdesk: '/news/',
   x: 'https://x.com/tradewithderai',
@@ -315,12 +318,6 @@ const LINKS = {
   addEventListener('keydown', e => { if (e.key === 'Escape') set(false); }); }
 for (const a of document.querySelectorAll('[data-link]')) { const u = LINKS[a.dataset.link]; if (u) { a.href = u; if (/^https?:/.test(u)) { a.target = '_blank'; a.rel = 'noopener'; } } }
 document.getElementById('yr').textContent = new Date().getFullYear();
-const cb = document.getElementById('copyBtn');
-if (cb) cb.addEventListener('click', async () => {
-  const t = 'Date: 11 Dec 2026\nMarket: EURUSD\nDirection: Sell\nWhy: Fed rate-hike talk is lifting the dollar, and the 2H chart has just finished its pullback.\nTarget: 1.0758\nInvalidation: 1.0852';
-  try { await navigator.clipboard.writeText(t); cb.textContent = 'Copied'; } catch (e) { cb.textContent = 'Copy not allowed here'; }
-  setTimeout(() => cb.textContent = 'Copy call', 1600);
-});
 const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const fine = matchMedia('(pointer: fine)').matches;
 for (const c of document.querySelectorAll('.tilt')) {
