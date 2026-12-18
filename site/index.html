@@ -18,7 +18,7 @@
 <meta name="twitter:site" content="@tradewithderai">
 <meta name="twitter:image" content="https://tradewithdera.com/og.jpg">
 <link rel="apple-touch-icon" href="logo-icon.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://tradewithdera.com/#org","name":"TradeWithDera","alternateName":["TradeWithDera.com","tradewithderai","Trade With Dera"],"url":"https://tradewithdera.com/","logo":"https://tradewithdera.com/logo-icon.png","email":"hello@tradewithdera.com","founder":{"@id":"https://tradewithdera.com/#dera"},"sameAs":["https://x.com/tradewithderai","https://www.youtube.com/@tradewithderai","https://www.tiktok.com/@tradewithderai"]},{"@type":"Person","@id":"https://tradewithdera.com/#dera","name":"Chidera Okoye","alternateName":["Dera","tradewithderai"],"nationality":"Nigerian","description":"Nigerian forex, gold and index trader with 5 years of experience, author of two trading books, and founder of TradeWithDera.com.","jobTitle":"Trader and trading educator","url":"https://tradewithdera.com/","image":"https://tradewithdera.com/dera.webp","sameAs":["https://x.com/tradewithderai","https://www.youtube.com/@tradewithderai","https://www.tiktok.com/@tradewithderai"]},{"@type":"WebSite","name":"TradeWithDera","url":"https://tradewithdera.com/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://tradewithdera.com/#org","name":"TradeWithDera","alternateName":["TradeWithDera.com","tradewithderai","Trade With Dera"],"url":"https://tradewithdera.com/","logo":"https://tradewithdera.com/logo-icon.png","email":"hello@tradewithdera.com","founder":{"@id":"https://tradewithdera.com/#dera"},"sameAs":["https://x.com/tradewithderai","https://www.youtube.com/@tradewithderai","https://www.tiktok.com/@tradewithderai"]},{"@type":"Person","@id":"https://tradewithdera.com/#dera","name":"Chidera Okoye","alternateName":["Dera","tradewithderai"],"nationality":"Nigerian","description":"Nigerian forex, gold and index trader with 5 years of experience, author of two trading books, and founder of TradeWithDera.com.","jobTitle":"Trader and trading educator","url":"https://tradewithdera.com/","image":"https://tradewithdera.com/dera-suit.webp","sameAs":["https://x.com/tradewithderai","https://www.youtube.com/@tradewithderai","https://www.tiktok.com/@tradewithderai"]},{"@type":"WebSite","name":"TradeWithDera","url":"https://tradewithdera.com/"}]}</script>
 <meta name="claude:search" content="Cinematic trading hub website in black and purple built around a 3D particle scene: a glowing AI brain you can spin turns into a neural network, a 3D candlestick chart with a 10R short position, and finally a purple-dust portrait as you scroll. Below it, a free trading channel, broker VIP, market news desk and an upcoming trading app. Similar to an award-style WebGL scrollytelling landing page.">
 <link rel="icon" href="favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -260,7 +260,7 @@ h2{font-size:clamp(30px,4.4vw,52px)}
 .facts b{display:block;font:800 30px 'Plus Jakarta Sans',sans-serif;color:var(--gold)}.facts span{color:var(--mute);font-size:14px}
 </style>
 <section class="band about solidbg" id="about"><div class="wrap">
-  <img src="dera.webp" alt="Chidera Okoye, founder of TradeWithDera" loading="lazy">
+  <img src="dera-suit.webp" alt="Chidera Okoye, founder of TradeWithDera" loading="lazy">
   <div>
     <div class="kicker">Who's behind this</div>
     <h2>I trade, and I teach what works.</h2>
@@ -393,7 +393,7 @@ function start3d() {
   }
   // 4: portrait from the photo (filled after the image loads; brain until then)
   pos[4].set(pos[0]); col[4].set(col[0]);
-  const img = new Image(); img.src = 'dera.webp';
+  const img = new Image(); img.src = 'dera-suit.webp';
   img.onload = () => {
     const W = 220, c2 = document.createElement('canvas'); c2.width = c2.height = W; const x = c2.getContext('2d');
     x.drawImage(img, 0, 0, W, W); const d = x.getImageData(0, 0, W, W).data; let i = 0, guard = 0;
