@@ -1,37 +1,9 @@
 {
  "week": "Dec 14 \u2013 Dec 18, 2026",
  "monday": "2026-12-14",
- "written": "Fri Dec 18, 4:56 AM WAT",
- "events": [
-  {
-   "event": "Main Refinancing Rate",
-   "country": "EUR",
-   "day": "Thu",
-   "clock": "2:15 PM",
-   "time": "2026-12-17T14:15:00+01:00",
-   "actual": "2.00%",
-   "forecast": "2.90%",
-   "result": "came in lower than forecast",
-   "src": "headlines",
-   "markets": [
-    {
-     "id": "GER40",
-     "name": "GER40",
-     "pointed": 1,
-     "did": 1.42,
-     "match": true
-    },
-    {
-     "id": "EURUSD",
-     "name": "EUR/USD",
-     "pointed": -1,
-     "did": -0.82,
-     "match": true
-    }
-   ]
-  }
- ],
- "followed": 2,
+ "written": "Fri Dec 18, 11:12 AM WAT",
+ "events": [],
+ "followed": 0,
  "against": 0,
  "upcoming": []
 }

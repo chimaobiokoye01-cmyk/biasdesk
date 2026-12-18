@@ -4,7 +4,7 @@
    "code": "USD",
    "name": "US dollar",
    "country": "United States",
-   "move": 0.2,
+   "move": 0.3,
    "vs": "vs major currencies",
    "headline": "Revised UoM Inflation Expectations, Fri",
    "events": 7
@@ -13,7 +13,7 @@
    "code": "EUR",
    "name": "Euro",
    "country": "Euro area",
-   "move": -0.25,
+   "move": -0.37,
    "vs": "vs US dollar",
    "headline": "EU Economic Summit, Fri",
    "events": 9
@@ -22,25 +22,25 @@
    "code": "GBP",
    "name": "British pound",
    "country": "United Kingdom",
-   "move": -0.88,
+   "move": -0.97,
    "vs": "vs US dollar",
-   "headline": "Retail Sales m/m, Fri",
+   "headline": "No big releases left this week",
    "events": 9
   },
   {
    "code": "JPY",
    "name": "Japanese yen",
    "country": "Japan",
-   "move": 0.28,
+   "move": 0.05,
    "vs": "vs US dollar",
-   "headline": "BOJ Press Conference, Fri",
+   "headline": "No big releases left this week",
    "events": 3
   },
   {
    "code": "AUD",
    "name": "Australian dollar",
    "country": "Australia",
-   "move": -0.41,
+   "move": -0.39,
    "vs": "vs US dollar",
    "headline": "No big releases left this week",
    "events": 2
@@ -49,7 +49,7 @@
    "code": "CAD",
    "name": "Canadian dollar",
    "country": "Canada",
-   "move": -0.1,
+   "move": -0.22,
    "vs": "vs US dollar",
    "headline": "No big releases left this week",
    "events": 4
@@ -58,7 +58,7 @@
    "code": "CHF",
    "name": "Swiss franc",
    "country": "Switzerland",
-   "move": -0.17,
+   "move": -0.3,
    "vs": "vs US dollar",
    "headline": "No big releases this week",
    "events": 0
@@ -67,7 +67,7 @@
    "code": "NZD",
    "name": "New Zealand dollar",
    "country": "New Zealand",
-   "move": 0.13,
+   "move": 0.1,
    "vs": "vs US dollar",
    "headline": "No big releases left this week",
    "events": 1
@@ -509,7 +509,7 @@
    "time": "2026-12-17T14:15:00+01:00",
    "forecast": "2.90%",
    "previous": "2.65%",
-   "actual": "2.00%",
+   "actual": "",
    "moves": [
     "GER40",
     "EURUSD"
@@ -568,7 +568,7 @@
    "time": "2026-12-18T03:53:00+01:00",
    "forecast": "<1.50%",
    "previous": "<1.25%",
-   "actual": "",
+   "actual": "1.50%",
    "moves": [
     "USDJPY"
    ]
@@ -704,7 +704,7 @@
  ],
  "week": "Dec 14 \u2013 Dec 18, 2026",
  "monday": "2026-12-14",
- "updated": "Fri Dec 18, 4:56 AM WAT",
+ "updated": "Fri Dec 18, 11:12 AM WAT",
  "big_picture": {
   "text": "Rate decisions: BoE & ECB Thu, BoJ Fri. US inflation Tue.",
   "chips": [
@@ -1122,11 +1122,11 @@
    "ccys": [
     "EUR"
    ],
-   "last_week": -1.68,
-   "week_so_far": -0.53,
+   "last_week": -0.02,
+   "week_so_far": 0.01,
    "headline": "Main Refinancing Rate \u00b7 Thu",
    "oneliner": "All eyes on Main Refinancing Rate.",
-   "story": "GER40 moved \u22121.7% last week. The big one this week is Main Refinancing Rate on Thu at 2:15 PM WAT (forecast 2.90%). Higher than forecast: bearish for GER40. Lower than forecast: bullish.",
+   "story": "GER40 moved \u22120.0% last week. The big one this week is Main Refinancing Rate on Thu at 2:15 PM WAT (forecast 2.90%). Higher than forecast: bearish for GER40. Lower than forecast: bullish.",
    "drivers": [],
    "events": [
     {
@@ -1149,12 +1149,7 @@
       "effect": "Bullish",
       "why": "Eases pressure on the ECB to keep rates high, which helps stocks."
      },
-     "outcome": {
-      "result": "came in lower than forecast",
-      "actual": "2.00%",
-      "src": "headlines",
-      "effect": "Bullish"
-     },
+     "outcome": null,
      "key": "EUR|Main Refinancing Rate|2026-12-17",
      "related": [
       "Monetary Policy Statement",
@@ -1253,6 +1248,10 @@
     {
      "day": "Thu",
      "text": "+1.42% \u00b7 Main Refinancing Rate"
+    },
+    {
+     "day": "Fri",
+     "text": "+0.54% \u00b7 Revised UoM Inflation Expectations"
     }
    ],
    "daily": [
@@ -1271,6 +1270,10 @@
     {
      "date": "2026-12-17",
      "pct": 1.42
+    },
+    {
+     "date": "2026-12-18",
+     "pct": 0.54
     }
    ]
   },
@@ -1283,11 +1286,11 @@
     "EUR",
     "USD"
    ],
-   "last_week": -0.26,
-   "week_so_far": -0.25,
+   "last_week": -0.38,
+   "week_so_far": -0.37,
    "headline": "Core PPI m/m \u00b7 Tue",
    "oneliner": "All eyes on Core PPI m/m.",
-   "story": "EUR/USD moved \u22120.3% last week. The big one this week is Core PPI m/m on Tue at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for EUR/USD. Softer than expected: bullish.",
+   "story": "EUR/USD moved \u22120.4% last week. The big one this week is Core PPI m/m on Tue at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for EUR/USD. Softer than expected: bullish.",
    "drivers": [],
    "events": [
     {
@@ -1362,12 +1365,7 @@
       "effect": "Bearish",
       "why": "Weakens the EUR: the ECB looks softer on rates."
      },
-     "outcome": {
-      "result": "came in lower than forecast",
-      "actual": "2.00%",
-      "src": "headlines",
-      "effect": "Bearish"
-     },
+     "outcome": null,
      "key": "EUR|Main Refinancing Rate|2026-12-17",
      "related": [
       "Monetary Policy Statement",
@@ -1417,7 +1415,7 @@
     },
     {
      "day": "Fri",
-     "text": "+0.59% \u00b7 Revised UoM Inflation Expectations"
+     "text": "+0.47% \u00b7 Revised UoM Inflation Expectations"
     }
    ],
    "daily": [
@@ -1439,7 +1437,7 @@
     },
     {
      "date": "2026-12-18",
-     "pct": 0.59
+     "pct": 0.47
     }
    ]
   },
@@ -1452,11 +1450,11 @@
     "GBP",
     "USD"
    ],
-   "last_week": -0.88,
-   "week_so_far": -0.88,
+   "last_week": -0.97,
+   "week_so_far": -0.97,
    "headline": "Unemployment Rate \u00b7 Tue",
    "oneliner": "All eyes on Unemployment Rate.",
-   "story": "GBP/USD moved \u22120.9% last week. The big one this week is Unemployment Rate on Tue at 8:00 AM WAT (forecast 4.6%). Better than expected (fewer jobless): bullish for GBP/USD. Worse than expected (more jobless): bearish.",
+   "story": "GBP/USD moved \u22121.0% last week. The big one this week is Unemployment Rate on Tue at 8:00 AM WAT (forecast 4.6%). Better than expected (fewer jobless): bullish for GBP/USD. Worse than expected (more jobless): bearish.",
    "drivers": [],
    "events": [
     {
@@ -1626,7 +1624,7 @@
     },
     {
      "day": "Fri",
-     "text": "+0.26% \u00b7 Revised UoM Inflation Expectations"
+     "text": "+0.17% \u00b7 Revised UoM Inflation Expectations"
     }
    ],
    "daily": [
@@ -1648,7 +1646,7 @@
     },
     {
      "date": "2026-12-18",
-     "pct": 0.26
+     "pct": 0.17
     }
    ]
   },
@@ -1661,11 +1659,11 @@
     "USD",
     "JPY"
    ],
-   "last_week": -0.28,
-   "week_so_far": -0.28,
+   "last_week": -0.05,
+   "week_so_far": -0.05,
    "headline": "Core PPI m/m \u00b7 Tue",
    "oneliner": "All eyes on Core PPI m/m.",
-   "story": "USD/JPY moved \u22120.3% last week. The big one this week is Core PPI m/m on Tue at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bullish for USD/JPY. Softer than expected: bearish.",
+   "story": "USD/JPY moved \u22120.1% last week. The big one this week is Core PPI m/m on Tue at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bullish for USD/JPY. Softer than expected: bearish.",
    "drivers": [],
    "events": [
     {
@@ -1740,7 +1738,12 @@
       "effect": "Bullish",
       "why": "Weakens the JPY: the Bank of Japan looks softer on rates."
      },
-     "outcome": null,
+     "outcome": {
+      "result": "in line with forecast",
+      "actual": "1.50%",
+      "src": "headlines",
+      "effect": "Little effect"
+     },
      "key": "JPY|BOJ Policy Rate|2026-12-18",
      "related": [
       "Monetary Policy Statement",
@@ -1790,7 +1793,7 @@
     },
     {
      "day": "Fri",
-     "text": "\u22120.64% \u00b7 BOJ Policy Rate, Revised UoM Inflation Expectations"
+     "text": "\u22120.41% \u00b7 BOJ Policy Rate, Revised UoM Inflation Expectations"
     }
    ],
    "daily": [
@@ -1812,7 +1815,7 @@
     },
     {
      "date": "2026-12-18",
-     "pct": -0.64
+     "pct": -0.41
     }
    ]
   },
@@ -1825,8 +1828,8 @@
     "AUD",
     "USD"
    ],
-   "last_week": -0.42,
-   "week_so_far": -0.41,
+   "last_week": -0.4,
+   "week_so_far": -0.39,
    "headline": "Core PPI m/m \u00b7 Tue",
    "oneliner": "All eyes on Core PPI m/m.",
    "story": "AUD/USD moved \u22120.4% last week. The big one this week is Core PPI m/m on Tue at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for AUD/USD. Softer than expected: bullish.",
@@ -1973,7 +1976,7 @@
     },
     {
      "day": "Fri",
-     "text": "+1.15% \u00b7 Revised UoM Inflation Expectations"
+     "text": "+1.17% \u00b7 Revised UoM Inflation Expectations"
     }
    ],
    "daily": [
@@ -1995,7 +1998,7 @@
     },
     {
      "date": "2026-12-18",
-     "pct": 1.15
+     "pct": 1.17
     }
    ]
   },
@@ -2008,11 +2011,11 @@
     "USD",
     "CAD"
    ],
-   "last_week": 0.1,
-   "week_so_far": 0.1,
+   "last_week": 0.22,
+   "week_so_far": 0.22,
    "headline": "CPI m/m \u00b7 Mon",
    "oneliner": "All eyes on CPI m/m.",
-   "story": "USD/CAD moved +0.1% last week. The big one this week is CPI m/m on Mon at 2:30 PM WAT (forecast -0.4%). Hotter than expected: bearish for USD/CAD. Softer than expected: bullish.",
+   "story": "USD/CAD moved +0.2% last week. The big one this week is CPI m/m on Mon at 2:30 PM WAT (forecast -0.4%). Hotter than expected: bearish for USD/CAD. Softer than expected: bullish.",
    "drivers": [],
    "events": [
     {
@@ -2137,7 +2140,7 @@
     },
     {
      "day": "Fri",
-     "text": "\u22120.41% \u00b7 Revised UoM Inflation Expectations"
+     "text": "\u22120.29% \u00b7 Revised UoM Inflation Expectations"
     }
    ],
    "daily": [
@@ -2159,7 +2162,7 @@
     },
     {
      "date": "2026-12-18",
-     "pct": -0.41
+     "pct": -0.29
     }
    ]
   },
@@ -2172,11 +2175,11 @@
     "USD",
     "CHF"
    ],
-   "last_week": 0.17,
-   "week_so_far": 0.17,
+   "last_week": 0.29,
+   "week_so_far": 0.3,
    "headline": "Core PPI m/m \u00b7 Tue",
    "oneliner": "All eyes on Core PPI m/m.",
-   "story": "USD/CHF moved +0.2% last week. The big one this week is Core PPI m/m on Tue at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bullish for USD/CHF. Softer than expected: bearish.",
+   "story": "USD/CHF moved +0.3% last week. The big one this week is Core PPI m/m on Tue at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bullish for USD/CHF. Softer than expected: bearish.",
    "drivers": [],
    "events": [
     {
@@ -2274,7 +2277,7 @@
     },
     {
      "day": "Fri",
-     "text": "\u22120.70% \u00b7 Revised UoM Inflation Expectations"
+     "text": "\u22120.58% \u00b7 Revised UoM Inflation Expectations"
     }
    ],
    "daily": [
@@ -2296,7 +2299,7 @@
     },
     {
      "date": "2026-12-18",
-     "pct": -0.7
+     "pct": -0.58
     }
    ]
   },
@@ -2309,8 +2312,8 @@
     "NZD",
     "USD"
    ],
-   "last_week": 0.11,
-   "week_so_far": 0.13,
+   "last_week": 0.09,
+   "week_so_far": 0.1,
    "headline": "Core PPI m/m \u00b7 Tue",
    "oneliner": "All eyes on Core PPI m/m.",
    "story": "NZD/USD moved +0.1% last week. The big one this week is Core PPI m/m on Tue at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for NZD/USD. Softer than expected: bullish.",
@@ -2434,7 +2437,7 @@
     },
     {
      "day": "Fri",
-     "text": "+0.74% \u00b7 Revised UoM Inflation Expectations"
+     "text": "+0.72% \u00b7 Revised UoM Inflation Expectations"
     }
    ],
    "daily": [
@@ -2456,7 +2459,7 @@
     },
     {
      "date": "2026-12-18",
-     "pct": 0.74
+     "pct": 0.72
     }
    ]
   },
@@ -2468,11 +2471,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": -1.25,
-   "week_so_far": -1.16,
+   "last_week": -2.06,
+   "week_so_far": -1.98,
    "headline": "Core PPI m/m \u00b7 Tue",
    "oneliner": "All eyes on Core PPI m/m.",
-   "story": "Gold moved \u22121.3% last week. The big one this week is Core PPI m/m on Tue at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Gold. Softer than expected: bullish.",
+   "story": "Gold moved \u22122.1% last week. The big one this week is Core PPI m/m on Tue at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Gold. Softer than expected: bullish.",
    "drivers": [],
    "events": [
     {
@@ -2570,7 +2573,7 @@
     },
     {
      "day": "Fri",
-     "text": "\u22121.01% \u00b7 Revised UoM Inflation Expectations"
+     "text": "\u22121.83% \u00b7 Revised UoM Inflation Expectations"
     }
    ],
    "daily": [
@@ -2592,7 +2595,7 @@
     },
     {
      "date": "2026-12-18",
-     "pct": -1.01
+     "pct": -1.83
     }
    ]
   },
@@ -2604,11 +2607,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": -0.72,
-   "week_so_far": -0.44,
+   "last_week": -1.43,
+   "week_so_far": -1.14,
    "headline": "Core PPI m/m \u00b7 Tue",
    "oneliner": "All eyes on Core PPI m/m.",
-   "story": "Silver moved \u22120.7% last week. The big one this week is Core PPI m/m on Tue at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Silver. Softer than expected: bullish.",
+   "story": "Silver moved \u22121.4% last week. The big one this week is Core PPI m/m on Tue at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Silver. Softer than expected: bullish.",
    "drivers": [],
    "events": [
     {
@@ -2706,7 +2709,7 @@
     },
     {
      "day": "Fri",
-     "text": "\u22120.79% \u00b7 Revised UoM Inflation Expectations"
+     "text": "\u22121.49% \u00b7 Revised UoM Inflation Expectations"
     }
    ],
    "daily": [
@@ -2728,7 +2731,7 @@
     },
     {
      "date": "2026-12-18",
-     "pct": -0.79
+     "pct": -1.49
     }
    ]
   },
@@ -2740,11 +2743,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": 4.46,
-   "week_so_far": 4.51,
+   "last_week": 4.09,
+   "week_so_far": 4.16,
    "headline": "Core Retail Sales m/m \u00b7 Wed",
    "oneliner": "All eyes on Core Retail Sales m/m.",
-   "story": "Oil moved +4.5% last week. The big one this week is Core Retail Sales m/m on Wed at 2:30 PM WAT (forecast -0.1%). Stronger than expected: bullish for Oil. Weaker than expected: bearish.",
+   "story": "Oil moved +4.1% last week. The big one this week is Core Retail Sales m/m on Wed at 2:30 PM WAT (forecast -0.1%). Stronger than expected: bullish for Oil. Weaker than expected: bearish.",
    "drivers": [],
    "events": [
     {
@@ -2842,7 +2845,7 @@
     },
     {
      "day": "Fri",
-     "text": "\u22121.07% \u00b7 Revised UoM Inflation Expectations"
+     "text": "\u22121.41% \u00b7 Revised UoM Inflation Expectations"
     }
    ],
    "daily": [
@@ -2864,7 +2867,7 @@
     },
     {
      "date": "2026-12-18",
-     "pct": -1.07
+     "pct": -1.41
     }
    ]
   },
@@ -2876,11 +2879,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": -4.78,
-   "week_so_far": -6.14,
+   "last_week": -5.72,
+   "week_so_far": -7.12,
    "headline": "Core PPI m/m \u00b7 Tue",
    "oneliner": "All eyes on Core PPI m/m.",
-   "story": "Bitcoin moved \u22124.8% last week. The big one this week is Core PPI m/m on Tue at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Bitcoin. Softer than expected: bullish.",
+   "story": "Bitcoin moved \u22125.7% last week. The big one this week is Core PPI m/m on Tue at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Bitcoin. Softer than expected: bullish.",
    "drivers": [],
    "events": [
     {
@@ -2973,8 +2976,12 @@
      "text": "\u22120.56% \u00b7 Core Retail Sales m/m"
     },
     {
+     "day": "Thu",
+     "text": "+1.78%"
+    },
+    {
      "day": "Fri",
-     "text": "+1.58% \u00b7 Revised UoM Inflation Expectations"
+     "text": "\u22121.17% \u00b7 Revised UoM Inflation Expectations"
     }
    ],
    "daily": [
@@ -2991,8 +2998,12 @@
      "pct": -0.56
     },
     {
+     "date": "2026-12-17",
+     "pct": 1.78
+    },
+    {
      "date": "2026-12-18",
-     "pct": 1.58
+     "pct": -1.17
     }
    ]
   },
@@ -3004,8 +3015,8 @@
    "ccys": [
     "USD"
    ],
-   "last_week": -1.56,
-   "week_so_far": -2.7,
+   "last_week": -1.59,
+   "week_so_far": -2.69,
    "headline": "Core PPI m/m \u00b7 Tue",
    "oneliner": "All eyes on Core PPI m/m.",
    "story": "Ethereum moved \u22121.6% last week. The big one this week is Core PPI m/m on Tue at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Ethereum. Softer than expected: bullish.",
@@ -3101,8 +3112,12 @@
      "text": "\u22121.50% \u00b7 Core Retail Sales m/m"
     },
     {
+     "day": "Thu",
+     "text": "+5.62%"
+    },
+    {
      "day": "Fri",
-     "text": "+4.94% \u00b7 Revised UoM Inflation Expectations"
+     "text": "\u22120.67% \u00b7 Revised UoM Inflation Expectations"
     }
    ],
    "daily": [
@@ -3119,8 +3134,12 @@
      "pct": -1.5
     },
     {
+     "date": "2026-12-17",
+     "pct": 5.62
+    },
+    {
      "date": "2026-12-18",
-     "pct": 4.94
+     "pct": -0.67
     }
    ]
   },
@@ -3772,11 +3791,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": 4.11,
-   "week_so_far": -1.25,
+   "last_week": 8.39,
+   "week_so_far": 2.57,
    "headline": "Core PPI m/m \u00b7 Tue",
    "oneliner": "All eyes on Core PPI m/m.",
-   "story": "Meta moved +4.1% last week. The big one this week is Core PPI m/m on Tue at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Meta. Softer than expected: bullish.",
+   "story": "Meta moved +8.4% last week. The big one this week is Core PPI m/m on Tue at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Meta. Softer than expected: bullish.",
    "drivers": [],
    "events": [
     {
@@ -3867,6 +3886,10 @@
     {
      "day": "Wed",
      "text": "+3.07% \u00b7 Core Retail Sales m/m"
+    },
+    {
+     "day": "Thu",
+     "text": "+3.82%"
     }
    ],
    "daily": [
@@ -3881,6 +3904,10 @@
     {
      "date": "2026-12-16",
      "pct": 3.07
+    },
+    {
+     "date": "2026-12-17",
+     "pct": 3.82
     }
    ]
   },
@@ -5556,11 +5583,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": -2.89,
-   "week_so_far": 1.8,
+   "last_week": 7.7,
+   "week_so_far": 8.27,
    "headline": "Core PPI m/m \u00b7 Tue",
    "oneliner": "All eyes on Core PPI m/m.",
-   "story": "Palantir moved \u22122.9% last week. The big one this week is Core PPI m/m on Tue at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Palantir. Softer than expected: bullish.",
+   "story": "Palantir moved +7.7% last week. The big one this week is Core PPI m/m on Tue at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Palantir. Softer than expected: bullish.",
    "drivers": [],
    "events": [
     {
@@ -5651,6 +5678,10 @@
     {
      "day": "Wed",
      "text": "+2.81% \u00b7 Core Retail Sales m/m"
+    },
+    {
+     "day": "Thu",
+     "text": "+6.47%"
     }
    ],
    "daily": [
@@ -5665,6 +5696,10 @@
     {
      "date": "2026-12-16",
      "pct": 2.81
+    },
+    {
+     "date": "2026-12-17",
+     "pct": 6.47
     }
    ]
   }

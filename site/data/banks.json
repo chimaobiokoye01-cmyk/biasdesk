@@ -1,5 +1,5 @@
 {
- "updated": "Fri Dec 18, 4:56 AM WAT",
+ "updated": "Fri Dec 18, 11:12 AM WAT",
  "banks": [
   {
    "ccy": "USD",
@@ -66,20 +66,20 @@
    "name": "Bank of Japan",
    "short": "BoJ",
    "country": "Japan",
-   "rate": 1.25,
-   "shown": "1.25%",
+   "rate": 1.5,
+   "shown": "1.50%",
    "last_change": {
-    "date": "2026-09-18",
+    "date": "2026-12-18",
     "bps": 25
    },
-   "last_decision": "2026-10-30",
+   "last_decision": "2026-12-18",
    "next": {
-    "date": "2026-12-18",
-    "time": "2026-12-18T04:00:00+01:00",
+    "date": "2027-01-22",
+    "time": "2027-01-22T04:00:00+01:00",
     "clock": "4:00 AM",
     "approx": true,
-    "days": 0,
-    "forecast": "<1.50%"
+    "days": 35,
+    "forecast": ""
    }
   },
   {
