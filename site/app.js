@@ -570,7 +570,7 @@ async function share(id) {
   const x = c.getContext('2d');
   const F = (s, wt = 700, fam = 'Plus Jakarta Sans') => `${wt} ${s}px "${fam}", system-ui, sans-serif`;
   const wrap = (t, X, Y, maxW, lh) => { let line = ''; for (const wd of t.split(' ')) { const test = line + wd + ' '; if (x.measureText(test).width > maxW && line) { x.fillText(line, X, Y); line = wd + ' '; Y += lh; } else line = test; } x.fillText(line, X, Y); return Y + lh; };
-  x.fillStyle = '#0B0B0A'; x.fillRect(0, 0, 1080, 1350); x.fillStyle = '#FFC61A'; x.fillRect(0, 0, 1080, 10);
+  x.fillStyle = '#0B0B0A'; x.fillRect(0, 0, 1080, 1350); x.fillStyle = '#a45cff'; x.fillRect(0, 0, 1080, 10);
   x.fillStyle = 'rgba(255,255,255,.6)'; x.font = F(34, 600); x.fillText(w.week, 80, 130);
   x.fillStyle = '#fff'; x.font = F(132, 800); x.fillText(m.name, 74, 280);
   x.font = F(42, 600); { const v = m.week_so_far ?? m.last_week; x.fillStyle = v >= 0 ? '#6FD3A5' : '#F0897F'; x.fillText(pct(v) + (m.week_so_far == null ? ' last week' : ' this week'), 80, 350); }
@@ -585,7 +585,7 @@ async function share(id) {
       y += 236;
     }
   } else { x.fillStyle = '#fff'; x.font = F(46, 500, 'Inter'); wrap(m.oneliner, 80, y, 920, 62); }
-  x.fillStyle = '#FFC61A'; x.font = F(40, 800); x.fillText('Bias Desk · tradewithdera.com', 80, 1270);
+  x.fillStyle = '#a45cff'; x.font = F(40, 800); x.fillText('Bias Desk · tradewithdera.com', 80, 1270);
   x.textAlign = 'right'; x.fillStyle = 'rgba(255,255,255,.6)'; x.font = F(32, 500); x.fillText(location.host || 'biasdesk', 1000, 1270);
   const url = c.toDataURL('image/png');
   const link = `${location.origin}${location.pathname}?src=share#/m/${m.id}`;

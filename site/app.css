@@ -1,7 +1,7 @@
-/* Bias Desk · TradeWithDera theme: black #050505, card #111110, gold #FFC61A, warm ink #F4F1E8 */
+/* Bias Desk · TradeWithDera theme: black #050505, card #111110, purple #a45cff, warm ink #F4F1E8 */
 :root{
-  --paper:#050505; --surface:#111110; --surface2:#1A1917; --navy:#FFC61A; --head:#F4F1E8; --ink:#E9E5DA; --slate:#B3AD9F; --mute:#7F7A6E;
-  --rule:#24221E; --soft:#1A1917; --up:#2FD08A; --up-bg:rgba(47,208,138,.13); --dn:#FF6B5E; --dn-bg:rgba(255,107,94,.13); --now:#FFC61A;
+  --paper:#050505; --surface:#111110; --surface2:#1A1917; --navy:#a45cff; --head:#F4F1E8; --ink:#E9E5DA; --slate:#B3AD9F; --mute:#7F7A6E;
+  --rule:#24221E; --soft:#1A1917; --up:#2FD08A; --up-bg:rgba(47,208,138,.13); --dn:#FF6B5E; --dn-bg:rgba(255,107,94,.13); --now:#a45cff;
   --on-gold:#0B0B0A;
   --ui:"Plus Jakarta Sans",Inter,-apple-system,BlinkMacSystemFont,system-ui,sans-serif;
   --read:Inter,-apple-system,BlinkMacSystemFont,system-ui,sans-serif;
@@ -23,7 +23,7 @@ main{max-width:680px;margin:0 auto;padding:0 16px}
 /* ---------- chrome (the only glass) ---------- */
 .top{position:fixed;inset:0 0 auto;z-index:30;height:calc(var(--bar) + env(safe-area-inset-top));padding:env(safe-area-inset-top) 16px 0;
   display:flex;align-items:center;gap:12px;background:rgba(5,5,5,.72);-webkit-backdrop-filter:blur(20px) saturate(180%);backdrop-filter:blur(20px) saturate(180%);
-  border-bottom:1px solid rgba(255,198,26,.10)}
+  border-bottom:1px solid rgba(164,92,255,.10)}
 .brand{display:flex;align-items:center;gap:9px;font-weight:800;font-size:18px;letter-spacing:-.02em;color:var(--head);margin-right:auto}
 .mark{width:28px;height:28px}
 .mark rect{fill:var(--navy);stroke:none} .mark path{stroke:var(--on-gold);stroke-width:2.2}
@@ -31,9 +31,9 @@ main{max-width:680px;margin:0 auto;padding:0 16px}
 .subscribe{font-weight:700;font-size:14.5px;color:var(--on-gold);background:var(--navy);padding:8px 14px;border-radius:10px}
 .tabs{position:fixed;left:12px;right:12px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:30;display:flex;padding:6px;border-radius:20px;
   background:rgba(17,17,16,.86);-webkit-backdrop-filter:blur(20px) saturate(180%);backdrop-filter:blur(20px) saturate(180%);
-  box-shadow:0 0 0 1px rgba(255,198,26,.12),0 14px 36px rgba(0,0,0,.6);max-width:440px;margin:0 auto}
+  box-shadow:0 0 0 1px rgba(164,92,255,.12),0 14px 36px rgba(0,0,0,.6);max-width:440px;margin:0 auto}
 .tabs a{flex:1;display:flex;flex-direction:column;align-items:center;gap:2px;padding:7px 0 5px;border-radius:14px;font-size:11px;font-weight:600;color:var(--mute)}
-.tabs a.on{color:var(--navy);background:rgba(255,198,26,.1)}
+.tabs a.on{color:var(--navy);background:rgba(164,92,255,.1)}
 @media (min-width:900px){
   body{padding-bottom:48px}
   .tabs{top:calc(env(safe-area-inset-top) + 12px);bottom:auto;left:50%;right:auto;transform:translateX(-50%);z-index:31;background:none;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none;max-width:none;margin:0;padding:0;gap:4px}
@@ -63,7 +63,7 @@ a.row:active,button.row:active{background:var(--soft)}
 .chg.up{background:var(--up-bg)} .chg.dn{background:var(--dn-bg)} .chg.flat{background:var(--soft)}
 
 /* ---------- the week strip (the one bold element) ---------- */
-.week{background:linear-gradient(160deg,#17150F,#0E0D0B);border:1px solid rgba(255,198,26,.18);color:#fff;border-radius:22px;padding:16px 14px 6px;overflow:hidden}
+.week{background:linear-gradient(160deg,#14101c,#0b0910);border:1px solid rgba(164,92,255,.18);color:#fff;border-radius:22px;padding:16px 14px 6px;overflow:hidden}
 .days{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
 .day{display:flex;flex-direction:column;align-items:center;gap:6px;padding:10px 0 9px;border-radius:14px;color:rgba(255,255,255,.62);position:relative}
 .day b{font-size:13px;font-weight:600}
@@ -252,7 +252,7 @@ body.playing{padding-top:calc(10px + env(safe-area-inset-top));padding-bottom:0}
 .dverd{margin-top:10px;padding:14px;border-radius:14px;background:var(--navy);color:var(--on-gold);font-size:15px;line-height:1.5}
 
 /* ---------- recap ---------- */
-.tally{background:linear-gradient(160deg,#17150F,#0E0D0B);border:1px solid rgba(255,198,26,.18);color:#fff;border-radius:20px;padding:18px 18px 16px;margin-bottom:14px}
+.tally{background:linear-gradient(160deg,#14101c,#0b0910);border:1px solid rgba(164,92,255,.18);color:#fff;border-radius:20px;padding:18px 18px 16px;margin-bottom:14px}
 .tally-t{font-size:19px;font-weight:600;letter-spacing:-.01em}
 .tally-t b{font-size:34px;font-weight:800;letter-spacing:-.03em;margin-right:4px}
 .tally-bar{height:8px;border-radius:4px;background:#E0675C;margin:12px 0 8px;overflow:hidden}
@@ -393,7 +393,7 @@ table.t td:last-child,table.t th:last-child{text-align:right}
 .sb-bar i{display:block;height:100%;background:var(--up)}
 
 /* TradeWithDera touches */
-body{background:radial-gradient(120% 60% at 50% -10%,rgba(255,198,26,.07),transparent 60%) fixed,var(--paper)}
+body{background:radial-gradient(120% 60% at 50% -10%,rgba(164,92,255,.07),transparent 60%) fixed,var(--paper)}
 .group,.pcard,.sheet-card{border:1px solid var(--rule)}
 .head h1,.mtop h1{background:linear-gradient(180deg,#fff,#d9d3c3);-webkit-background-clip:text;background-clip:text;color:transparent}
 .brand span{color:var(--head)} .brand span em{font-style:normal;color:var(--navy)}
