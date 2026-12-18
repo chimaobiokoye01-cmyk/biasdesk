@@ -1,7 +1,7 @@
 {
  "week": "Dec 14 \u2013 Dec 18, 2026",
  "monday": "2026-12-14",
- "written": "Fri Dec 18, 12:58 AM WAT",
+ "written": "Fri Dec 18, 4:56 AM WAT",
  "events": [
   {
    "event": "Main Refinancing Rate",
@@ -15,31 +15,23 @@
    "src": "headlines",
    "markets": [
     {
+     "id": "GER40",
+     "name": "GER40",
+     "pointed": 1,
+     "did": 1.42,
+     "match": true
+    },
+    {
      "id": "EURUSD",
      "name": "EUR/USD",
      "pointed": -1,
      "did": -0.82,
      "match": true
-    },
-    {
-     "id": "GER40",
-     "name": "GER40",
-     "pointed": 1,
-     "did": null,
-     "match": null
     }
    ]
   }
  ],
- "followed": 1,
+ "followed": 2,
  "against": 0,
- "upcoming": [
-  {
-   "title": "BOJ Policy Rate",
-   "country": "JPY",
-   "day": "Fri",
-   "clock": "4:30 AM",
-   "time": "2026-12-18T04:30:00+01:00"
-  }
- ]
+ "upcoming": []
 }
