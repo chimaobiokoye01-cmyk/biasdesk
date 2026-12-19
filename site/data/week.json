@@ -704,7 +704,7 @@
  ],
  "week": "Dec 21 \u2013 Dec 25, 2026",
  "monday": "2026-12-21",
- "updated": "Sat Dec 19, 12:51 AM WAT",
+ "updated": "Sat Dec 19, 1:48 AM WAT",
  "big_picture": {
   "text": "Rate decisions: BoE & ECB Thu, BoJ Fri. US inflation Tue.",
   "chips": [
@@ -1142,11 +1142,11 @@
     "EUR",
     "USD"
    ],
-   "last_week": -0.84,
+   "last_week": -0.29,
    "week_so_far": null,
    "headline": "Core PPI m/m \u00b7 Tue",
    "oneliner": "All eyes on Core PPI m/m.",
-   "story": "EUR/USD moved \u22120.8% last week. The big one this week is Core PPI m/m on Tue at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for EUR/USD. Softer than expected: bullish.",
+   "story": "EUR/USD moved \u22120.3% last week. The big one this week is Core PPI m/m on Tue at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for EUR/USD. Softer than expected: bullish.",
    "drivers": [],
    "events": [
     {
@@ -1264,11 +1264,11 @@
     "GBP",
     "USD"
    ],
-   "last_week": -1.07,
+   "last_week": -0.89,
    "week_so_far": null,
    "headline": "Unemployment Rate \u00b7 Tue",
    "oneliner": "All eyes on Unemployment Rate.",
-   "story": "GBP/USD moved \u22121.1% last week. The big one this week is Unemployment Rate on Tue at 8:00 AM WAT (forecast 4.6%). Better than expected (fewer jobless): bullish for GBP/USD. Worse than expected (more jobless): bearish.",
+   "story": "GBP/USD moved \u22120.9% last week. The big one this week is Unemployment Rate on Tue at 8:00 AM WAT (forecast 4.6%). Better than expected (fewer jobless): bullish for GBP/USD. Worse than expected (more jobless): bearish.",
    "drivers": [],
    "events": [
     {
@@ -1431,11 +1431,11 @@
     "USD",
     "JPY"
    ],
-   "last_week": 0.14,
+   "last_week": -0.04,
    "week_so_far": null,
    "headline": "Core PPI m/m \u00b7 Tue",
    "oneliner": "All eyes on Core PPI m/m.",
-   "story": "USD/JPY moved +0.1% last week. The big one this week is Core PPI m/m on Tue at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bullish for USD/JPY. Softer than expected: bearish.",
+   "story": "USD/JPY moved \u22120.0% last week. The big one this week is Core PPI m/m on Tue at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bullish for USD/JPY. Softer than expected: bearish.",
    "drivers": [],
    "events": [
     {
@@ -1694,7 +1694,7 @@
     "USD",
     "CAD"
    ],
-   "last_week": 0.11,
+   "last_week": 0.1,
    "week_so_far": null,
    "headline": "CPI m/m \u00b7 Mon",
    "oneliner": "All eyes on CPI m/m.",
@@ -1816,11 +1816,11 @@
     "USD",
     "CHF"
    ],
-   "last_week": 0.49,
+   "last_week": 0.2,
    "week_so_far": null,
    "headline": "Core PPI m/m \u00b7 Tue",
    "oneliner": "All eyes on Core PPI m/m.",
-   "story": "USD/CHF moved +0.5% last week. The big one this week is Core PPI m/m on Tue at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bullish for USD/CHF. Softer than expected: bearish.",
+   "story": "USD/CHF moved +0.2% last week. The big one this week is Core PPI m/m on Tue at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bullish for USD/CHF. Softer than expected: bearish.",
    "drivers": [],
    "events": [
     {
@@ -1911,11 +1911,11 @@
     "NZD",
     "USD"
    ],
-   "last_week": 0.11,
+   "last_week": -0.0,
    "week_so_far": null,
    "headline": "Core PPI m/m \u00b7 Tue",
    "oneliner": "All eyes on Core PPI m/m.",
-   "story": "NZD/USD moved +0.1% last week. The big one this week is Core PPI m/m on Tue at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for NZD/USD. Softer than expected: bullish.",
+   "story": "NZD/USD moved \u22120.0% last week. The big one this week is Core PPI m/m on Tue at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for NZD/USD. Softer than expected: bullish.",
    "drivers": [],
    "events": [
     {
@@ -2310,11 +2310,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": -2.58,
+   "last_week": -3.09,
    "week_so_far": null,
    "headline": "Core PPI m/m \u00b7 Tue",
    "oneliner": "All eyes on Core PPI m/m.",
-   "story": "Bitcoin moved \u22122.6% last week. The big one this week is Core PPI m/m on Tue at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Bitcoin. Softer than expected: bullish.",
+   "story": "Bitcoin moved \u22123.1% last week. The big one this week is Core PPI m/m on Tue at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Bitcoin. Softer than expected: bullish.",
    "drivers": [],
    "events": [
     {
@@ -2404,11 +2404,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": 4.63,
+   "last_week": 5.74,
    "week_so_far": null,
    "headline": "Core PPI m/m \u00b7 Tue",
    "oneliner": "All eyes on Core PPI m/m.",
-   "story": "Ethereum moved +4.6% last week. The big one this week is Core PPI m/m on Tue at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Ethereum. Softer than expected: bullish.",
+   "story": "Ethereum moved +5.7% last week. The big one this week is Core PPI m/m on Tue at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Ethereum. Softer than expected: bullish.",
    "drivers": [],
    "events": [
     {
@@ -3250,11 +3250,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": 2.76,
+   "last_week": 0.54,
    "week_so_far": null,
    "headline": "Core PPI m/m \u00b7 Tue",
    "oneliner": "All eyes on Core PPI m/m.",
-   "story": "Berkshire Hathaway moved +2.8% last week. The big one this week is Core PPI m/m on Tue at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Berkshire Hathaway. Softer than expected: bullish.",
+   "story": "Berkshire Hathaway moved +0.5% last week. The big one this week is Core PPI m/m on Tue at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Berkshire Hathaway. Softer than expected: bullish.",
    "drivers": [],
    "events": [
     {
@@ -3344,11 +3344,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": 0.44,
+   "last_week": -0.75,
    "week_so_far": null,
    "headline": "Core PPI m/m \u00b7 Tue",
    "oneliner": "All eyes on Core PPI m/m.",
-   "story": "JPMorgan Chase moved +0.4% last week. The big one this week is Core PPI m/m on Tue at 2:30 PM WAT (forecast 0.2%). Hotter than expected: mildly bearish for JPMorgan Chase. Softer than expected: mildly bullish.",
+   "story": "JPMorgan Chase moved \u22120.8% last week. The big one this week is Core PPI m/m on Tue at 2:30 PM WAT (forecast 0.2%). Hotter than expected: mildly bearish for JPMorgan Chase. Softer than expected: mildly bullish.",
    "drivers": [],
    "events": [
     {
@@ -3438,11 +3438,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": -4.35,
+   "last_week": -3.28,
    "week_so_far": null,
    "headline": "Core PPI m/m \u00b7 Tue",
    "oneliner": "All eyes on Core PPI m/m.",
-   "story": "Eli Lilly moved \u22124.4% last week. The big one this week is Core PPI m/m on Tue at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Eli Lilly. Softer than expected: bullish.",
+   "story": "Eli Lilly moved \u22123.3% last week. The big one this week is Core PPI m/m on Tue at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Eli Lilly. Softer than expected: bullish.",
    "drivers": [],
    "events": [
     {
@@ -3532,11 +3532,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": -0.28,
+   "last_week": -1.6,
    "week_so_far": null,
    "headline": "Core PPI m/m \u00b7 Tue",
    "oneliner": "All eyes on Core PPI m/m.",
-   "story": "Visa moved \u22120.3% last week. The big one this week is Core PPI m/m on Tue at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Visa. Softer than expected: bullish.",
+   "story": "Visa moved \u22121.6% last week. The big one this week is Core PPI m/m on Tue at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Visa. Softer than expected: bullish.",
    "drivers": [],
    "events": [
     {
@@ -3626,11 +3626,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": -0.99,
+   "last_week": -2.65,
    "week_so_far": null,
    "headline": "Core PPI m/m \u00b7 Tue",
    "oneliner": "All eyes on Core PPI m/m.",
-   "story": "Mastercard moved \u22121.0% last week. The big one this week is Core PPI m/m on Tue at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Mastercard. Softer than expected: bullish.",
+   "story": "Mastercard moved \u22122.6% last week. The big one this week is Core PPI m/m on Tue at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Mastercard. Softer than expected: bullish.",
    "drivers": [],
    "events": [
     {
@@ -3720,11 +3720,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": -1.92,
+   "last_week": -3.61,
    "week_so_far": null,
    "headline": "Core PPI m/m \u00b7 Tue",
    "oneliner": "All eyes on Core PPI m/m.",
-   "story": "Walmart moved \u22121.9% last week. The big one this week is Core PPI m/m on Tue at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Walmart. Softer than expected: bullish.",
+   "story": "Walmart moved \u22123.6% last week. The big one this week is Core PPI m/m on Tue at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Walmart. Softer than expected: bullish.",
    "drivers": [],
    "events": [
     {
@@ -3814,7 +3814,7 @@
    "ccys": [
     "USD"
    ],
-   "last_week": 23.96,
+   "last_week": 24.03,
    "week_so_far": null,
    "headline": "Core PPI m/m \u00b7 Tue",
    "oneliner": "All eyes on Core PPI m/m.",
@@ -3908,11 +3908,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": -0.58,
+   "last_week": 0.82,
    "week_so_far": null,
    "headline": "Core PPI m/m \u00b7 Tue",
    "oneliner": "All eyes on Core PPI m/m.",
-   "story": "Netflix moved \u22120.6% last week. The big one this week is Core PPI m/m on Tue at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Netflix. Softer than expected: bullish.",
+   "story": "Netflix moved +0.8% last week. The big one this week is Core PPI m/m on Tue at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Netflix. Softer than expected: bullish.",
    "drivers": [],
    "events": [
     {
@@ -4002,11 +4002,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": 1.16,
+   "last_week": -6.76,
    "week_so_far": null,
    "headline": "Core PPI m/m \u00b7 Tue",
    "oneliner": "All eyes on Core PPI m/m.",
-   "story": "Exxon Mobil moved +1.2% last week. The big one this week is Core PPI m/m on Tue at 2:30 PM WAT (forecast 0.2%). Hotter than expected: mildly bearish for Exxon Mobil. Softer than expected: mildly bullish.",
+   "story": "Exxon Mobil moved \u22126.8% last week. The big one this week is Core PPI m/m on Tue at 2:30 PM WAT (forecast 0.2%). Hotter than expected: mildly bearish for Exxon Mobil. Softer than expected: mildly bullish.",
    "drivers": [],
    "events": [
     {
@@ -4096,11 +4096,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": -0.75,
+   "last_week": -4.37,
    "week_so_far": null,
    "headline": "Core PPI m/m \u00b7 Tue",
    "oneliner": "All eyes on Core PPI m/m.",
-   "story": "Costco moved \u22120.7% last week. The big one this week is Core PPI m/m on Tue at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Costco. Softer than expected: bullish.",
+   "story": "Costco moved \u22124.4% last week. The big one this week is Core PPI m/m on Tue at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Costco. Softer than expected: bullish.",
    "drivers": [],
    "events": [
     {
@@ -4190,11 +4190,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": 22.02,
+   "last_week": 24.48,
    "week_so_far": null,
    "headline": "Core PPI m/m \u00b7 Tue",
    "oneliner": "All eyes on Core PPI m/m.",
-   "story": "AMD moved +22.0% last week. The big one this week is Core PPI m/m on Tue at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for AMD. Softer than expected: bullish.",
+   "story": "AMD moved +24.5% last week. The big one this week is Core PPI m/m on Tue at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for AMD. Softer than expected: bullish.",
    "drivers": [],
    "events": [
     {
@@ -4284,11 +4284,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": 13.59,
+   "last_week": 7.7,
    "week_so_far": null,
    "headline": "Core PPI m/m \u00b7 Tue",
    "oneliner": "All eyes on Core PPI m/m.",
-   "story": "Palantir moved +13.6% last week. The big one this week is Core PPI m/m on Tue at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Palantir. Softer than expected: bullish.",
+   "story": "Palantir moved +7.7% last week. The big one this week is Core PPI m/m on Tue at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Palantir. Softer than expected: bullish.",
    "drivers": [],
    "events": [
     {
