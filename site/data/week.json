@@ -6,8 +6,8 @@
    "country": "United States",
    "move": null,
    "vs": "vs major currencies",
-   "headline": "No big releases left this week",
-   "events": 7
+   "headline": "Core PCE Price Index m/m, Wed",
+   "events": 4
   },
   {
    "code": "EUR",
@@ -15,8 +15,8 @@
    "country": "Euro area",
    "move": null,
    "vs": "vs US dollar",
-   "headline": "No big releases left this week",
-   "events": 9
+   "headline": "No big releases this week",
+   "events": 0
   },
   {
    "code": "GBP",
@@ -24,8 +24,8 @@
    "country": "United Kingdom",
    "move": null,
    "vs": "vs US dollar",
-   "headline": "No big releases left this week",
-   "events": 9
+   "headline": "No big releases this week",
+   "events": 0
   },
   {
    "code": "JPY",
@@ -33,8 +33,8 @@
    "country": "Japan",
    "move": null,
    "vs": "vs US dollar",
-   "headline": "No big releases left this week",
-   "events": 3
+   "headline": "Tokyo Core CPI y/y, Fri",
+   "events": 2
   },
   {
    "code": "AUD",
@@ -42,8 +42,8 @@
    "country": "Australia",
    "move": null,
    "vs": "vs US dollar",
-   "headline": "No big releases left this week",
-   "events": 2
+   "headline": "No big releases this week",
+   "events": 0
   },
   {
    "code": "CAD",
@@ -51,8 +51,8 @@
    "country": "Canada",
    "move": null,
    "vs": "vs US dollar",
-   "headline": "No big releases left this week",
-   "events": 4
+   "headline": "GDP m/m, Wed",
+   "events": 1
   },
   {
    "code": "CHF",
@@ -69,94 +69,50 @@
    "country": "New Zealand",
    "move": null,
    "vs": "vs US dollar",
-   "headline": "No big releases left this week",
-   "events": 1
+   "headline": "No big releases this week",
+   "events": 0
   }
  ],
  "calendar": [
   {
-   "key": "CAD|CPI m/m|2026-12-14",
-   "title": "CPI m/m",
+   "key": "USD|CB Consumer Confidence|2026-12-22",
+   "title": "CB Consumer Confidence",
+   "country": "USD",
+   "impact": "Medium",
+   "date": "2026-12-22",
+   "day": "Tue",
+   "clock": "4:00 PM",
+   "time": "2026-12-22T16:00:00+01:00",
+   "forecast": "101.6",
+   "previous": "103.3",
+   "actual": "",
+   "moves": []
+  },
+  {
+   "key": "CAD|GDP m/m|2026-12-23",
+   "title": "GDP m/m",
    "country": "CAD",
    "impact": "High",
-   "date": "2026-12-14",
-   "day": "Mon",
+   "date": "2026-12-23",
+   "day": "Wed",
    "clock": "2:30 PM",
-   "time": "2026-12-14T14:30:00+01:00",
-   "forecast": "-0.4%",
-   "previous": "0.2%",
+   "time": "2026-12-23T14:30:00+01:00",
+   "forecast": "0.2%",
+   "previous": "-0.3%",
    "actual": "",
    "moves": [
     "USDCAD"
    ]
   },
   {
-   "key": "CAD|Median CPI y/y|2026-12-14",
-   "title": "Median CPI y/y",
-   "country": "CAD",
-   "impact": "High",
-   "date": "2026-12-14",
-   "day": "Mon",
-   "clock": "2:30 PM",
-   "time": "2026-12-14T14:30:00+01:00",
-   "forecast": "2.1%",
-   "previous": "2.0%",
-   "actual": "",
-   "moves": []
-  },
-  {
-   "key": "CAD|Trimmed CPI y/y|2026-12-14",
-   "title": "Trimmed CPI y/y",
-   "country": "CAD",
-   "impact": "High",
-   "date": "2026-12-14",
-   "day": "Mon",
-   "clock": "2:30 PM",
-   "time": "2026-12-14T14:30:00+01:00",
-   "forecast": "1.9%",
-   "previous": "1.8%",
-   "actual": "",
-   "moves": []
-  },
-  {
-   "key": "GBP|Unemployment Rate|2026-12-15",
-   "title": "Unemployment Rate",
-   "country": "GBP",
-   "impact": "High",
-   "date": "2026-12-15",
-   "day": "Tue",
-   "clock": "8:00 AM",
-   "time": "2026-12-15T08:00:00+01:00",
-   "forecast": "4.6%",
-   "previous": "4.6%",
-   "actual": "",
-   "moves": [
-    "GBPUSD"
-   ]
-  },
-  {
-   "key": "GBP|Average Earnings Index 3m/y|2026-12-15",
-   "title": "Average Earnings Index 3m/y",
-   "country": "GBP",
-   "impact": "Medium",
-   "date": "2026-12-15",
-   "day": "Tue",
-   "clock": "8:00 AM",
-   "time": "2026-12-15T08:00:00+01:00",
-   "forecast": "3.4%",
-   "previous": "3.6%",
-   "actual": "",
-   "moves": []
-  },
-  {
-   "key": "USD|Core PPI m/m|2026-12-15",
-   "title": "Core PPI m/m",
+   "key": "USD|Core PCE Price Index m/m|2026-12-23",
+   "title": "Core PCE Price Index m/m",
    "country": "USD",
    "impact": "High",
-   "date": "2026-12-15",
-   "day": "Tue",
+   "date": "2026-12-23",
+   "day": "Wed",
    "clock": "2:30 PM",
-   "time": "2026-12-15T14:30:00+01:00",
+   "time": "2026-12-23T14:30:00+01:00",
    "forecast": "0.2%",
    "previous": "0.3%",
    "actual": "",
@@ -200,144 +156,16 @@
    ]
   },
   {
-   "key": "USD|PPI m/m|2026-12-15",
-   "title": "PPI m/m",
+   "key": "USD|Final GDP q/q|2026-12-23",
+   "title": "Final GDP q/q",
    "country": "USD",
    "impact": "High",
-   "date": "2026-12-15",
-   "day": "Tue",
-   "clock": "2:30 PM",
-   "time": "2026-12-15T14:30:00+01:00",
-   "forecast": "-0.1%",
-   "previous": "0.3%",
-   "actual": "",
-   "moves": []
-  },
-  {
-   "key": "CAD|BOC Gov Macklem Speaks|2026-12-15",
-   "title": "BOC Gov Macklem Speaks",
-   "country": "CAD",
-   "impact": "Medium",
-   "date": "2026-12-15",
-   "day": "Tue",
-   "clock": "8:20 PM",
-   "time": "2026-12-15T20:20:00+01:00",
-   "forecast": "",
-   "previous": "",
-   "actual": "",
-   "moves": []
-  },
-  {
-   "key": "GBP|CPI y/y|2026-12-16",
-   "title": "CPI y/y",
-   "country": "GBP",
-   "impact": "High",
-   "date": "2026-12-16",
-   "day": "Wed",
-   "clock": "8:00 AM",
-   "time": "2026-12-16T08:00:00+01:00",
-   "forecast": "3.7%",
-   "previous": "3.6%",
-   "actual": "",
-   "moves": [
-    "GBPUSD"
-   ]
-  },
-  {
-   "key": "EUR|French Flash Manufacturing PMI|2026-12-16",
-   "title": "French Flash Manufacturing PMI",
-   "country": "EUR",
-   "impact": "Medium",
-   "date": "2026-12-16",
-   "day": "Wed",
-   "clock": "9:15 AM",
-   "time": "2026-12-16T09:15:00+01:00",
-   "forecast": "47.9",
-   "previous": "47.9",
-   "actual": "",
-   "moves": []
-  },
-  {
-   "key": "EUR|French Flash Services PMI|2026-12-16",
-   "title": "French Flash Services PMI",
-   "country": "EUR",
-   "impact": "Medium",
-   "date": "2026-12-16",
-   "day": "Wed",
-   "clock": "9:15 AM",
-   "time": "2026-12-16T09:15:00+01:00",
-   "forecast": "48.1",
-   "previous": "46.6",
-   "actual": "",
-   "moves": []
-  },
-  {
-   "key": "EUR|German Flash Manufacturing PMI|2026-12-16",
-   "title": "German Flash Manufacturing PMI",
-   "country": "EUR",
-   "impact": "Medium",
-   "date": "2026-12-16",
-   "day": "Wed",
-   "clock": "9:30 AM",
-   "time": "2026-12-16T09:30:00+01:00",
-   "forecast": "54.8",
-   "previous": "55.0",
-   "actual": "",
-   "moves": []
-  },
-  {
-   "key": "EUR|German Flash Services PMI|2026-12-16",
-   "title": "German Flash Services PMI",
-   "country": "EUR",
-   "impact": "Medium",
-   "date": "2026-12-16",
-   "day": "Wed",
-   "clock": "9:30 AM",
-   "time": "2026-12-16T09:30:00+01:00",
-   "forecast": "54.6",
-   "previous": "54.0",
-   "actual": "",
-   "moves": []
-  },
-  {
-   "key": "GBP|Flash Manufacturing PMI|2026-12-16",
-   "title": "Flash Manufacturing PMI",
-   "country": "GBP",
-   "impact": "Medium",
-   "date": "2026-12-16",
-   "day": "Wed",
-   "clock": "10:30 AM",
-   "time": "2026-12-16T10:30:00+01:00",
-   "forecast": "52.9",
-   "previous": "52.7",
-   "actual": "",
-   "moves": []
-  },
-  {
-   "key": "GBP|Flash Services PMI|2026-12-16",
-   "title": "Flash Services PMI",
-   "country": "GBP",
-   "impact": "Medium",
-   "date": "2026-12-16",
-   "day": "Wed",
-   "clock": "10:30 AM",
-   "time": "2026-12-16T10:30:00+01:00",
-   "forecast": "53.0",
-   "previous": "52.0",
-   "actual": "",
-   "moves": []
-  },
-  {
-   "key": "USD|Core Retail Sales m/m|2026-12-16",
-   "title": "Core Retail Sales m/m",
-   "country": "USD",
-   "impact": "High",
-   "date": "2026-12-16",
+   "date": "2026-12-23",
    "day": "Wed",
    "clock": "2:30 PM",
-   "time": "2026-12-16T14:30:00+01:00",
-   "forecast": "-0.1%",
-   "previous": "0.6%",
+   "time": "2026-12-23T14:30:00+01:00",
+   "forecast": "4.3%",
+   "previous": "4.3%",
    "actual": "",
    "moves": [
     "US100",
@@ -379,320 +207,48 @@
    ]
   },
   {
-   "key": "USD|Retail Sales m/m|2026-12-16",
-   "title": "Retail Sales m/m",
-   "country": "USD",
-   "impact": "High",
-   "date": "2026-12-16",
-   "day": "Wed",
-   "clock": "2:30 PM",
-   "time": "2026-12-16T14:30:00+01:00",
-   "forecast": "0.0%",
-   "previous": "0.2%",
-   "actual": "",
-   "moves": []
-  },
-  {
-   "key": "NZD|GDP q/q|2026-12-16",
-   "title": "GDP q/q",
-   "country": "NZD",
-   "impact": "High",
-   "date": "2026-12-16",
-   "day": "Wed",
-   "clock": "10:45 PM",
-   "time": "2026-12-16T22:45:00+01:00",
-   "forecast": "0.5%",
-   "previous": "0.2%",
-   "actual": "",
-   "moves": [
-    "NZDUSD"
-   ]
-  },
-  {
-   "key": "AUD|Employment Change|2026-12-17",
-   "title": "Employment Change",
-   "country": "AUD",
-   "impact": "High",
-   "date": "2026-12-17",
-   "day": "Thu",
-   "clock": "1:30 AM",
-   "time": "2026-12-17T01:30:00+01:00",
-   "forecast": "21.5K",
-   "previous": "-43.5K",
-   "actual": "",
-   "moves": [
-    "AUDUSD"
-   ]
-  },
-  {
-   "key": "AUD|Unemployment Rate|2026-12-17",
-   "title": "Unemployment Rate",
-   "country": "AUD",
-   "impact": "High",
-   "date": "2026-12-17",
-   "day": "Thu",
-   "clock": "1:30 AM",
-   "time": "2026-12-17T01:30:00+01:00",
-   "forecast": "4.9%",
-   "previous": "4.9%",
-   "actual": "",
-   "moves": [
-    "AUDUSD"
-   ]
-  },
-  {
-   "key": "EUR|EU Economic Summit|2026-12-17",
-   "title": "EU Economic Summit",
-   "country": "EUR",
-   "impact": "Medium",
-   "date": "2026-12-17",
-   "day": "Thu",
-   "clock": "12:15 PM",
-   "time": "2026-12-17T12:15:00+01:00",
-   "forecast": "",
-   "previous": "",
-   "actual": "",
-   "moves": []
-  },
-  {
-   "key": "GBP|Monetary Policy Summary|2026-12-17",
-   "title": "Monetary Policy Summary",
-   "country": "GBP",
-   "impact": "High",
-   "date": "2026-12-17",
-   "day": "Thu",
-   "clock": "1:00 PM",
-   "time": "2026-12-17T13:00:00+01:00",
-   "forecast": "",
-   "previous": "",
-   "actual": "",
-   "moves": []
-  },
-  {
-   "key": "GBP|MPC Official Bank Rate Votes|2026-12-17",
-   "title": "MPC Official Bank Rate Votes",
-   "country": "GBP",
-   "impact": "High",
-   "date": "2026-12-17",
-   "day": "Thu",
-   "clock": "1:00 PM",
-   "time": "2026-12-17T13:00:00+01:00",
-   "forecast": "5-0-4",
-   "previous": "9-0-0",
-   "actual": "4.00%",
-   "moves": [
-    "GBPUSD"
-   ]
-  },
-  {
-   "key": "GBP|Official Bank Rate|2026-12-17",
-   "title": "Official Bank Rate",
-   "country": "GBP",
-   "impact": "High",
-   "date": "2026-12-17",
-   "day": "Thu",
-   "clock": "1:00 PM",
-   "time": "2026-12-17T13:00:00+01:00",
-   "forecast": "4.25%",
-   "previous": "4.00%",
-   "actual": "4.00%",
-   "moves": []
-  },
-  {
-   "key": "EUR|Main Refinancing Rate|2026-12-17",
-   "title": "Main Refinancing Rate",
-   "country": "EUR",
-   "impact": "High",
-   "date": "2026-12-17",
-   "day": "Thu",
-   "clock": "2:15 PM",
-   "time": "2026-12-17T14:15:00+01:00",
-   "forecast": "2.90%",
-   "previous": "2.65%",
-   "actual": "",
-   "moves": [
-    "GER40",
-    "EURUSD"
-   ]
-  },
-  {
-   "key": "EUR|Monetary Policy Statement|2026-12-17",
-   "title": "Monetary Policy Statement",
-   "country": "EUR",
-   "impact": "High",
-   "date": "2026-12-17",
-   "day": "Thu",
-   "clock": "2:15 PM",
-   "time": "2026-12-17T14:15:00+01:00",
-   "forecast": "",
-   "previous": "",
-   "actual": "",
-   "moves": []
-  },
-  {
-   "key": "USD|Philly Fed Manufacturing Index|2026-12-17",
-   "title": "Philly Fed Manufacturing Index",
+   "key": "USD|Final GDP Price Index q/q|2026-12-23",
+   "title": "Final GDP Price Index q/q",
    "country": "USD",
    "impact": "Medium",
-   "date": "2026-12-17",
-   "day": "Thu",
+   "date": "2026-12-23",
+   "day": "Wed",
    "clock": "2:30 PM",
-   "time": "2026-12-17T14:30:00+01:00",
-   "forecast": "12.3",
-   "previous": "6.3",
+   "time": "2026-12-23T14:30:00+01:00",
+   "forecast": "1.9%",
+   "previous": "1.9%",
    "actual": "",
    "moves": []
   },
   {
-   "key": "EUR|ECB Press Conference|2026-12-17",
-   "title": "ECB Press Conference",
-   "country": "EUR",
-   "impact": "High",
-   "date": "2026-12-17",
-   "day": "Thu",
-   "clock": "2:45 PM",
-   "time": "2026-12-17T14:45:00+01:00",
-   "forecast": "",
-   "previous": "",
-   "actual": "",
-   "moves": []
-  },
-  {
-   "key": "JPY|BOJ Policy Rate|2026-12-18",
-   "title": "BOJ Policy Rate",
+   "key": "JPY|BOJ Gov Ueda Speaks|2026-12-24",
+   "title": "BOJ Gov Ueda Speaks",
    "country": "JPY",
    "impact": "High",
-   "date": "2026-12-18",
-   "day": "Fri",
-   "clock": "3:53 AM",
-   "time": "2026-12-18T03:53:00+01:00",
-   "forecast": "<1.50%",
-   "previous": "<1.25%",
+   "date": "2026-12-24",
+   "day": "Thu",
+   "clock": "2:05 AM",
+   "time": "2026-12-24T02:05:00+01:00",
+   "forecast": "",
+   "previous": "",
    "actual": "",
    "moves": [
     "USDJPY"
    ]
   },
   {
-   "key": "JPY|Monetary Policy Statement|2026-12-18",
-   "title": "Monetary Policy Statement",
+   "key": "JPY|Tokyo Core CPI y/y|2026-12-25",
+   "title": "Tokyo Core CPI y/y",
    "country": "JPY",
-   "impact": "High",
-   "date": "2026-12-18",
-   "day": "Fri",
-   "clock": "3:53 AM",
-   "time": "2026-12-18T03:53:00+01:00",
-   "forecast": "",
-   "previous": "",
-   "actual": "",
-   "moves": []
-  },
-  {
-   "key": "JPY|BOJ Press Conference|2026-12-18",
-   "title": "BOJ Press Conference",
-   "country": "JPY",
-   "impact": "High",
-   "date": "2026-12-18",
-   "day": "Fri",
-   "clock": "7:30 AM",
-   "time": "2026-12-18T07:30:00+01:00",
-   "forecast": "",
-   "previous": "",
-   "actual": "",
-   "moves": []
-  },
-  {
-   "key": "GBP|Retail Sales m/m|2026-12-18",
-   "title": "Retail Sales m/m",
-   "country": "GBP",
    "impact": "Medium",
-   "date": "2026-12-18",
+   "date": "2026-12-25",
    "day": "Fri",
-   "clock": "8:00 AM",
-   "time": "2026-12-18T08:00:00+01:00",
-   "forecast": "-0.3%",
-   "previous": "0.7%",
+   "clock": "12:30 AM",
+   "time": "2026-12-25T00:30:00+01:00",
+   "forecast": "3.2%",
+   "previous": "2.9%",
    "actual": "",
    "moves": []
-  },
-  {
-   "key": "EUR|EU Economic Summit|2026-12-18",
-   "title": "EU Economic Summit",
-   "country": "EUR",
-   "impact": "Medium",
-   "date": "2026-12-18",
-   "day": "Fri",
-   "clock": "12:15 PM",
-   "time": "2026-12-18T12:15:00+01:00",
-   "forecast": "",
-   "previous": "",
-   "actual": "",
-   "moves": []
-  },
-  {
-   "key": "USD|Revised UoM Consumer Sentiment|2026-12-18",
-   "title": "Revised UoM Consumer Sentiment",
-   "country": "USD",
-   "impact": "Medium",
-   "date": "2026-12-18",
-   "day": "Fri",
-   "clock": "4:00 PM",
-   "time": "2026-12-18T16:00:00+01:00",
-   "forecast": "55.8",
-   "previous": "55.7",
-   "actual": "",
-   "moves": []
-  },
-  {
-   "key": "USD|Revised UoM Inflation Expectations|2026-12-18",
-   "title": "Revised UoM Inflation Expectations",
-   "country": "USD",
-   "impact": "Medium",
-   "date": "2026-12-18",
-   "day": "Fri",
-   "clock": "4:00 PM",
-   "time": "2026-12-18T16:00:00+01:00",
-   "forecast": "",
-   "previous": "3.5%",
-   "actual": "",
-   "moves": [
-    "US100",
-    "US500",
-    "US30",
-    "GER40",
-    "EURUSD",
-    "GBPUSD",
-    "USDJPY",
-    "AUDUSD",
-    "USDCAD",
-    "USDCHF",
-    "NZDUSD",
-    "XAUUSD",
-    "XAGUSD",
-    "USOIL",
-    "BTC",
-    "ETH",
-    "NVDA",
-    "AAPL",
-    "MSFT",
-    "AMZN",
-    "GOOGL",
-    "META",
-    "AVGO",
-    "TSLA",
-    "BRKB",
-    "JPM",
-    "LLY",
-    "V",
-    "MA",
-    "WMT",
-    "ORCL",
-    "NFLX",
-    "XOM",
-    "COST",
-    "AMD",
-    "PLTR"
-   ]
   }
  ],
  "days": [
@@ -704,20 +260,20 @@
  ],
  "week": "Dec 21 \u2013 Dec 25, 2026",
  "monday": "2026-12-21",
- "updated": "Sun Dec 20, 3:38 AM WAT",
+ "updated": "Sun Dec 20, 9:51 PM WAT",
  "big_picture": {
-  "text": "Rate decisions: BoE & ECB Thu, BoJ Fri. US inflation Tue.",
+  "text": "US inflation Wed.",
   "chips": [
    {
-    "label": "Canada CPI m/m",
-    "when": "Mon 2:30 PM"
+    "label": "US Core PCE Price Index m/m",
+    "when": "Wed 2:30 PM"
    },
    {
-    "label": "US Core PPI m/m",
-    "when": "Tue 2:30 PM"
+    "label": "US Final GDP q/q",
+    "when": "Wed 2:30 PM"
    },
    {
-    "label": "US Core Retail Sales m/m",
+    "label": "Canada GDP m/m",
     "when": "Wed 2:30 PM"
    }
   ]
@@ -740,17 +296,17 @@
    ],
    "last_week": 5.75,
    "week_so_far": null,
-   "headline": "Core PPI m/m \u00b7 Tue",
-   "oneliner": "All eyes on Core PPI m/m.",
-   "story": "US100 moved +5.8% last week. The big one this week is Core PPI m/m on Tue at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for US100. Softer than expected: bullish.",
+   "headline": "Core PCE Price Index m/m \u00b7 Wed",
+   "oneliner": "All eyes on Core PCE Price Index m/m.",
+   "story": "US100 moved +5.8% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for US100. Softer than expected: bullish.",
    "drivers": [],
    "events": [
     {
-     "event": "Core PPI m/m",
+     "event": "Core PCE Price Index m/m",
      "country": "USD",
-     "day": "Tue",
+     "day": "Wed",
      "clock": "2:30 PM",
-     "time": "2026-12-15T14:30:00+01:00",
+     "time": "2026-12-23T14:30:00+01:00",
      "forecast": "0.2%",
      "previous": "0.3%",
      "impact": "High",
@@ -766,42 +322,16 @@
       "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
      },
      "outcome": null,
-     "key": "USD|Core PPI m/m|2026-12-15",
-     "related": [
-      "PPI m/m"
-     ]
+     "key": "USD|Core PCE Price Index m/m|2026-12-23"
     },
     {
-     "event": "Revised UoM Inflation Expectations",
-     "country": "USD",
-     "day": "Fri",
-     "clock": "4:00 PM",
-     "time": "2026-12-18T16:00:00+01:00",
-     "forecast": "",
-     "previous": "3.5%",
-     "impact": "Medium",
-     "strength": 1.0,
-     "hot": {
-      "label": "hotter than expected",
-      "effect": "Bearish",
-      "why": "Raises the odds the Fed keeps rates high, which hits tech hardest."
-     },
-     "soft": {
-      "label": "softer than expected",
-      "effect": "Bullish",
-      "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
-     },
-     "outcome": null,
-     "key": "USD|Revised UoM Inflation Expectations|2026-12-18"
-    },
-    {
-     "event": "Core Retail Sales m/m",
+     "event": "Final GDP q/q",
      "country": "USD",
      "day": "Wed",
      "clock": "2:30 PM",
-     "time": "2026-12-16T14:30:00+01:00",
-     "forecast": "-0.1%",
-     "previous": "0.6%",
+     "time": "2026-12-23T14:30:00+01:00",
+     "forecast": "4.3%",
+     "previous": "4.3%",
      "impact": "High",
      "strength": 0.4,
      "hot": {
@@ -815,10 +345,7 @@
       "why": "A weaker economy hurts profits."
      },
      "outcome": null,
-     "key": "USD|Core Retail Sales m/m|2026-12-16",
-     "related": [
-      "Retail Sales m/m"
-     ]
+     "key": "USD|Final GDP q/q|2026-12-23"
     }
    ],
    "notes": [],
@@ -834,17 +361,17 @@
    ],
    "last_week": 3.33,
    "week_so_far": null,
-   "headline": "Core PPI m/m \u00b7 Tue",
-   "oneliner": "All eyes on Core PPI m/m.",
-   "story": "US500 moved +3.3% last week. The big one this week is Core PPI m/m on Tue at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for US500. Softer than expected: bullish.",
+   "headline": "Core PCE Price Index m/m \u00b7 Wed",
+   "oneliner": "All eyes on Core PCE Price Index m/m.",
+   "story": "US500 moved +3.3% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for US500. Softer than expected: bullish.",
    "drivers": [],
    "events": [
     {
-     "event": "Core PPI m/m",
+     "event": "Core PCE Price Index m/m",
      "country": "USD",
-     "day": "Tue",
+     "day": "Wed",
      "clock": "2:30 PM",
-     "time": "2026-12-15T14:30:00+01:00",
+     "time": "2026-12-23T14:30:00+01:00",
      "forecast": "0.2%",
      "previous": "0.3%",
      "impact": "High",
@@ -860,42 +387,16 @@
       "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
      },
      "outcome": null,
-     "key": "USD|Core PPI m/m|2026-12-15",
-     "related": [
-      "PPI m/m"
-     ]
+     "key": "USD|Core PCE Price Index m/m|2026-12-23"
     },
     {
-     "event": "Revised UoM Inflation Expectations",
-     "country": "USD",
-     "day": "Fri",
-     "clock": "4:00 PM",
-     "time": "2026-12-18T16:00:00+01:00",
-     "forecast": "",
-     "previous": "3.5%",
-     "impact": "Medium",
-     "strength": 1.0,
-     "hot": {
-      "label": "hotter than expected",
-      "effect": "Bearish",
-      "why": "Raises the odds the Fed keeps rates high, which hits stocks hardest."
-     },
-     "soft": {
-      "label": "softer than expected",
-      "effect": "Bullish",
-      "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
-     },
-     "outcome": null,
-     "key": "USD|Revised UoM Inflation Expectations|2026-12-18"
-    },
-    {
-     "event": "Core Retail Sales m/m",
+     "event": "Final GDP q/q",
      "country": "USD",
      "day": "Wed",
      "clock": "2:30 PM",
-     "time": "2026-12-16T14:30:00+01:00",
-     "forecast": "-0.1%",
-     "previous": "0.6%",
+     "time": "2026-12-23T14:30:00+01:00",
+     "forecast": "4.3%",
+     "previous": "4.3%",
      "impact": "High",
      "strength": 0.4,
      "hot": {
@@ -909,10 +410,7 @@
       "why": "A weaker economy hurts profits."
      },
      "outcome": null,
-     "key": "USD|Core Retail Sales m/m|2026-12-16",
-     "related": [
-      "Retail Sales m/m"
-     ]
+     "key": "USD|Final GDP q/q|2026-12-23"
     }
    ],
    "notes": [],
@@ -928,17 +426,17 @@
    ],
    "last_week": 1.19,
    "week_so_far": null,
-   "headline": "Core PPI m/m \u00b7 Tue",
-   "oneliner": "All eyes on Core PPI m/m.",
-   "story": "US30 moved +1.2% last week. The big one this week is Core PPI m/m on Tue at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for US30. Softer than expected: bullish.",
+   "headline": "Core PCE Price Index m/m \u00b7 Wed",
+   "oneliner": "All eyes on Core PCE Price Index m/m.",
+   "story": "US30 moved +1.2% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for US30. Softer than expected: bullish.",
    "drivers": [],
    "events": [
     {
-     "event": "Core PPI m/m",
+     "event": "Core PCE Price Index m/m",
      "country": "USD",
-     "day": "Tue",
+     "day": "Wed",
      "clock": "2:30 PM",
-     "time": "2026-12-15T14:30:00+01:00",
+     "time": "2026-12-23T14:30:00+01:00",
      "forecast": "0.2%",
      "previous": "0.3%",
      "impact": "High",
@@ -954,42 +452,16 @@
       "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
      },
      "outcome": null,
-     "key": "USD|Core PPI m/m|2026-12-15",
-     "related": [
-      "PPI m/m"
-     ]
+     "key": "USD|Core PCE Price Index m/m|2026-12-23"
     },
     {
-     "event": "Revised UoM Inflation Expectations",
-     "country": "USD",
-     "day": "Fri",
-     "clock": "4:00 PM",
-     "time": "2026-12-18T16:00:00+01:00",
-     "forecast": "",
-     "previous": "3.5%",
-     "impact": "Medium",
-     "strength": 0.7,
-     "hot": {
-      "label": "hotter than expected",
-      "effect": "Bearish",
-      "why": "Raises the odds the Fed keeps rates high, which hits stocks hardest."
-     },
-     "soft": {
-      "label": "softer than expected",
-      "effect": "Bullish",
-      "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
-     },
-     "outcome": null,
-     "key": "USD|Revised UoM Inflation Expectations|2026-12-18"
-    },
-    {
-     "event": "Core Retail Sales m/m",
+     "event": "Final GDP q/q",
      "country": "USD",
      "day": "Wed",
      "clock": "2:30 PM",
-     "time": "2026-12-16T14:30:00+01:00",
-     "forecast": "-0.1%",
-     "previous": "0.6%",
+     "time": "2026-12-23T14:30:00+01:00",
+     "forecast": "4.3%",
+     "previous": "4.3%",
      "impact": "High",
      "strength": 0.27999999999999997,
      "hot": {
@@ -1003,10 +475,7 @@
       "why": "A weaker economy hurts profits."
      },
      "outcome": null,
-     "key": "USD|Core Retail Sales m/m|2026-12-16",
-     "related": [
-      "Retail Sales m/m"
-     ]
+     "key": "USD|Final GDP q/q|2026-12-23"
     }
    ],
    "notes": [],
@@ -1022,44 +491,17 @@
    ],
    "last_week": 0.59,
    "week_so_far": null,
-   "headline": "Main Refinancing Rate \u00b7 Thu",
-   "oneliner": "All eyes on Main Refinancing Rate.",
-   "story": "GER40 moved +0.6% last week. The big one this week is Main Refinancing Rate on Thu at 2:15 PM WAT (forecast 2.90%). Higher than forecast: bearish for GER40. Lower than forecast: bullish.",
+   "headline": "Core PCE Price Index m/m \u00b7 Wed",
+   "oneliner": "All eyes on Core PCE Price Index m/m.",
+   "story": "GER40 moved +0.6% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: mildly bearish for GER40. Softer than expected: mildly bullish.",
    "drivers": [],
    "events": [
     {
-     "event": "Main Refinancing Rate",
-     "country": "EUR",
-     "day": "Thu",
-     "clock": "2:15 PM",
-     "time": "2026-12-17T14:15:00+01:00",
-     "forecast": "2.90%",
-     "previous": "2.65%",
-     "impact": "High",
-     "strength": 0.8,
-     "hot": {
-      "label": "higher than forecast",
-      "effect": "Bearish",
-      "why": "Raises the odds the ECB keeps rates high, which hits stocks hardest."
-     },
-     "soft": {
-      "label": "lower than forecast",
-      "effect": "Bullish",
-      "why": "Eases pressure on the ECB to keep rates high, which helps stocks."
-     },
-     "outcome": null,
-     "key": "EUR|Main Refinancing Rate|2026-12-17",
-     "related": [
-      "Monetary Policy Statement",
-      "ECB Press Conference"
-     ]
-    },
-    {
-     "event": "Core PPI m/m",
+     "event": "Core PCE Price Index m/m",
      "country": "USD",
-     "day": "Tue",
+     "day": "Wed",
      "clock": "2:30 PM",
-     "time": "2026-12-15T14:30:00+01:00",
+     "time": "2026-12-23T14:30:00+01:00",
      "forecast": "0.2%",
      "previous": "0.3%",
      "impact": "High",
@@ -1075,42 +517,16 @@
       "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
      },
      "outcome": null,
-     "key": "USD|Core PPI m/m|2026-12-15",
-     "related": [
-      "PPI m/m"
-     ]
+     "key": "USD|Core PCE Price Index m/m|2026-12-23"
     },
     {
-     "event": "Revised UoM Inflation Expectations",
-     "country": "USD",
-     "day": "Fri",
-     "clock": "4:00 PM",
-     "time": "2026-12-18T16:00:00+01:00",
-     "forecast": "",
-     "previous": "3.5%",
-     "impact": "Medium",
-     "strength": 0.4,
-     "hot": {
-      "label": "hotter than expected",
-      "effect": "Mildly bearish",
-      "why": "Raises the odds the Fed keeps rates high, which hits stocks hardest."
-     },
-     "soft": {
-      "label": "softer than expected",
-      "effect": "Mildly bullish",
-      "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
-     },
-     "outcome": null,
-     "key": "USD|Revised UoM Inflation Expectations|2026-12-18"
-    },
-    {
-     "event": "Core Retail Sales m/m",
+     "event": "Final GDP q/q",
      "country": "USD",
      "day": "Wed",
      "clock": "2:30 PM",
-     "time": "2026-12-16T14:30:00+01:00",
-     "forecast": "-0.1%",
-     "previous": "0.6%",
+     "time": "2026-12-23T14:30:00+01:00",
+     "forecast": "4.3%",
+     "previous": "4.3%",
      "impact": "High",
      "strength": 0.16000000000000003,
      "hot": {
@@ -1124,10 +540,7 @@
       "why": "A weaker economy hurts profits."
      },
      "outcome": null,
-     "key": "USD|Core Retail Sales m/m|2026-12-16",
-     "related": [
-      "Retail Sales m/m"
-     ]
+     "key": "USD|Final GDP q/q|2026-12-23"
     }
    ],
    "notes": [],
@@ -1144,17 +557,17 @@
    ],
    "last_week": -0.86,
    "week_so_far": null,
-   "headline": "Core PPI m/m \u00b7 Tue",
-   "oneliner": "All eyes on Core PPI m/m.",
-   "story": "EUR/USD moved \u22120.9% last week. The big one this week is Core PPI m/m on Tue at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for EUR/USD. Softer than expected: bullish.",
+   "headline": "Core PCE Price Index m/m \u00b7 Wed",
+   "oneliner": "All eyes on Core PCE Price Index m/m.",
+   "story": "EUR/USD moved \u22120.9% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for EUR/USD. Softer than expected: bullish.",
    "drivers": [],
    "events": [
     {
-     "event": "Core PPI m/m",
+     "event": "Core PCE Price Index m/m",
      "country": "USD",
-     "day": "Tue",
+     "day": "Wed",
      "clock": "2:30 PM",
-     "time": "2026-12-15T14:30:00+01:00",
+     "time": "2026-12-23T14:30:00+01:00",
      "forecast": "0.2%",
      "previous": "0.3%",
      "impact": "High",
@@ -1170,19 +583,16 @@
       "why": "Weakens the USD: the Fed looks softer on rates."
      },
      "outcome": null,
-     "key": "USD|Core PPI m/m|2026-12-15",
-     "related": [
-      "PPI m/m"
-     ]
+     "key": "USD|Core PCE Price Index m/m|2026-12-23"
     },
     {
-     "event": "Core Retail Sales m/m",
+     "event": "Final GDP q/q",
      "country": "USD",
      "day": "Wed",
      "clock": "2:30 PM",
-     "time": "2026-12-16T14:30:00+01:00",
-     "forecast": "-0.1%",
-     "previous": "0.6%",
+     "time": "2026-12-23T14:30:00+01:00",
+     "forecast": "4.3%",
+     "previous": "4.3%",
      "impact": "High",
      "strength": 1,
      "hot": {
@@ -1196,60 +606,7 @@
       "why": "Weakens the USD: the Fed looks softer on rates."
      },
      "outcome": null,
-     "key": "USD|Core Retail Sales m/m|2026-12-16",
-     "related": [
-      "Retail Sales m/m"
-     ]
-    },
-    {
-     "event": "Main Refinancing Rate",
-     "country": "EUR",
-     "day": "Thu",
-     "clock": "2:15 PM",
-     "time": "2026-12-17T14:15:00+01:00",
-     "forecast": "2.90%",
-     "previous": "2.65%",
-     "impact": "High",
-     "strength": 1,
-     "hot": {
-      "label": "higher than forecast",
-      "effect": "Bullish",
-      "why": "Strengthens the EUR: the ECB looks tougher on rates."
-     },
-     "soft": {
-      "label": "lower than forecast",
-      "effect": "Bearish",
-      "why": "Weakens the EUR: the ECB looks softer on rates."
-     },
-     "outcome": null,
-     "key": "EUR|Main Refinancing Rate|2026-12-17",
-     "related": [
-      "Monetary Policy Statement",
-      "ECB Press Conference"
-     ]
-    },
-    {
-     "event": "Revised UoM Inflation Expectations",
-     "country": "USD",
-     "day": "Fri",
-     "clock": "4:00 PM",
-     "time": "2026-12-18T16:00:00+01:00",
-     "forecast": "",
-     "previous": "3.5%",
-     "impact": "Medium",
-     "strength": 1,
-     "hot": {
-      "label": "hotter than expected",
-      "effect": "Bearish",
-      "why": "Strengthens the USD: the Fed looks tougher on rates."
-     },
-     "soft": {
-      "label": "softer than expected",
-      "effect": "Bullish",
-      "why": "Weakens the USD: the Fed looks softer on rates."
-     },
-     "outcome": null,
-     "key": "USD|Revised UoM Inflation Expectations|2026-12-18"
+     "key": "USD|Final GDP q/q|2026-12-23"
     }
    ],
    "notes": [],
@@ -1266,40 +623,17 @@
    ],
    "last_week": -1.05,
    "week_so_far": null,
-   "headline": "Unemployment Rate \u00b7 Tue",
-   "oneliner": "All eyes on Unemployment Rate.",
-   "story": "GBP/USD moved \u22121.1% last week. The big one this week is Unemployment Rate on Tue at 8:00 AM WAT (forecast 4.6%). Better than expected (fewer jobless): bullish for GBP/USD. Worse than expected (more jobless): bearish.",
+   "headline": "Core PCE Price Index m/m \u00b7 Wed",
+   "oneliner": "All eyes on Core PCE Price Index m/m.",
+   "story": "GBP/USD moved \u22121.1% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for GBP/USD. Softer than expected: bullish.",
    "drivers": [],
    "events": [
     {
-     "event": "Unemployment Rate",
-     "country": "GBP",
-     "day": "Tue",
-     "clock": "8:00 AM",
-     "time": "2026-12-15T08:00:00+01:00",
-     "forecast": "4.6%",
-     "previous": "4.6%",
-     "impact": "High",
-     "strength": 1,
-     "hot": {
-      "label": "better than expected (fewer jobless)",
-      "effect": "Bullish",
-      "why": "Strengthens the GBP: the Bank of England looks tougher on rates."
-     },
-     "soft": {
-      "label": "worse than expected (more jobless)",
-      "effect": "Bearish",
-      "why": "Weakens the GBP: the Bank of England looks softer on rates."
-     },
-     "outcome": null,
-     "key": "GBP|Unemployment Rate|2026-12-15"
-    },
-    {
-     "event": "Core PPI m/m",
+     "event": "Core PCE Price Index m/m",
      "country": "USD",
-     "day": "Tue",
+     "day": "Wed",
      "clock": "2:30 PM",
-     "time": "2026-12-15T14:30:00+01:00",
+     "time": "2026-12-23T14:30:00+01:00",
      "forecast": "0.2%",
      "previous": "0.3%",
      "impact": "High",
@@ -1315,42 +649,16 @@
       "why": "Weakens the USD: the Fed looks softer on rates."
      },
      "outcome": null,
-     "key": "USD|Core PPI m/m|2026-12-15",
-     "related": [
-      "PPI m/m"
-     ]
+     "key": "USD|Core PCE Price Index m/m|2026-12-23"
     },
     {
-     "event": "CPI y/y",
-     "country": "GBP",
-     "day": "Wed",
-     "clock": "8:00 AM",
-     "time": "2026-12-16T08:00:00+01:00",
-     "forecast": "3.7%",
-     "previous": "3.6%",
-     "impact": "High",
-     "strength": 1,
-     "hot": {
-      "label": "hotter than expected",
-      "effect": "Bullish",
-      "why": "Strengthens the GBP: the Bank of England looks tougher on rates."
-     },
-     "soft": {
-      "label": "softer than expected",
-      "effect": "Bearish",
-      "why": "Weakens the GBP: the Bank of England looks softer on rates."
-     },
-     "outcome": null,
-     "key": "GBP|CPI y/y|2026-12-16"
-    },
-    {
-     "event": "Core Retail Sales m/m",
+     "event": "Final GDP q/q",
      "country": "USD",
      "day": "Wed",
      "clock": "2:30 PM",
-     "time": "2026-12-16T14:30:00+01:00",
-     "forecast": "-0.1%",
-     "previous": "0.6%",
+     "time": "2026-12-23T14:30:00+01:00",
+     "forecast": "4.3%",
+     "previous": "4.3%",
      "impact": "High",
      "strength": 1,
      "hot": {
@@ -1364,59 +672,7 @@
       "why": "Weakens the USD: the Fed looks softer on rates."
      },
      "outcome": null,
-     "key": "USD|Core Retail Sales m/m|2026-12-16",
-     "related": [
-      "Retail Sales m/m"
-     ]
-    },
-    {
-     "event": "MPC Official Bank Rate Votes",
-     "country": "GBP",
-     "day": "Thu",
-     "clock": "1:00 PM",
-     "time": "2026-12-17T13:00:00+01:00",
-     "forecast": "5-0-4",
-     "previous": "9-0-0",
-     "impact": "High",
-     "strength": 1,
-     "hot": {
-      "label": "higher than forecast",
-      "effect": "Bullish",
-      "why": "Strengthens the GBP: the Bank of England looks tougher on rates."
-     },
-     "soft": {
-      "label": "lower than forecast",
-      "effect": "Bearish",
-      "why": "Weakens the GBP: the Bank of England looks softer on rates."
-     },
-     "outcome": null,
-     "key": "GBP|MPC Official Bank Rate Votes|2026-12-17",
-     "related": [
-      "Official Bank Rate"
-     ]
-    },
-    {
-     "event": "Revised UoM Inflation Expectations",
-     "country": "USD",
-     "day": "Fri",
-     "clock": "4:00 PM",
-     "time": "2026-12-18T16:00:00+01:00",
-     "forecast": "",
-     "previous": "3.5%",
-     "impact": "Medium",
-     "strength": 1,
-     "hot": {
-      "label": "hotter than expected",
-      "effect": "Bearish",
-      "why": "Strengthens the USD: the Fed looks tougher on rates."
-     },
-     "soft": {
-      "label": "softer than expected",
-      "effect": "Bullish",
-      "why": "Weakens the USD: the Fed looks softer on rates."
-     },
-     "outcome": null,
-     "key": "USD|Revised UoM Inflation Expectations|2026-12-18"
+     "key": "USD|Final GDP q/q|2026-12-23"
     }
    ],
    "notes": [],
@@ -1433,17 +689,17 @@
    ],
    "last_week": -0.04,
    "week_so_far": null,
-   "headline": "Core PPI m/m \u00b7 Tue",
-   "oneliner": "All eyes on Core PPI m/m.",
-   "story": "USD/JPY moved \u22120.0% last week. The big one this week is Core PPI m/m on Tue at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bullish for USD/JPY. Softer than expected: bearish.",
+   "headline": "Core PCE Price Index m/m \u00b7 Wed",
+   "oneliner": "All eyes on Core PCE Price Index m/m.",
+   "story": "USD/JPY moved \u22120.0% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bullish for USD/JPY. Softer than expected: bearish.",
    "drivers": [],
    "events": [
     {
-     "event": "Core PPI m/m",
+     "event": "Core PCE Price Index m/m",
      "country": "USD",
-     "day": "Tue",
+     "day": "Wed",
      "clock": "2:30 PM",
-     "time": "2026-12-15T14:30:00+01:00",
+     "time": "2026-12-23T14:30:00+01:00",
      "forecast": "0.2%",
      "previous": "0.3%",
      "impact": "High",
@@ -1459,19 +715,16 @@
       "why": "Weakens the USD: the Fed looks softer on rates."
      },
      "outcome": null,
-     "key": "USD|Core PPI m/m|2026-12-15",
-     "related": [
-      "PPI m/m"
-     ]
+     "key": "USD|Core PCE Price Index m/m|2026-12-23"
     },
     {
-     "event": "Core Retail Sales m/m",
+     "event": "Final GDP q/q",
      "country": "USD",
      "day": "Wed",
      "clock": "2:30 PM",
-     "time": "2026-12-16T14:30:00+01:00",
-     "forecast": "-0.1%",
-     "previous": "0.6%",
+     "time": "2026-12-23T14:30:00+01:00",
+     "forecast": "4.3%",
+     "previous": "4.3%",
      "impact": "High",
      "strength": 1,
      "hot": {
@@ -1485,60 +738,30 @@
       "why": "Weakens the USD: the Fed looks softer on rates."
      },
      "outcome": null,
-     "key": "USD|Core Retail Sales m/m|2026-12-16",
-     "related": [
-      "Retail Sales m/m"
-     ]
+     "key": "USD|Final GDP q/q|2026-12-23"
     },
     {
-     "event": "BOJ Policy Rate",
+     "event": "BOJ Gov Ueda Speaks",
      "country": "JPY",
-     "day": "Fri",
-     "clock": "3:53 AM",
-     "time": "2026-12-18T03:53:00+01:00",
-     "forecast": "<1.50%",
-     "previous": "<1.25%",
+     "day": "Thu",
+     "clock": "2:05 AM",
+     "time": "2026-12-24T02:05:00+01:00",
+     "forecast": "",
+     "previous": "",
      "impact": "High",
-     "strength": 1,
+     "strength": 0.45,
      "hot": {
-      "label": "higher than forecast",
+      "label": "hawkish (tough on inflation)",
       "effect": "Bearish",
       "why": "Strengthens the JPY: the Bank of Japan looks tougher on rates."
      },
      "soft": {
-      "label": "lower than forecast",
+      "label": "dovish (open to easier policy)",
       "effect": "Bullish",
       "why": "Weakens the JPY: the Bank of Japan looks softer on rates."
      },
      "outcome": null,
-     "key": "JPY|BOJ Policy Rate|2026-12-18",
-     "related": [
-      "Monetary Policy Statement",
-      "BOJ Press Conference"
-     ]
-    },
-    {
-     "event": "Revised UoM Inflation Expectations",
-     "country": "USD",
-     "day": "Fri",
-     "clock": "4:00 PM",
-     "time": "2026-12-18T16:00:00+01:00",
-     "forecast": "",
-     "previous": "3.5%",
-     "impact": "Medium",
-     "strength": 1,
-     "hot": {
-      "label": "hotter than expected",
-      "effect": "Bullish",
-      "why": "Strengthens the USD: the Fed looks tougher on rates."
-     },
-     "soft": {
-      "label": "softer than expected",
-      "effect": "Bearish",
-      "why": "Weakens the USD: the Fed looks softer on rates."
-     },
-     "outcome": null,
-     "key": "USD|Revised UoM Inflation Expectations|2026-12-18"
+     "key": "JPY|BOJ Gov Ueda Speaks|2026-12-24"
     }
    ],
    "notes": [],
@@ -1553,19 +776,19 @@
     "AUD",
     "USD"
    ],
-   "last_week": -0.47,
+   "last_week": -0.52,
    "week_so_far": null,
-   "headline": "Core PPI m/m \u00b7 Tue",
-   "oneliner": "All eyes on Core PPI m/m.",
-   "story": "AUD/USD moved \u22120.5% last week. The big one this week is Core PPI m/m on Tue at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for AUD/USD. Softer than expected: bullish.",
+   "headline": "Core PCE Price Index m/m \u00b7 Wed",
+   "oneliner": "All eyes on Core PCE Price Index m/m.",
+   "story": "AUD/USD moved \u22120.5% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for AUD/USD. Softer than expected: bullish.",
    "drivers": [],
    "events": [
     {
-     "event": "Core PPI m/m",
+     "event": "Core PCE Price Index m/m",
      "country": "USD",
-     "day": "Tue",
+     "day": "Wed",
      "clock": "2:30 PM",
-     "time": "2026-12-15T14:30:00+01:00",
+     "time": "2026-12-23T14:30:00+01:00",
      "forecast": "0.2%",
      "previous": "0.3%",
      "impact": "High",
@@ -1581,19 +804,16 @@
       "why": "Weakens the USD: the Fed looks softer on rates."
      },
      "outcome": null,
-     "key": "USD|Core PPI m/m|2026-12-15",
-     "related": [
-      "PPI m/m"
-     ]
+     "key": "USD|Core PCE Price Index m/m|2026-12-23"
     },
     {
-     "event": "Core Retail Sales m/m",
+     "event": "Final GDP q/q",
      "country": "USD",
      "day": "Wed",
      "clock": "2:30 PM",
-     "time": "2026-12-16T14:30:00+01:00",
-     "forecast": "-0.1%",
-     "previous": "0.6%",
+     "time": "2026-12-23T14:30:00+01:00",
+     "forecast": "4.3%",
+     "previous": "4.3%",
      "impact": "High",
      "strength": 1,
      "hot": {
@@ -1607,79 +827,7 @@
       "why": "Weakens the USD: the Fed looks softer on rates."
      },
      "outcome": null,
-     "key": "USD|Core Retail Sales m/m|2026-12-16",
-     "related": [
-      "Retail Sales m/m"
-     ]
-    },
-    {
-     "event": "Employment Change",
-     "country": "AUD",
-     "day": "Thu",
-     "clock": "1:30 AM",
-     "time": "2026-12-17T01:30:00+01:00",
-     "forecast": "21.5K",
-     "previous": "-43.5K",
-     "impact": "High",
-     "strength": 1,
-     "hot": {
-      "label": "stronger than expected",
-      "effect": "Bullish",
-      "why": "Strengthens the AUD: the RBA looks tougher on rates."
-     },
-     "soft": {
-      "label": "weaker than expected",
-      "effect": "Bearish",
-      "why": "Weakens the AUD: the RBA looks softer on rates."
-     },
-     "outcome": null,
-     "key": "AUD|Employment Change|2026-12-17"
-    },
-    {
-     "event": "Unemployment Rate",
-     "country": "AUD",
-     "day": "Thu",
-     "clock": "1:30 AM",
-     "time": "2026-12-17T01:30:00+01:00",
-     "forecast": "4.9%",
-     "previous": "4.9%",
-     "impact": "High",
-     "strength": 1,
-     "hot": {
-      "label": "better than expected (fewer jobless)",
-      "effect": "Bullish",
-      "why": "Strengthens the AUD: the RBA looks tougher on rates."
-     },
-     "soft": {
-      "label": "worse than expected (more jobless)",
-      "effect": "Bearish",
-      "why": "Weakens the AUD: the RBA looks softer on rates."
-     },
-     "outcome": null,
-     "key": "AUD|Unemployment Rate|2026-12-17"
-    },
-    {
-     "event": "Revised UoM Inflation Expectations",
-     "country": "USD",
-     "day": "Fri",
-     "clock": "4:00 PM",
-     "time": "2026-12-18T16:00:00+01:00",
-     "forecast": "",
-     "previous": "3.5%",
-     "impact": "Medium",
-     "strength": 1,
-     "hot": {
-      "label": "hotter than expected",
-      "effect": "Bearish",
-      "why": "Strengthens the USD: the Fed looks tougher on rates."
-     },
-     "soft": {
-      "label": "softer than expected",
-      "effect": "Bullish",
-      "why": "Weakens the USD: the Fed looks softer on rates."
-     },
-     "outcome": null,
-     "key": "USD|Revised UoM Inflation Expectations|2026-12-18"
+     "key": "USD|Final GDP q/q|2026-12-23"
     }
    ],
    "notes": [],
@@ -1694,46 +842,42 @@
     "USD",
     "CAD"
    ],
-   "last_week": 0.11,
+   "last_week": 0.13,
    "week_so_far": null,
-   "headline": "CPI m/m \u00b7 Mon",
-   "oneliner": "All eyes on CPI m/m.",
-   "story": "USD/CAD moved +0.1% last week. The big one this week is CPI m/m on Mon at 2:30 PM WAT (forecast -0.4%). Hotter than expected: bearish for USD/CAD. Softer than expected: bullish.",
+   "headline": "GDP m/m \u00b7 Wed",
+   "oneliner": "All eyes on GDP m/m.",
+   "story": "USD/CAD moved +0.1% last week. The big one this week is GDP m/m on Wed at 2:30 PM WAT (forecast 0.2%). Stronger than expected: bearish for USD/CAD. Weaker than expected: bullish.",
    "drivers": [],
    "events": [
     {
-     "event": "CPI m/m",
+     "event": "GDP m/m",
      "country": "CAD",
-     "day": "Mon",
+     "day": "Wed",
      "clock": "2:30 PM",
-     "time": "2026-12-14T14:30:00+01:00",
-     "forecast": "-0.4%",
-     "previous": "0.2%",
+     "time": "2026-12-23T14:30:00+01:00",
+     "forecast": "0.2%",
+     "previous": "-0.3%",
      "impact": "High",
      "strength": 1,
      "hot": {
-      "label": "hotter than expected",
+      "label": "stronger than expected",
       "effect": "Bearish",
       "why": "Strengthens the CAD: the Bank of Canada looks tougher on rates."
      },
      "soft": {
-      "label": "softer than expected",
+      "label": "weaker than expected",
       "effect": "Bullish",
       "why": "Weakens the CAD: the Bank of Canada looks softer on rates."
      },
      "outcome": null,
-     "key": "CAD|CPI m/m|2026-12-14",
-     "related": [
-      "Median CPI y/y",
-      "Trimmed CPI y/y"
-     ]
+     "key": "CAD|GDP m/m|2026-12-23"
     },
     {
-     "event": "Core PPI m/m",
+     "event": "Core PCE Price Index m/m",
      "country": "USD",
-     "day": "Tue",
+     "day": "Wed",
      "clock": "2:30 PM",
-     "time": "2026-12-15T14:30:00+01:00",
+     "time": "2026-12-23T14:30:00+01:00",
      "forecast": "0.2%",
      "previous": "0.3%",
      "impact": "High",
@@ -1749,19 +893,16 @@
       "why": "Weakens the USD: the Fed looks softer on rates."
      },
      "outcome": null,
-     "key": "USD|Core PPI m/m|2026-12-15",
-     "related": [
-      "PPI m/m"
-     ]
+     "key": "USD|Core PCE Price Index m/m|2026-12-23"
     },
     {
-     "event": "Core Retail Sales m/m",
+     "event": "Final GDP q/q",
      "country": "USD",
      "day": "Wed",
      "clock": "2:30 PM",
-     "time": "2026-12-16T14:30:00+01:00",
-     "forecast": "-0.1%",
-     "previous": "0.6%",
+     "time": "2026-12-23T14:30:00+01:00",
+     "forecast": "4.3%",
+     "previous": "4.3%",
      "impact": "High",
      "strength": 1,
      "hot": {
@@ -1775,33 +916,7 @@
       "why": "Weakens the USD: the Fed looks softer on rates."
      },
      "outcome": null,
-     "key": "USD|Core Retail Sales m/m|2026-12-16",
-     "related": [
-      "Retail Sales m/m"
-     ]
-    },
-    {
-     "event": "Revised UoM Inflation Expectations",
-     "country": "USD",
-     "day": "Fri",
-     "clock": "4:00 PM",
-     "time": "2026-12-18T16:00:00+01:00",
-     "forecast": "",
-     "previous": "3.5%",
-     "impact": "Medium",
-     "strength": 1,
-     "hot": {
-      "label": "hotter than expected",
-      "effect": "Bullish",
-      "why": "Strengthens the USD: the Fed looks tougher on rates."
-     },
-     "soft": {
-      "label": "softer than expected",
-      "effect": "Bearish",
-      "why": "Weakens the USD: the Fed looks softer on rates."
-     },
-     "outcome": null,
-     "key": "USD|Revised UoM Inflation Expectations|2026-12-18"
+     "key": "USD|Final GDP q/q|2026-12-23"
     }
    ],
    "notes": [],
@@ -1816,19 +931,19 @@
     "USD",
     "CHF"
    ],
-   "last_week": 0.2,
+   "last_week": 0.39,
    "week_so_far": null,
-   "headline": "Core PPI m/m \u00b7 Tue",
-   "oneliner": "All eyes on Core PPI m/m.",
-   "story": "USD/CHF moved +0.2% last week. The big one this week is Core PPI m/m on Tue at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bullish for USD/CHF. Softer than expected: bearish.",
+   "headline": "Core PCE Price Index m/m \u00b7 Wed",
+   "oneliner": "All eyes on Core PCE Price Index m/m.",
+   "story": "USD/CHF moved +0.4% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bullish for USD/CHF. Softer than expected: bearish.",
    "drivers": [],
    "events": [
     {
-     "event": "Core PPI m/m",
+     "event": "Core PCE Price Index m/m",
      "country": "USD",
-     "day": "Tue",
+     "day": "Wed",
      "clock": "2:30 PM",
-     "time": "2026-12-15T14:30:00+01:00",
+     "time": "2026-12-23T14:30:00+01:00",
      "forecast": "0.2%",
      "previous": "0.3%",
      "impact": "High",
@@ -1844,19 +959,16 @@
       "why": "Weakens the USD: the Fed looks softer on rates."
      },
      "outcome": null,
-     "key": "USD|Core PPI m/m|2026-12-15",
-     "related": [
-      "PPI m/m"
-     ]
+     "key": "USD|Core PCE Price Index m/m|2026-12-23"
     },
     {
-     "event": "Core Retail Sales m/m",
+     "event": "Final GDP q/q",
      "country": "USD",
      "day": "Wed",
      "clock": "2:30 PM",
-     "time": "2026-12-16T14:30:00+01:00",
-     "forecast": "-0.1%",
-     "previous": "0.6%",
+     "time": "2026-12-23T14:30:00+01:00",
+     "forecast": "4.3%",
+     "previous": "4.3%",
      "impact": "High",
      "strength": 1,
      "hot": {
@@ -1870,33 +982,7 @@
       "why": "Weakens the USD: the Fed looks softer on rates."
      },
      "outcome": null,
-     "key": "USD|Core Retail Sales m/m|2026-12-16",
-     "related": [
-      "Retail Sales m/m"
-     ]
-    },
-    {
-     "event": "Revised UoM Inflation Expectations",
-     "country": "USD",
-     "day": "Fri",
-     "clock": "4:00 PM",
-     "time": "2026-12-18T16:00:00+01:00",
-     "forecast": "",
-     "previous": "3.5%",
-     "impact": "Medium",
-     "strength": 1,
-     "hot": {
-      "label": "hotter than expected",
-      "effect": "Bullish",
-      "why": "Strengthens the USD: the Fed looks tougher on rates."
-     },
-     "soft": {
-      "label": "softer than expected",
-      "effect": "Bearish",
-      "why": "Weakens the USD: the Fed looks softer on rates."
-     },
-     "outcome": null,
-     "key": "USD|Revised UoM Inflation Expectations|2026-12-18"
+     "key": "USD|Final GDP q/q|2026-12-23"
     }
    ],
    "notes": [],
@@ -1913,17 +999,17 @@
    ],
    "last_week": -0.0,
    "week_so_far": null,
-   "headline": "Core PPI m/m \u00b7 Tue",
-   "oneliner": "All eyes on Core PPI m/m.",
-   "story": "NZD/USD moved \u22120.0% last week. The big one this week is Core PPI m/m on Tue at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for NZD/USD. Softer than expected: bullish.",
+   "headline": "Core PCE Price Index m/m \u00b7 Wed",
+   "oneliner": "All eyes on Core PCE Price Index m/m.",
+   "story": "NZD/USD moved \u22120.0% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for NZD/USD. Softer than expected: bullish.",
    "drivers": [],
    "events": [
     {
-     "event": "Core PPI m/m",
+     "event": "Core PCE Price Index m/m",
      "country": "USD",
-     "day": "Tue",
+     "day": "Wed",
      "clock": "2:30 PM",
-     "time": "2026-12-15T14:30:00+01:00",
+     "time": "2026-12-23T14:30:00+01:00",
      "forecast": "0.2%",
      "previous": "0.3%",
      "impact": "High",
@@ -1939,19 +1025,16 @@
       "why": "Weakens the USD: the Fed looks softer on rates."
      },
      "outcome": null,
-     "key": "USD|Core PPI m/m|2026-12-15",
-     "related": [
-      "PPI m/m"
-     ]
+     "key": "USD|Core PCE Price Index m/m|2026-12-23"
     },
     {
-     "event": "Core Retail Sales m/m",
+     "event": "Final GDP q/q",
      "country": "USD",
      "day": "Wed",
      "clock": "2:30 PM",
-     "time": "2026-12-16T14:30:00+01:00",
-     "forecast": "-0.1%",
-     "previous": "0.6%",
+     "time": "2026-12-23T14:30:00+01:00",
+     "forecast": "4.3%",
+     "previous": "4.3%",
      "impact": "High",
      "strength": 1,
      "hot": {
@@ -1965,56 +1048,7 @@
       "why": "Weakens the USD: the Fed looks softer on rates."
      },
      "outcome": null,
-     "key": "USD|Core Retail Sales m/m|2026-12-16",
-     "related": [
-      "Retail Sales m/m"
-     ]
-    },
-    {
-     "event": "GDP q/q",
-     "country": "NZD",
-     "day": "Wed",
-     "clock": "10:45 PM",
-     "time": "2026-12-16T22:45:00+01:00",
-     "forecast": "0.5%",
-     "previous": "0.2%",
-     "impact": "High",
-     "strength": 1,
-     "hot": {
-      "label": "stronger than expected",
-      "effect": "Bullish",
-      "why": "Strengthens the NZD: the RBNZ looks tougher on rates."
-     },
-     "soft": {
-      "label": "weaker than expected",
-      "effect": "Bearish",
-      "why": "Weakens the NZD: the RBNZ looks softer on rates."
-     },
-     "outcome": null,
-     "key": "NZD|GDP q/q|2026-12-16"
-    },
-    {
-     "event": "Revised UoM Inflation Expectations",
-     "country": "USD",
-     "day": "Fri",
-     "clock": "4:00 PM",
-     "time": "2026-12-18T16:00:00+01:00",
-     "forecast": "",
-     "previous": "3.5%",
-     "impact": "Medium",
-     "strength": 1,
-     "hot": {
-      "label": "hotter than expected",
-      "effect": "Bearish",
-      "why": "Strengthens the USD: the Fed looks tougher on rates."
-     },
-     "soft": {
-      "label": "softer than expected",
-      "effect": "Bullish",
-      "why": "Weakens the USD: the Fed looks softer on rates."
-     },
-     "outcome": null,
-     "key": "USD|Revised UoM Inflation Expectations|2026-12-18"
+     "key": "USD|Final GDP q/q|2026-12-23"
     }
    ],
    "notes": [],
@@ -2030,17 +1064,17 @@
    ],
    "last_week": -1.76,
    "week_so_far": null,
-   "headline": "Core PPI m/m \u00b7 Tue",
-   "oneliner": "All eyes on Core PPI m/m.",
-   "story": "Gold moved \u22121.8% last week. The big one this week is Core PPI m/m on Tue at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Gold. Softer than expected: bullish.",
+   "headline": "Core PCE Price Index m/m \u00b7 Wed",
+   "oneliner": "All eyes on Core PCE Price Index m/m.",
+   "story": "Gold moved \u22121.8% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Gold. Softer than expected: bullish.",
    "drivers": [],
    "events": [
     {
-     "event": "Core PPI m/m",
+     "event": "Core PCE Price Index m/m",
      "country": "USD",
-     "day": "Tue",
+     "day": "Wed",
      "clock": "2:30 PM",
-     "time": "2026-12-15T14:30:00+01:00",
+     "time": "2026-12-23T14:30:00+01:00",
      "forecast": "0.2%",
      "previous": "0.3%",
      "impact": "High",
@@ -2056,42 +1090,16 @@
       "why": "Lower yields and a softer dollar help gold."
      },
      "outcome": null,
-     "key": "USD|Core PPI m/m|2026-12-15",
-     "related": [
-      "PPI m/m"
-     ]
+     "key": "USD|Core PCE Price Index m/m|2026-12-23"
     },
     {
-     "event": "Revised UoM Inflation Expectations",
-     "country": "USD",
-     "day": "Fri",
-     "clock": "4:00 PM",
-     "time": "2026-12-18T16:00:00+01:00",
-     "forecast": "",
-     "previous": "3.5%",
-     "impact": "Medium",
-     "strength": 1.0,
-     "hot": {
-      "label": "hotter than expected",
-      "effect": "Bearish",
-      "why": "Higher yields and a stronger dollar make gold less attractive."
-     },
-     "soft": {
-      "label": "softer than expected",
-      "effect": "Bullish",
-      "why": "Lower yields and a softer dollar help gold."
-     },
-     "outcome": null,
-     "key": "USD|Revised UoM Inflation Expectations|2026-12-18"
-    },
-    {
-     "event": "Core Retail Sales m/m",
+     "event": "Final GDP q/q",
      "country": "USD",
      "day": "Wed",
      "clock": "2:30 PM",
-     "time": "2026-12-16T14:30:00+01:00",
-     "forecast": "-0.1%",
-     "previous": "0.6%",
+     "time": "2026-12-23T14:30:00+01:00",
+     "forecast": "4.3%",
+     "previous": "4.3%",
      "impact": "High",
      "strength": 0.5,
      "hot": {
@@ -2105,10 +1113,7 @@
       "why": "A weaker economy hurts profits."
      },
      "outcome": null,
-     "key": "USD|Core Retail Sales m/m|2026-12-16",
-     "related": [
-      "Retail Sales m/m"
-     ]
+     "key": "USD|Final GDP q/q|2026-12-23"
     }
    ],
    "notes": [],
@@ -2122,19 +1127,19 @@
    "ccys": [
     "USD"
    ],
-   "last_week": -1.26,
+   "last_week": -0.35,
    "week_so_far": null,
-   "headline": "Core PPI m/m \u00b7 Tue",
-   "oneliner": "All eyes on Core PPI m/m.",
-   "story": "Silver moved \u22121.3% last week. The big one this week is Core PPI m/m on Tue at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Silver. Softer than expected: bullish.",
+   "headline": "Core PCE Price Index m/m \u00b7 Wed",
+   "oneliner": "All eyes on Core PCE Price Index m/m.",
+   "story": "Silver moved \u22120.4% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Silver. Softer than expected: bullish.",
    "drivers": [],
    "events": [
     {
-     "event": "Core PPI m/m",
+     "event": "Core PCE Price Index m/m",
      "country": "USD",
-     "day": "Tue",
+     "day": "Wed",
      "clock": "2:30 PM",
-     "time": "2026-12-15T14:30:00+01:00",
+     "time": "2026-12-23T14:30:00+01:00",
      "forecast": "0.2%",
      "previous": "0.3%",
      "impact": "High",
@@ -2150,42 +1155,16 @@
       "why": "Lower yields and a softer dollar help gold."
      },
      "outcome": null,
-     "key": "USD|Core PPI m/m|2026-12-15",
-     "related": [
-      "PPI m/m"
-     ]
+     "key": "USD|Core PCE Price Index m/m|2026-12-23"
     },
     {
-     "event": "Revised UoM Inflation Expectations",
-     "country": "USD",
-     "day": "Fri",
-     "clock": "4:00 PM",
-     "time": "2026-12-18T16:00:00+01:00",
-     "forecast": "",
-     "previous": "3.5%",
-     "impact": "Medium",
-     "strength": 1.0,
-     "hot": {
-      "label": "hotter than expected",
-      "effect": "Bearish",
-      "why": "Higher yields and a stronger dollar make gold less attractive."
-     },
-     "soft": {
-      "label": "softer than expected",
-      "effect": "Bullish",
-      "why": "Lower yields and a softer dollar help gold."
-     },
-     "outcome": null,
-     "key": "USD|Revised UoM Inflation Expectations|2026-12-18"
-    },
-    {
-     "event": "Core Retail Sales m/m",
+     "event": "Final GDP q/q",
      "country": "USD",
      "day": "Wed",
      "clock": "2:30 PM",
-     "time": "2026-12-16T14:30:00+01:00",
-     "forecast": "-0.1%",
-     "previous": "0.6%",
+     "time": "2026-12-23T14:30:00+01:00",
+     "forecast": "4.3%",
+     "previous": "4.3%",
      "impact": "High",
      "strength": 0.5,
      "hot": {
@@ -2199,10 +1178,7 @@
       "why": "A weaker economy hurts profits."
      },
      "outcome": null,
-     "key": "USD|Core Retail Sales m/m|2026-12-16",
-     "related": [
-      "Retail Sales m/m"
-     ]
+     "key": "USD|Final GDP q/q|2026-12-23"
     }
    ],
    "notes": [],
@@ -2216,21 +1192,21 @@
    "ccys": [
     "USD"
    ],
-   "last_week": 5.25,
+   "last_week": 4.52,
    "week_so_far": null,
-   "headline": "Core Retail Sales m/m \u00b7 Wed",
-   "oneliner": "All eyes on Core Retail Sales m/m.",
-   "story": "Oil moved +5.2% last week. The big one this week is Core Retail Sales m/m on Wed at 2:30 PM WAT (forecast -0.1%). Stronger than expected: bullish for Oil. Weaker than expected: bearish.",
+   "headline": "Final GDP q/q \u00b7 Wed",
+   "oneliner": "All eyes on Final GDP q/q.",
+   "story": "Oil moved +4.5% last week. The big one this week is Final GDP q/q on Wed at 2:30 PM WAT (forecast 4.3%). Stronger than expected: bullish for Oil. Weaker than expected: bearish.",
    "drivers": [],
    "events": [
     {
-     "event": "Core Retail Sales m/m",
+     "event": "Final GDP q/q",
      "country": "USD",
      "day": "Wed",
      "clock": "2:30 PM",
-     "time": "2026-12-16T14:30:00+01:00",
-     "forecast": "-0.1%",
-     "previous": "0.6%",
+     "time": "2026-12-23T14:30:00+01:00",
+     "forecast": "4.3%",
+     "previous": "4.3%",
      "impact": "High",
      "strength": 0.7,
      "hot": {
@@ -2244,17 +1220,14 @@
       "why": "A weaker economy hurts profits."
      },
      "outcome": null,
-     "key": "USD|Core Retail Sales m/m|2026-12-16",
-     "related": [
-      "Retail Sales m/m"
-     ]
+     "key": "USD|Final GDP q/q|2026-12-23"
     },
     {
-     "event": "Core PPI m/m",
+     "event": "Core PCE Price Index m/m",
      "country": "USD",
-     "day": "Tue",
+     "day": "Wed",
      "clock": "2:30 PM",
-     "time": "2026-12-15T14:30:00+01:00",
+     "time": "2026-12-23T14:30:00+01:00",
      "forecast": "0.2%",
      "previous": "0.3%",
      "impact": "High",
@@ -2270,33 +1243,7 @@
       "why": "Easier policy supports demand."
      },
      "outcome": null,
-     "key": "USD|Core PPI m/m|2026-12-15",
-     "related": [
-      "PPI m/m"
-     ]
-    },
-    {
-     "event": "Revised UoM Inflation Expectations",
-     "country": "USD",
-     "day": "Fri",
-     "clock": "4:00 PM",
-     "time": "2026-12-18T16:00:00+01:00",
-     "forecast": "",
-     "previous": "3.5%",
-     "impact": "Medium",
-     "strength": 0.3,
-     "hot": {
-      "label": "hotter than expected",
-      "effect": "Mildly bearish",
-      "why": "Tighter policy slows demand for fuel."
-     },
-     "soft": {
-      "label": "softer than expected",
-      "effect": "Mildly bullish",
-      "why": "Easier policy supports demand."
-     },
-     "outcome": null,
-     "key": "USD|Revised UoM Inflation Expectations|2026-12-18"
+     "key": "USD|Core PCE Price Index m/m|2026-12-23"
     }
    ],
    "notes": [],
@@ -2310,19 +1257,19 @@
    "ccys": [
     "USD"
    ],
-   "last_week": -1.91,
+   "last_week": -1.98,
    "week_so_far": null,
-   "headline": "Core PPI m/m \u00b7 Tue",
-   "oneliner": "All eyes on Core PPI m/m.",
-   "story": "Bitcoin moved \u22121.9% last week. The big one this week is Core PPI m/m on Tue at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Bitcoin. Softer than expected: bullish.",
+   "headline": "Core PCE Price Index m/m \u00b7 Wed",
+   "oneliner": "All eyes on Core PCE Price Index m/m.",
+   "story": "Bitcoin moved \u22122.0% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Bitcoin. Softer than expected: bullish.",
    "drivers": [],
    "events": [
     {
-     "event": "Core PPI m/m",
+     "event": "Core PCE Price Index m/m",
      "country": "USD",
-     "day": "Tue",
+     "day": "Wed",
      "clock": "2:30 PM",
-     "time": "2026-12-15T14:30:00+01:00",
+     "time": "2026-12-23T14:30:00+01:00",
      "forecast": "0.2%",
      "previous": "0.3%",
      "impact": "High",
@@ -2338,42 +1285,16 @@
       "why": "Easier money brings buyers back to risk."
      },
      "outcome": null,
-     "key": "USD|Core PPI m/m|2026-12-15",
-     "related": [
-      "PPI m/m"
-     ]
+     "key": "USD|Core PCE Price Index m/m|2026-12-23"
     },
     {
-     "event": "Revised UoM Inflation Expectations",
-     "country": "USD",
-     "day": "Fri",
-     "clock": "4:00 PM",
-     "time": "2026-12-18T16:00:00+01:00",
-     "forecast": "",
-     "previous": "3.5%",
-     "impact": "Medium",
-     "strength": 1.0,
-     "hot": {
-      "label": "hotter than expected",
-      "effect": "Bearish",
-      "why": "Tighter money drains appetite for risky assets."
-     },
-     "soft": {
-      "label": "softer than expected",
-      "effect": "Bullish",
-      "why": "Easier money brings buyers back to risk."
-     },
-     "outcome": null,
-     "key": "USD|Revised UoM Inflation Expectations|2026-12-18"
-    },
-    {
-     "event": "Core Retail Sales m/m",
+     "event": "Final GDP q/q",
      "country": "USD",
      "day": "Wed",
      "clock": "2:30 PM",
-     "time": "2026-12-16T14:30:00+01:00",
-     "forecast": "-0.1%",
-     "previous": "0.6%",
+     "time": "2026-12-23T14:30:00+01:00",
+     "forecast": "4.3%",
+     "previous": "4.3%",
      "impact": "High",
      "strength": 0.4,
      "hot": {
@@ -2387,10 +1308,7 @@
       "why": "A weaker economy hurts profits."
      },
      "outcome": null,
-     "key": "USD|Core Retail Sales m/m|2026-12-16",
-     "related": [
-      "Retail Sales m/m"
-     ]
+     "key": "USD|Final GDP q/q|2026-12-23"
     }
    ],
    "notes": [],
@@ -2404,19 +1322,19 @@
    "ccys": [
     "USD"
    ],
-   "last_week": 5.53,
+   "last_week": 5.22,
    "week_so_far": null,
-   "headline": "Core PPI m/m \u00b7 Tue",
-   "oneliner": "All eyes on Core PPI m/m.",
-   "story": "Ethereum moved +5.5% last week. The big one this week is Core PPI m/m on Tue at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Ethereum. Softer than expected: bullish.",
+   "headline": "Core PCE Price Index m/m \u00b7 Wed",
+   "oneliner": "All eyes on Core PCE Price Index m/m.",
+   "story": "Ethereum moved +5.2% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Ethereum. Softer than expected: bullish.",
    "drivers": [],
    "events": [
     {
-     "event": "Core PPI m/m",
+     "event": "Core PCE Price Index m/m",
      "country": "USD",
-     "day": "Tue",
+     "day": "Wed",
      "clock": "2:30 PM",
-     "time": "2026-12-15T14:30:00+01:00",
+     "time": "2026-12-23T14:30:00+01:00",
      "forecast": "0.2%",
      "previous": "0.3%",
      "impact": "High",
@@ -2432,42 +1350,16 @@
       "why": "Easier money brings buyers back to risk."
      },
      "outcome": null,
-     "key": "USD|Core PPI m/m|2026-12-15",
-     "related": [
-      "PPI m/m"
-     ]
+     "key": "USD|Core PCE Price Index m/m|2026-12-23"
     },
     {
-     "event": "Revised UoM Inflation Expectations",
-     "country": "USD",
-     "day": "Fri",
-     "clock": "4:00 PM",
-     "time": "2026-12-18T16:00:00+01:00",
-     "forecast": "",
-     "previous": "3.5%",
-     "impact": "Medium",
-     "strength": 1.0,
-     "hot": {
-      "label": "hotter than expected",
-      "effect": "Bearish",
-      "why": "Tighter money drains appetite for risky assets."
-     },
-     "soft": {
-      "label": "softer than expected",
-      "effect": "Bullish",
-      "why": "Easier money brings buyers back to risk."
-     },
-     "outcome": null,
-     "key": "USD|Revised UoM Inflation Expectations|2026-12-18"
-    },
-    {
-     "event": "Core Retail Sales m/m",
+     "event": "Final GDP q/q",
      "country": "USD",
      "day": "Wed",
      "clock": "2:30 PM",
-     "time": "2026-12-16T14:30:00+01:00",
-     "forecast": "-0.1%",
-     "previous": "0.6%",
+     "time": "2026-12-23T14:30:00+01:00",
+     "forecast": "4.3%",
+     "previous": "4.3%",
      "impact": "High",
      "strength": 0.4,
      "hot": {
@@ -2481,10 +1373,7 @@
       "why": "A weaker economy hurts profits."
      },
      "outcome": null,
-     "key": "USD|Core Retail Sales m/m|2026-12-16",
-     "related": [
-      "Retail Sales m/m"
-     ]
+     "key": "USD|Final GDP q/q|2026-12-23"
     }
    ],
    "notes": [],
@@ -2500,17 +1389,17 @@
    ],
    "last_week": 10.73,
    "week_so_far": null,
-   "headline": "Core PPI m/m \u00b7 Tue",
-   "oneliner": "All eyes on Core PPI m/m.",
-   "story": "Nvidia moved +10.7% last week. The big one this week is Core PPI m/m on Tue at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Nvidia. Softer than expected: bullish.",
+   "headline": "Core PCE Price Index m/m \u00b7 Wed",
+   "oneliner": "All eyes on Core PCE Price Index m/m.",
+   "story": "Nvidia moved +10.7% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Nvidia. Softer than expected: bullish.",
    "drivers": [],
    "events": [
     {
-     "event": "Core PPI m/m",
+     "event": "Core PCE Price Index m/m",
      "country": "USD",
-     "day": "Tue",
+     "day": "Wed",
      "clock": "2:30 PM",
-     "time": "2026-12-15T14:30:00+01:00",
+     "time": "2026-12-23T14:30:00+01:00",
      "forecast": "0.2%",
      "previous": "0.3%",
      "impact": "High",
@@ -2526,42 +1415,16 @@
       "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
      },
      "outcome": null,
-     "key": "USD|Core PPI m/m|2026-12-15",
-     "related": [
-      "PPI m/m"
-     ]
+     "key": "USD|Core PCE Price Index m/m|2026-12-23"
     },
     {
-     "event": "Revised UoM Inflation Expectations",
-     "country": "USD",
-     "day": "Fri",
-     "clock": "4:00 PM",
-     "time": "2026-12-18T16:00:00+01:00",
-     "forecast": "",
-     "previous": "3.5%",
-     "impact": "Medium",
-     "strength": 1.0,
-     "hot": {
-      "label": "hotter than expected",
-      "effect": "Bearish",
-      "why": "Raises the odds the Fed keeps rates high, which hits tech hardest."
-     },
-     "soft": {
-      "label": "softer than expected",
-      "effect": "Bullish",
-      "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
-     },
-     "outcome": null,
-     "key": "USD|Revised UoM Inflation Expectations|2026-12-18"
-    },
-    {
-     "event": "Core Retail Sales m/m",
+     "event": "Final GDP q/q",
      "country": "USD",
      "day": "Wed",
      "clock": "2:30 PM",
-     "time": "2026-12-16T14:30:00+01:00",
-     "forecast": "-0.1%",
-     "previous": "0.6%",
+     "time": "2026-12-23T14:30:00+01:00",
+     "forecast": "4.3%",
+     "previous": "4.3%",
      "impact": "High",
      "strength": 0.4,
      "hot": {
@@ -2575,10 +1438,7 @@
       "why": "A weaker economy hurts profits."
      },
      "outcome": null,
-     "key": "USD|Core Retail Sales m/m|2026-12-16",
-     "related": [
-      "Retail Sales m/m"
-     ]
+     "key": "USD|Final GDP q/q|2026-12-23"
     }
    ],
    "notes": [],
@@ -2594,17 +1454,17 @@
    ],
    "last_week": -0.26,
    "week_so_far": null,
-   "headline": "Core PPI m/m \u00b7 Tue",
-   "oneliner": "All eyes on Core PPI m/m.",
-   "story": "Apple moved \u22120.3% last week. The big one this week is Core PPI m/m on Tue at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Apple. Softer than expected: bullish.",
+   "headline": "Core PCE Price Index m/m \u00b7 Wed",
+   "oneliner": "All eyes on Core PCE Price Index m/m.",
+   "story": "Apple moved \u22120.3% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Apple. Softer than expected: bullish.",
    "drivers": [],
    "events": [
     {
-     "event": "Core PPI m/m",
+     "event": "Core PCE Price Index m/m",
      "country": "USD",
-     "day": "Tue",
+     "day": "Wed",
      "clock": "2:30 PM",
-     "time": "2026-12-15T14:30:00+01:00",
+     "time": "2026-12-23T14:30:00+01:00",
      "forecast": "0.2%",
      "previous": "0.3%",
      "impact": "High",
@@ -2620,42 +1480,16 @@
       "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
      },
      "outcome": null,
-     "key": "USD|Core PPI m/m|2026-12-15",
-     "related": [
-      "PPI m/m"
-     ]
+     "key": "USD|Core PCE Price Index m/m|2026-12-23"
     },
     {
-     "event": "Revised UoM Inflation Expectations",
-     "country": "USD",
-     "day": "Fri",
-     "clock": "4:00 PM",
-     "time": "2026-12-18T16:00:00+01:00",
-     "forecast": "",
-     "previous": "3.5%",
-     "impact": "Medium",
-     "strength": 1.0,
-     "hot": {
-      "label": "hotter than expected",
-      "effect": "Bearish",
-      "why": "Raises the odds the Fed keeps rates high, which hits stocks hardest."
-     },
-     "soft": {
-      "label": "softer than expected",
-      "effect": "Bullish",
-      "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
-     },
-     "outcome": null,
-     "key": "USD|Revised UoM Inflation Expectations|2026-12-18"
-    },
-    {
-     "event": "Core Retail Sales m/m",
+     "event": "Final GDP q/q",
      "country": "USD",
      "day": "Wed",
      "clock": "2:30 PM",
-     "time": "2026-12-16T14:30:00+01:00",
-     "forecast": "-0.1%",
-     "previous": "0.6%",
+     "time": "2026-12-23T14:30:00+01:00",
+     "forecast": "4.3%",
+     "previous": "4.3%",
      "impact": "High",
      "strength": 0.4,
      "hot": {
@@ -2669,10 +1503,7 @@
       "why": "A weaker economy hurts profits."
      },
      "outcome": null,
-     "key": "USD|Core Retail Sales m/m|2026-12-16",
-     "related": [
-      "Retail Sales m/m"
-     ]
+     "key": "USD|Final GDP q/q|2026-12-23"
     }
    ],
    "notes": [],
@@ -2688,17 +1519,17 @@
    ],
    "last_week": 2.78,
    "week_so_far": null,
-   "headline": "Core PPI m/m \u00b7 Tue",
-   "oneliner": "All eyes on Core PPI m/m.",
-   "story": "Microsoft moved +2.8% last week. The big one this week is Core PPI m/m on Tue at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Microsoft. Softer than expected: bullish.",
+   "headline": "Core PCE Price Index m/m \u00b7 Wed",
+   "oneliner": "All eyes on Core PCE Price Index m/m.",
+   "story": "Microsoft moved +2.8% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Microsoft. Softer than expected: bullish.",
    "drivers": [],
    "events": [
     {
-     "event": "Core PPI m/m",
+     "event": "Core PCE Price Index m/m",
      "country": "USD",
-     "day": "Tue",
+     "day": "Wed",
      "clock": "2:30 PM",
-     "time": "2026-12-15T14:30:00+01:00",
+     "time": "2026-12-23T14:30:00+01:00",
      "forecast": "0.2%",
      "previous": "0.3%",
      "impact": "High",
@@ -2714,42 +1545,16 @@
       "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
      },
      "outcome": null,
-     "key": "USD|Core PPI m/m|2026-12-15",
-     "related": [
-      "PPI m/m"
-     ]
+     "key": "USD|Core PCE Price Index m/m|2026-12-23"
     },
     {
-     "event": "Revised UoM Inflation Expectations",
-     "country": "USD",
-     "day": "Fri",
-     "clock": "4:00 PM",
-     "time": "2026-12-18T16:00:00+01:00",
-     "forecast": "",
-     "previous": "3.5%",
-     "impact": "Medium",
-     "strength": 1.0,
-     "hot": {
-      "label": "hotter than expected",
-      "effect": "Bearish",
-      "why": "Raises the odds the Fed keeps rates high, which hits stocks hardest."
-     },
-     "soft": {
-      "label": "softer than expected",
-      "effect": "Bullish",
-      "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
-     },
-     "outcome": null,
-     "key": "USD|Revised UoM Inflation Expectations|2026-12-18"
-    },
-    {
-     "event": "Core Retail Sales m/m",
+     "event": "Final GDP q/q",
      "country": "USD",
      "day": "Wed",
      "clock": "2:30 PM",
-     "time": "2026-12-16T14:30:00+01:00",
-     "forecast": "-0.1%",
-     "previous": "0.6%",
+     "time": "2026-12-23T14:30:00+01:00",
+     "forecast": "4.3%",
+     "previous": "4.3%",
      "impact": "High",
      "strength": 0.4,
      "hot": {
@@ -2763,10 +1568,7 @@
       "why": "A weaker economy hurts profits."
      },
      "outcome": null,
-     "key": "USD|Core Retail Sales m/m|2026-12-16",
-     "related": [
-      "Retail Sales m/m"
-     ]
+     "key": "USD|Final GDP q/q|2026-12-23"
     }
    ],
    "notes": [],
@@ -2782,17 +1584,17 @@
    ],
    "last_week": 4.75,
    "week_so_far": null,
-   "headline": "Core PPI m/m \u00b7 Tue",
-   "oneliner": "All eyes on Core PPI m/m.",
-   "story": "Amazon moved +4.8% last week. The big one this week is Core PPI m/m on Tue at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Amazon. Softer than expected: bullish.",
+   "headline": "Core PCE Price Index m/m \u00b7 Wed",
+   "oneliner": "All eyes on Core PCE Price Index m/m.",
+   "story": "Amazon moved +4.8% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Amazon. Softer than expected: bullish.",
    "drivers": [],
    "events": [
     {
-     "event": "Core PPI m/m",
+     "event": "Core PCE Price Index m/m",
      "country": "USD",
-     "day": "Tue",
+     "day": "Wed",
      "clock": "2:30 PM",
-     "time": "2026-12-15T14:30:00+01:00",
+     "time": "2026-12-23T14:30:00+01:00",
      "forecast": "0.2%",
      "previous": "0.3%",
      "impact": "High",
@@ -2808,42 +1610,16 @@
       "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
      },
      "outcome": null,
-     "key": "USD|Core PPI m/m|2026-12-15",
-     "related": [
-      "PPI m/m"
-     ]
+     "key": "USD|Core PCE Price Index m/m|2026-12-23"
     },
     {
-     "event": "Revised UoM Inflation Expectations",
-     "country": "USD",
-     "day": "Fri",
-     "clock": "4:00 PM",
-     "time": "2026-12-18T16:00:00+01:00",
-     "forecast": "",
-     "previous": "3.5%",
-     "impact": "Medium",
-     "strength": 1.0,
-     "hot": {
-      "label": "hotter than expected",
-      "effect": "Bearish",
-      "why": "Raises the odds the Fed keeps rates high, which hits tech hardest."
-     },
-     "soft": {
-      "label": "softer than expected",
-      "effect": "Bullish",
-      "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
-     },
-     "outcome": null,
-     "key": "USD|Revised UoM Inflation Expectations|2026-12-18"
-    },
-    {
-     "event": "Core Retail Sales m/m",
+     "event": "Final GDP q/q",
      "country": "USD",
      "day": "Wed",
      "clock": "2:30 PM",
-     "time": "2026-12-16T14:30:00+01:00",
-     "forecast": "-0.1%",
-     "previous": "0.6%",
+     "time": "2026-12-23T14:30:00+01:00",
+     "forecast": "4.3%",
+     "previous": "4.3%",
      "impact": "High",
      "strength": 0.4,
      "hot": {
@@ -2857,10 +1633,7 @@
       "why": "A weaker economy hurts profits."
      },
      "outcome": null,
-     "key": "USD|Core Retail Sales m/m|2026-12-16",
-     "related": [
-      "Retail Sales m/m"
-     ]
+     "key": "USD|Final GDP q/q|2026-12-23"
     }
    ],
    "notes": [],
@@ -2876,17 +1649,17 @@
    ],
    "last_week": 5.07,
    "week_so_far": null,
-   "headline": "Core PPI m/m \u00b7 Tue",
-   "oneliner": "All eyes on Core PPI m/m.",
-   "story": "Alphabet (Google) moved +5.1% last week. The big one this week is Core PPI m/m on Tue at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Alphabet (Google). Softer than expected: bullish.",
+   "headline": "Core PCE Price Index m/m \u00b7 Wed",
+   "oneliner": "All eyes on Core PCE Price Index m/m.",
+   "story": "Alphabet (Google) moved +5.1% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Alphabet (Google). Softer than expected: bullish.",
    "drivers": [],
    "events": [
     {
-     "event": "Core PPI m/m",
+     "event": "Core PCE Price Index m/m",
      "country": "USD",
-     "day": "Tue",
+     "day": "Wed",
      "clock": "2:30 PM",
-     "time": "2026-12-15T14:30:00+01:00",
+     "time": "2026-12-23T14:30:00+01:00",
      "forecast": "0.2%",
      "previous": "0.3%",
      "impact": "High",
@@ -2902,42 +1675,16 @@
       "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
      },
      "outcome": null,
-     "key": "USD|Core PPI m/m|2026-12-15",
-     "related": [
-      "PPI m/m"
-     ]
+     "key": "USD|Core PCE Price Index m/m|2026-12-23"
     },
     {
-     "event": "Revised UoM Inflation Expectations",
-     "country": "USD",
-     "day": "Fri",
-     "clock": "4:00 PM",
-     "time": "2026-12-18T16:00:00+01:00",
-     "forecast": "",
-     "previous": "3.5%",
-     "impact": "Medium",
-     "strength": 1.0,
-     "hot": {
-      "label": "hotter than expected",
-      "effect": "Bearish",
-      "why": "Raises the odds the Fed keeps rates high, which hits tech hardest."
-     },
-     "soft": {
-      "label": "softer than expected",
-      "effect": "Bullish",
-      "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
-     },
-     "outcome": null,
-     "key": "USD|Revised UoM Inflation Expectations|2026-12-18"
-    },
-    {
-     "event": "Core Retail Sales m/m",
+     "event": "Final GDP q/q",
      "country": "USD",
      "day": "Wed",
      "clock": "2:30 PM",
-     "time": "2026-12-16T14:30:00+01:00",
-     "forecast": "-0.1%",
-     "previous": "0.6%",
+     "time": "2026-12-23T14:30:00+01:00",
+     "forecast": "4.3%",
+     "previous": "4.3%",
      "impact": "High",
      "strength": 0.4,
      "hot": {
@@ -2951,10 +1698,7 @@
       "why": "A weaker economy hurts profits."
      },
      "outcome": null,
-     "key": "USD|Core Retail Sales m/m|2026-12-16",
-     "related": [
-      "Retail Sales m/m"
-     ]
+     "key": "USD|Final GDP q/q|2026-12-23"
     }
    ],
    "notes": [],
@@ -2970,17 +1714,17 @@
    ],
    "last_week": 3.65,
    "week_so_far": null,
-   "headline": "Core PPI m/m \u00b7 Tue",
-   "oneliner": "All eyes on Core PPI m/m.",
-   "story": "Meta moved +3.7% last week. The big one this week is Core PPI m/m on Tue at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Meta. Softer than expected: bullish.",
+   "headline": "Core PCE Price Index m/m \u00b7 Wed",
+   "oneliner": "All eyes on Core PCE Price Index m/m.",
+   "story": "Meta moved +3.7% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Meta. Softer than expected: bullish.",
    "drivers": [],
    "events": [
     {
-     "event": "Core PPI m/m",
+     "event": "Core PCE Price Index m/m",
      "country": "USD",
-     "day": "Tue",
+     "day": "Wed",
      "clock": "2:30 PM",
-     "time": "2026-12-15T14:30:00+01:00",
+     "time": "2026-12-23T14:30:00+01:00",
      "forecast": "0.2%",
      "previous": "0.3%",
      "impact": "High",
@@ -2996,42 +1740,16 @@
       "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
      },
      "outcome": null,
-     "key": "USD|Core PPI m/m|2026-12-15",
-     "related": [
-      "PPI m/m"
-     ]
+     "key": "USD|Core PCE Price Index m/m|2026-12-23"
     },
     {
-     "event": "Revised UoM Inflation Expectations",
-     "country": "USD",
-     "day": "Fri",
-     "clock": "4:00 PM",
-     "time": "2026-12-18T16:00:00+01:00",
-     "forecast": "",
-     "previous": "3.5%",
-     "impact": "Medium",
-     "strength": 1.0,
-     "hot": {
-      "label": "hotter than expected",
-      "effect": "Bearish",
-      "why": "Raises the odds the Fed keeps rates high, which hits tech hardest."
-     },
-     "soft": {
-      "label": "softer than expected",
-      "effect": "Bullish",
-      "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
-     },
-     "outcome": null,
-     "key": "USD|Revised UoM Inflation Expectations|2026-12-18"
-    },
-    {
-     "event": "Core Retail Sales m/m",
+     "event": "Final GDP q/q",
      "country": "USD",
      "day": "Wed",
      "clock": "2:30 PM",
-     "time": "2026-12-16T14:30:00+01:00",
-     "forecast": "-0.1%",
-     "previous": "0.6%",
+     "time": "2026-12-23T14:30:00+01:00",
+     "forecast": "4.3%",
+     "previous": "4.3%",
      "impact": "High",
      "strength": 0.4,
      "hot": {
@@ -3045,10 +1763,7 @@
       "why": "A weaker economy hurts profits."
      },
      "outcome": null,
-     "key": "USD|Core Retail Sales m/m|2026-12-16",
-     "related": [
-      "Retail Sales m/m"
-     ]
+     "key": "USD|Final GDP q/q|2026-12-23"
     }
    ],
    "notes": [],
@@ -3064,17 +1779,17 @@
    ],
    "last_week": 11.47,
    "week_so_far": null,
-   "headline": "Core PPI m/m \u00b7 Tue",
-   "oneliner": "All eyes on Core PPI m/m.",
-   "story": "Broadcom moved +11.5% last week. The big one this week is Core PPI m/m on Tue at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Broadcom. Softer than expected: bullish.",
+   "headline": "Core PCE Price Index m/m \u00b7 Wed",
+   "oneliner": "All eyes on Core PCE Price Index m/m.",
+   "story": "Broadcom moved +11.5% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Broadcom. Softer than expected: bullish.",
    "drivers": [],
    "events": [
     {
-     "event": "Core PPI m/m",
+     "event": "Core PCE Price Index m/m",
      "country": "USD",
-     "day": "Tue",
+     "day": "Wed",
      "clock": "2:30 PM",
-     "time": "2026-12-15T14:30:00+01:00",
+     "time": "2026-12-23T14:30:00+01:00",
      "forecast": "0.2%",
      "previous": "0.3%",
      "impact": "High",
@@ -3090,42 +1805,16 @@
       "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
      },
      "outcome": null,
-     "key": "USD|Core PPI m/m|2026-12-15",
-     "related": [
-      "PPI m/m"
-     ]
+     "key": "USD|Core PCE Price Index m/m|2026-12-23"
     },
     {
-     "event": "Revised UoM Inflation Expectations",
-     "country": "USD",
-     "day": "Fri",
-     "clock": "4:00 PM",
-     "time": "2026-12-18T16:00:00+01:00",
-     "forecast": "",
-     "previous": "3.5%",
-     "impact": "Medium",
-     "strength": 1.0,
-     "hot": {
-      "label": "hotter than expected",
-      "effect": "Bearish",
-      "why": "Raises the odds the Fed keeps rates high, which hits tech hardest."
-     },
-     "soft": {
-      "label": "softer than expected",
-      "effect": "Bullish",
-      "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
-     },
-     "outcome": null,
-     "key": "USD|Revised UoM Inflation Expectations|2026-12-18"
-    },
-    {
-     "event": "Core Retail Sales m/m",
+     "event": "Final GDP q/q",
      "country": "USD",
      "day": "Wed",
      "clock": "2:30 PM",
-     "time": "2026-12-16T14:30:00+01:00",
-     "forecast": "-0.1%",
-     "previous": "0.6%",
+     "time": "2026-12-23T14:30:00+01:00",
+     "forecast": "4.3%",
+     "previous": "4.3%",
      "impact": "High",
      "strength": 0.4,
      "hot": {
@@ -3139,10 +1828,7 @@
       "why": "A weaker economy hurts profits."
      },
      "outcome": null,
-     "key": "USD|Core Retail Sales m/m|2026-12-16",
-     "related": [
-      "Retail Sales m/m"
-     ]
+     "key": "USD|Final GDP q/q|2026-12-23"
     }
    ],
    "notes": [],
@@ -3158,17 +1844,17 @@
    ],
    "last_week": 12.65,
    "week_so_far": null,
-   "headline": "Core PPI m/m \u00b7 Tue",
-   "oneliner": "All eyes on Core PPI m/m.",
-   "story": "Tesla moved +12.6% last week. The big one this week is Core PPI m/m on Tue at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Tesla. Softer than expected: bullish.",
+   "headline": "Core PCE Price Index m/m \u00b7 Wed",
+   "oneliner": "All eyes on Core PCE Price Index m/m.",
+   "story": "Tesla moved +12.6% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Tesla. Softer than expected: bullish.",
    "drivers": [],
    "events": [
     {
-     "event": "Core PPI m/m",
+     "event": "Core PCE Price Index m/m",
      "country": "USD",
-     "day": "Tue",
+     "day": "Wed",
      "clock": "2:30 PM",
-     "time": "2026-12-15T14:30:00+01:00",
+     "time": "2026-12-23T14:30:00+01:00",
      "forecast": "0.2%",
      "previous": "0.3%",
      "impact": "High",
@@ -3184,42 +1870,16 @@
       "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
      },
      "outcome": null,
-     "key": "USD|Core PPI m/m|2026-12-15",
-     "related": [
-      "PPI m/m"
-     ]
+     "key": "USD|Core PCE Price Index m/m|2026-12-23"
     },
     {
-     "event": "Revised UoM Inflation Expectations",
-     "country": "USD",
-     "day": "Fri",
-     "clock": "4:00 PM",
-     "time": "2026-12-18T16:00:00+01:00",
-     "forecast": "",
-     "previous": "3.5%",
-     "impact": "Medium",
-     "strength": 1.0,
-     "hot": {
-      "label": "hotter than expected",
-      "effect": "Bearish",
-      "why": "Raises the odds the Fed keeps rates high, which hits tech hardest."
-     },
-     "soft": {
-      "label": "softer than expected",
-      "effect": "Bullish",
-      "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
-     },
-     "outcome": null,
-     "key": "USD|Revised UoM Inflation Expectations|2026-12-18"
-    },
-    {
-     "event": "Core Retail Sales m/m",
+     "event": "Final GDP q/q",
      "country": "USD",
      "day": "Wed",
      "clock": "2:30 PM",
-     "time": "2026-12-16T14:30:00+01:00",
-     "forecast": "-0.1%",
-     "previous": "0.6%",
+     "time": "2026-12-23T14:30:00+01:00",
+     "forecast": "4.3%",
+     "previous": "4.3%",
      "impact": "High",
      "strength": 0.4,
      "hot": {
@@ -3233,10 +1893,7 @@
       "why": "A weaker economy hurts profits."
      },
      "outcome": null,
-     "key": "USD|Core Retail Sales m/m|2026-12-16",
-     "related": [
-      "Retail Sales m/m"
-     ]
+     "key": "USD|Final GDP q/q|2026-12-23"
     }
    ],
    "notes": [],
@@ -3252,17 +1909,17 @@
    ],
    "last_week": 2.76,
    "week_so_far": null,
-   "headline": "Core PPI m/m \u00b7 Tue",
-   "oneliner": "All eyes on Core PPI m/m.",
-   "story": "Berkshire Hathaway moved +2.8% last week. The big one this week is Core PPI m/m on Tue at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Berkshire Hathaway. Softer than expected: bullish.",
+   "headline": "Core PCE Price Index m/m \u00b7 Wed",
+   "oneliner": "All eyes on Core PCE Price Index m/m.",
+   "story": "Berkshire Hathaway moved +2.8% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Berkshire Hathaway. Softer than expected: bullish.",
    "drivers": [],
    "events": [
     {
-     "event": "Core PPI m/m",
+     "event": "Core PCE Price Index m/m",
      "country": "USD",
-     "day": "Tue",
+     "day": "Wed",
      "clock": "2:30 PM",
-     "time": "2026-12-15T14:30:00+01:00",
+     "time": "2026-12-23T14:30:00+01:00",
      "forecast": "0.2%",
      "previous": "0.3%",
      "impact": "High",
@@ -3278,42 +1935,16 @@
       "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
      },
      "outcome": null,
-     "key": "USD|Core PPI m/m|2026-12-15",
-     "related": [
-      "PPI m/m"
-     ]
+     "key": "USD|Core PCE Price Index m/m|2026-12-23"
     },
     {
-     "event": "Revised UoM Inflation Expectations",
-     "country": "USD",
-     "day": "Fri",
-     "clock": "4:00 PM",
-     "time": "2026-12-18T16:00:00+01:00",
-     "forecast": "",
-     "previous": "3.5%",
-     "impact": "Medium",
-     "strength": 0.5,
-     "hot": {
-      "label": "hotter than expected",
-      "effect": "Bearish",
-      "why": "Raises the odds the Fed keeps rates high, which hits stocks hardest."
-     },
-     "soft": {
-      "label": "softer than expected",
-      "effect": "Bullish",
-      "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
-     },
-     "outcome": null,
-     "key": "USD|Revised UoM Inflation Expectations|2026-12-18"
-    },
-    {
-     "event": "Core Retail Sales m/m",
+     "event": "Final GDP q/q",
      "country": "USD",
      "day": "Wed",
      "clock": "2:30 PM",
-     "time": "2026-12-16T14:30:00+01:00",
-     "forecast": "-0.1%",
-     "previous": "0.6%",
+     "time": "2026-12-23T14:30:00+01:00",
+     "forecast": "4.3%",
+     "previous": "4.3%",
      "impact": "High",
      "strength": 0.2,
      "hot": {
@@ -3327,10 +1958,7 @@
       "why": "A weaker economy hurts profits."
      },
      "outcome": null,
-     "key": "USD|Core Retail Sales m/m|2026-12-16",
-     "related": [
-      "Retail Sales m/m"
-     ]
+     "key": "USD|Final GDP q/q|2026-12-23"
     }
    ],
    "notes": [],
@@ -3346,17 +1974,17 @@
    ],
    "last_week": 0.44,
    "week_so_far": null,
-   "headline": "Core PPI m/m \u00b7 Tue",
-   "oneliner": "All eyes on Core PPI m/m.",
-   "story": "JPMorgan Chase moved +0.4% last week. The big one this week is Core PPI m/m on Tue at 2:30 PM WAT (forecast 0.2%). Hotter than expected: mildly bearish for JPMorgan Chase. Softer than expected: mildly bullish.",
+   "headline": "Core PCE Price Index m/m \u00b7 Wed",
+   "oneliner": "All eyes on Core PCE Price Index m/m.",
+   "story": "JPMorgan Chase moved +0.4% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: mildly bearish for JPMorgan Chase. Softer than expected: mildly bullish.",
    "drivers": [],
    "events": [
     {
-     "event": "Core PPI m/m",
+     "event": "Core PCE Price Index m/m",
      "country": "USD",
-     "day": "Tue",
+     "day": "Wed",
      "clock": "2:30 PM",
-     "time": "2026-12-15T14:30:00+01:00",
+     "time": "2026-12-23T14:30:00+01:00",
      "forecast": "0.2%",
      "previous": "0.3%",
      "impact": "High",
@@ -3372,42 +2000,16 @@
       "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
      },
      "outcome": null,
-     "key": "USD|Core PPI m/m|2026-12-15",
-     "related": [
-      "PPI m/m"
-     ]
+     "key": "USD|Core PCE Price Index m/m|2026-12-23"
     },
     {
-     "event": "Revised UoM Inflation Expectations",
-     "country": "USD",
-     "day": "Fri",
-     "clock": "4:00 PM",
-     "time": "2026-12-18T16:00:00+01:00",
-     "forecast": "",
-     "previous": "3.5%",
-     "impact": "Medium",
-     "strength": 0.4,
-     "hot": {
-      "label": "hotter than expected",
-      "effect": "Mildly bearish",
-      "why": "Raises the odds the Fed keeps rates high, which hits stocks hardest."
-     },
-     "soft": {
-      "label": "softer than expected",
-      "effect": "Mildly bullish",
-      "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
-     },
-     "outcome": null,
-     "key": "USD|Revised UoM Inflation Expectations|2026-12-18"
-    },
-    {
-     "event": "Core Retail Sales m/m",
+     "event": "Final GDP q/q",
      "country": "USD",
      "day": "Wed",
      "clock": "2:30 PM",
-     "time": "2026-12-16T14:30:00+01:00",
-     "forecast": "-0.1%",
-     "previous": "0.6%",
+     "time": "2026-12-23T14:30:00+01:00",
+     "forecast": "4.3%",
+     "previous": "4.3%",
      "impact": "High",
      "strength": 0.16000000000000003,
      "hot": {
@@ -3421,10 +2023,7 @@
       "why": "A weaker economy hurts profits."
      },
      "outcome": null,
-     "key": "USD|Core Retail Sales m/m|2026-12-16",
-     "related": [
-      "Retail Sales m/m"
-     ]
+     "key": "USD|Final GDP q/q|2026-12-23"
     }
    ],
    "notes": [],
@@ -3440,17 +2039,17 @@
    ],
    "last_week": -4.35,
    "week_so_far": null,
-   "headline": "Core PPI m/m \u00b7 Tue",
-   "oneliner": "All eyes on Core PPI m/m.",
-   "story": "Eli Lilly moved \u22124.4% last week. The big one this week is Core PPI m/m on Tue at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Eli Lilly. Softer than expected: bullish.",
+   "headline": "Core PCE Price Index m/m \u00b7 Wed",
+   "oneliner": "All eyes on Core PCE Price Index m/m.",
+   "story": "Eli Lilly moved \u22124.4% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Eli Lilly. Softer than expected: bullish.",
    "drivers": [],
    "events": [
     {
-     "event": "Core PPI m/m",
+     "event": "Core PCE Price Index m/m",
      "country": "USD",
-     "day": "Tue",
+     "day": "Wed",
      "clock": "2:30 PM",
-     "time": "2026-12-15T14:30:00+01:00",
+     "time": "2026-12-23T14:30:00+01:00",
      "forecast": "0.2%",
      "previous": "0.3%",
      "impact": "High",
@@ -3466,42 +2065,16 @@
       "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
      },
      "outcome": null,
-     "key": "USD|Core PPI m/m|2026-12-15",
-     "related": [
-      "PPI m/m"
-     ]
+     "key": "USD|Core PCE Price Index m/m|2026-12-23"
     },
     {
-     "event": "Revised UoM Inflation Expectations",
-     "country": "USD",
-     "day": "Fri",
-     "clock": "4:00 PM",
-     "time": "2026-12-18T16:00:00+01:00",
-     "forecast": "",
-     "previous": "3.5%",
-     "impact": "Medium",
-     "strength": 0.8,
-     "hot": {
-      "label": "hotter than expected",
-      "effect": "Bearish",
-      "why": "Raises the odds the Fed keeps rates high, which hits stocks hardest."
-     },
-     "soft": {
-      "label": "softer than expected",
-      "effect": "Bullish",
-      "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
-     },
-     "outcome": null,
-     "key": "USD|Revised UoM Inflation Expectations|2026-12-18"
-    },
-    {
-     "event": "Core Retail Sales m/m",
+     "event": "Final GDP q/q",
      "country": "USD",
      "day": "Wed",
      "clock": "2:30 PM",
-     "time": "2026-12-16T14:30:00+01:00",
-     "forecast": "-0.1%",
-     "previous": "0.6%",
+     "time": "2026-12-23T14:30:00+01:00",
+     "forecast": "4.3%",
+     "previous": "4.3%",
      "impact": "High",
      "strength": 0.32000000000000006,
      "hot": {
@@ -3515,10 +2088,7 @@
       "why": "A weaker economy hurts profits."
      },
      "outcome": null,
-     "key": "USD|Core Retail Sales m/m|2026-12-16",
-     "related": [
-      "Retail Sales m/m"
-     ]
+     "key": "USD|Final GDP q/q|2026-12-23"
     }
    ],
    "notes": [],
@@ -3534,17 +2104,17 @@
    ],
    "last_week": -0.28,
    "week_so_far": null,
-   "headline": "Core PPI m/m \u00b7 Tue",
-   "oneliner": "All eyes on Core PPI m/m.",
-   "story": "Visa moved \u22120.3% last week. The big one this week is Core PPI m/m on Tue at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Visa. Softer than expected: bullish.",
+   "headline": "Core PCE Price Index m/m \u00b7 Wed",
+   "oneliner": "All eyes on Core PCE Price Index m/m.",
+   "story": "Visa moved \u22120.3% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Visa. Softer than expected: bullish.",
    "drivers": [],
    "events": [
     {
-     "event": "Core PPI m/m",
+     "event": "Core PCE Price Index m/m",
      "country": "USD",
-     "day": "Tue",
+     "day": "Wed",
      "clock": "2:30 PM",
-     "time": "2026-12-15T14:30:00+01:00",
+     "time": "2026-12-23T14:30:00+01:00",
      "forecast": "0.2%",
      "previous": "0.3%",
      "impact": "High",
@@ -3560,42 +2130,16 @@
       "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
      },
      "outcome": null,
-     "key": "USD|Core PPI m/m|2026-12-15",
-     "related": [
-      "PPI m/m"
-     ]
+     "key": "USD|Core PCE Price Index m/m|2026-12-23"
     },
     {
-     "event": "Revised UoM Inflation Expectations",
-     "country": "USD",
-     "day": "Fri",
-     "clock": "4:00 PM",
-     "time": "2026-12-18T16:00:00+01:00",
-     "forecast": "",
-     "previous": "3.5%",
-     "impact": "Medium",
-     "strength": 0.8,
-     "hot": {
-      "label": "hotter than expected",
-      "effect": "Bearish",
-      "why": "Raises the odds the Fed keeps rates high, which hits stocks hardest."
-     },
-     "soft": {
-      "label": "softer than expected",
-      "effect": "Bullish",
-      "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
-     },
-     "outcome": null,
-     "key": "USD|Revised UoM Inflation Expectations|2026-12-18"
-    },
-    {
-     "event": "Core Retail Sales m/m",
+     "event": "Final GDP q/q",
      "country": "USD",
      "day": "Wed",
      "clock": "2:30 PM",
-     "time": "2026-12-16T14:30:00+01:00",
-     "forecast": "-0.1%",
-     "previous": "0.6%",
+     "time": "2026-12-23T14:30:00+01:00",
+     "forecast": "4.3%",
+     "previous": "4.3%",
      "impact": "High",
      "strength": 0.32000000000000006,
      "hot": {
@@ -3609,10 +2153,7 @@
       "why": "A weaker economy hurts profits."
      },
      "outcome": null,
-     "key": "USD|Core Retail Sales m/m|2026-12-16",
-     "related": [
-      "Retail Sales m/m"
-     ]
+     "key": "USD|Final GDP q/q|2026-12-23"
     }
    ],
    "notes": [],
@@ -3628,17 +2169,17 @@
    ],
    "last_week": -0.99,
    "week_so_far": null,
-   "headline": "Core PPI m/m \u00b7 Tue",
-   "oneliner": "All eyes on Core PPI m/m.",
-   "story": "Mastercard moved \u22121.0% last week. The big one this week is Core PPI m/m on Tue at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Mastercard. Softer than expected: bullish.",
+   "headline": "Core PCE Price Index m/m \u00b7 Wed",
+   "oneliner": "All eyes on Core PCE Price Index m/m.",
+   "story": "Mastercard moved \u22121.0% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Mastercard. Softer than expected: bullish.",
    "drivers": [],
    "events": [
     {
-     "event": "Core PPI m/m",
+     "event": "Core PCE Price Index m/m",
      "country": "USD",
-     "day": "Tue",
+     "day": "Wed",
      "clock": "2:30 PM",
-     "time": "2026-12-15T14:30:00+01:00",
+     "time": "2026-12-23T14:30:00+01:00",
      "forecast": "0.2%",
      "previous": "0.3%",
      "impact": "High",
@@ -3654,42 +2195,16 @@
       "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
      },
      "outcome": null,
-     "key": "USD|Core PPI m/m|2026-12-15",
-     "related": [
-      "PPI m/m"
-     ]
+     "key": "USD|Core PCE Price Index m/m|2026-12-23"
     },
     {
-     "event": "Revised UoM Inflation Expectations",
-     "country": "USD",
-     "day": "Fri",
-     "clock": "4:00 PM",
-     "time": "2026-12-18T16:00:00+01:00",
-     "forecast": "",
-     "previous": "3.5%",
-     "impact": "Medium",
-     "strength": 0.8,
-     "hot": {
-      "label": "hotter than expected",
-      "effect": "Bearish",
-      "why": "Raises the odds the Fed keeps rates high, which hits stocks hardest."
-     },
-     "soft": {
-      "label": "softer than expected",
-      "effect": "Bullish",
-      "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
-     },
-     "outcome": null,
-     "key": "USD|Revised UoM Inflation Expectations|2026-12-18"
-    },
-    {
-     "event": "Core Retail Sales m/m",
+     "event": "Final GDP q/q",
      "country": "USD",
      "day": "Wed",
      "clock": "2:30 PM",
-     "time": "2026-12-16T14:30:00+01:00",
-     "forecast": "-0.1%",
-     "previous": "0.6%",
+     "time": "2026-12-23T14:30:00+01:00",
+     "forecast": "4.3%",
+     "previous": "4.3%",
      "impact": "High",
      "strength": 0.32000000000000006,
      "hot": {
@@ -3703,10 +2218,7 @@
       "why": "A weaker economy hurts profits."
      },
      "outcome": null,
-     "key": "USD|Core Retail Sales m/m|2026-12-16",
-     "related": [
-      "Retail Sales m/m"
-     ]
+     "key": "USD|Final GDP q/q|2026-12-23"
     }
    ],
    "notes": [],
@@ -3722,17 +2234,17 @@
    ],
    "last_week": -1.92,
    "week_so_far": null,
-   "headline": "Core PPI m/m \u00b7 Tue",
-   "oneliner": "All eyes on Core PPI m/m.",
-   "story": "Walmart moved \u22121.9% last week. The big one this week is Core PPI m/m on Tue at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Walmart. Softer than expected: bullish.",
+   "headline": "Core PCE Price Index m/m \u00b7 Wed",
+   "oneliner": "All eyes on Core PCE Price Index m/m.",
+   "story": "Walmart moved \u22121.9% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Walmart. Softer than expected: bullish.",
    "drivers": [],
    "events": [
     {
-     "event": "Core PPI m/m",
+     "event": "Core PCE Price Index m/m",
      "country": "USD",
-     "day": "Tue",
+     "day": "Wed",
      "clock": "2:30 PM",
-     "time": "2026-12-15T14:30:00+01:00",
+     "time": "2026-12-23T14:30:00+01:00",
      "forecast": "0.2%",
      "previous": "0.3%",
      "impact": "High",
@@ -3748,42 +2260,16 @@
       "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
      },
      "outcome": null,
-     "key": "USD|Core PPI m/m|2026-12-15",
-     "related": [
-      "PPI m/m"
-     ]
+     "key": "USD|Core PCE Price Index m/m|2026-12-23"
     },
     {
-     "event": "Revised UoM Inflation Expectations",
-     "country": "USD",
-     "day": "Fri",
-     "clock": "4:00 PM",
-     "time": "2026-12-18T16:00:00+01:00",
-     "forecast": "",
-     "previous": "3.5%",
-     "impact": "Medium",
-     "strength": 0.5,
-     "hot": {
-      "label": "hotter than expected",
-      "effect": "Bearish",
-      "why": "Raises the odds the Fed keeps rates high, which hits stocks hardest."
-     },
-     "soft": {
-      "label": "softer than expected",
-      "effect": "Bullish",
-      "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
-     },
-     "outcome": null,
-     "key": "USD|Revised UoM Inflation Expectations|2026-12-18"
-    },
-    {
-     "event": "Core Retail Sales m/m",
+     "event": "Final GDP q/q",
      "country": "USD",
      "day": "Wed",
      "clock": "2:30 PM",
-     "time": "2026-12-16T14:30:00+01:00",
-     "forecast": "-0.1%",
-     "previous": "0.6%",
+     "time": "2026-12-23T14:30:00+01:00",
+     "forecast": "4.3%",
+     "previous": "4.3%",
      "impact": "High",
      "strength": 0.2,
      "hot": {
@@ -3797,10 +2283,7 @@
       "why": "A weaker economy hurts profits."
      },
      "outcome": null,
-     "key": "USD|Core Retail Sales m/m|2026-12-16",
-     "related": [
-      "Retail Sales m/m"
-     ]
+     "key": "USD|Final GDP q/q|2026-12-23"
     }
    ],
    "notes": [],
@@ -3816,17 +2299,17 @@
    ],
    "last_week": 23.96,
    "week_so_far": null,
-   "headline": "Core PPI m/m \u00b7 Tue",
-   "oneliner": "All eyes on Core PPI m/m.",
-   "story": "Oracle moved +24.0% last week. The big one this week is Core PPI m/m on Tue at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Oracle. Softer than expected: bullish.",
+   "headline": "Core PCE Price Index m/m \u00b7 Wed",
+   "oneliner": "All eyes on Core PCE Price Index m/m.",
+   "story": "Oracle moved +24.0% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Oracle. Softer than expected: bullish.",
    "drivers": [],
    "events": [
     {
-     "event": "Core PPI m/m",
+     "event": "Core PCE Price Index m/m",
      "country": "USD",
-     "day": "Tue",
+     "day": "Wed",
      "clock": "2:30 PM",
-     "time": "2026-12-15T14:30:00+01:00",
+     "time": "2026-12-23T14:30:00+01:00",
      "forecast": "0.2%",
      "previous": "0.3%",
      "impact": "High",
@@ -3842,42 +2325,16 @@
       "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
      },
      "outcome": null,
-     "key": "USD|Core PPI m/m|2026-12-15",
-     "related": [
-      "PPI m/m"
-     ]
+     "key": "USD|Core PCE Price Index m/m|2026-12-23"
     },
     {
-     "event": "Revised UoM Inflation Expectations",
-     "country": "USD",
-     "day": "Fri",
-     "clock": "4:00 PM",
-     "time": "2026-12-18T16:00:00+01:00",
-     "forecast": "",
-     "previous": "3.5%",
-     "impact": "Medium",
-     "strength": 1.0,
-     "hot": {
-      "label": "hotter than expected",
-      "effect": "Bearish",
-      "why": "Raises the odds the Fed keeps rates high, which hits tech hardest."
-     },
-     "soft": {
-      "label": "softer than expected",
-      "effect": "Bullish",
-      "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
-     },
-     "outcome": null,
-     "key": "USD|Revised UoM Inflation Expectations|2026-12-18"
-    },
-    {
-     "event": "Core Retail Sales m/m",
+     "event": "Final GDP q/q",
      "country": "USD",
      "day": "Wed",
      "clock": "2:30 PM",
-     "time": "2026-12-16T14:30:00+01:00",
-     "forecast": "-0.1%",
-     "previous": "0.6%",
+     "time": "2026-12-23T14:30:00+01:00",
+     "forecast": "4.3%",
+     "previous": "4.3%",
      "impact": "High",
      "strength": 0.4,
      "hot": {
@@ -3891,10 +2348,7 @@
       "why": "A weaker economy hurts profits."
      },
      "outcome": null,
-     "key": "USD|Core Retail Sales m/m|2026-12-16",
-     "related": [
-      "Retail Sales m/m"
-     ]
+     "key": "USD|Final GDP q/q|2026-12-23"
     }
    ],
    "notes": [],
@@ -3910,17 +2364,17 @@
    ],
    "last_week": -0.58,
    "week_so_far": null,
-   "headline": "Core PPI m/m \u00b7 Tue",
-   "oneliner": "All eyes on Core PPI m/m.",
-   "story": "Netflix moved \u22120.6% last week. The big one this week is Core PPI m/m on Tue at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Netflix. Softer than expected: bullish.",
+   "headline": "Core PCE Price Index m/m \u00b7 Wed",
+   "oneliner": "All eyes on Core PCE Price Index m/m.",
+   "story": "Netflix moved \u22120.6% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Netflix. Softer than expected: bullish.",
    "drivers": [],
    "events": [
     {
-     "event": "Core PPI m/m",
+     "event": "Core PCE Price Index m/m",
      "country": "USD",
-     "day": "Tue",
+     "day": "Wed",
      "clock": "2:30 PM",
-     "time": "2026-12-15T14:30:00+01:00",
+     "time": "2026-12-23T14:30:00+01:00",
      "forecast": "0.2%",
      "previous": "0.3%",
      "impact": "High",
@@ -3936,42 +2390,16 @@
       "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
      },
      "outcome": null,
-     "key": "USD|Core PPI m/m|2026-12-15",
-     "related": [
-      "PPI m/m"
-     ]
+     "key": "USD|Core PCE Price Index m/m|2026-12-23"
     },
     {
-     "event": "Revised UoM Inflation Expectations",
-     "country": "USD",
-     "day": "Fri",
-     "clock": "4:00 PM",
-     "time": "2026-12-18T16:00:00+01:00",
-     "forecast": "",
-     "previous": "3.5%",
-     "impact": "Medium",
-     "strength": 1.0,
-     "hot": {
-      "label": "hotter than expected",
-      "effect": "Bearish",
-      "why": "Raises the odds the Fed keeps rates high, which hits stocks hardest."
-     },
-     "soft": {
-      "label": "softer than expected",
-      "effect": "Bullish",
-      "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
-     },
-     "outcome": null,
-     "key": "USD|Revised UoM Inflation Expectations|2026-12-18"
-    },
-    {
-     "event": "Core Retail Sales m/m",
+     "event": "Final GDP q/q",
      "country": "USD",
      "day": "Wed",
      "clock": "2:30 PM",
-     "time": "2026-12-16T14:30:00+01:00",
-     "forecast": "-0.1%",
-     "previous": "0.6%",
+     "time": "2026-12-23T14:30:00+01:00",
+     "forecast": "4.3%",
+     "previous": "4.3%",
      "impact": "High",
      "strength": 0.4,
      "hot": {
@@ -3985,10 +2413,7 @@
       "why": "A weaker economy hurts profits."
      },
      "outcome": null,
-     "key": "USD|Core Retail Sales m/m|2026-12-16",
-     "related": [
-      "Retail Sales m/m"
-     ]
+     "key": "USD|Final GDP q/q|2026-12-23"
     }
    ],
    "notes": [],
@@ -4004,17 +2429,17 @@
    ],
    "last_week": 1.16,
    "week_so_far": null,
-   "headline": "Core PPI m/m \u00b7 Tue",
-   "oneliner": "All eyes on Core PPI m/m.",
-   "story": "Exxon Mobil moved +1.2% last week. The big one this week is Core PPI m/m on Tue at 2:30 PM WAT (forecast 0.2%). Hotter than expected: mildly bearish for Exxon Mobil. Softer than expected: mildly bullish.",
+   "headline": "Core PCE Price Index m/m \u00b7 Wed",
+   "oneliner": "All eyes on Core PCE Price Index m/m.",
+   "story": "Exxon Mobil moved +1.2% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: mildly bearish for Exxon Mobil. Softer than expected: mildly bullish.",
    "drivers": [],
    "events": [
     {
-     "event": "Core PPI m/m",
+     "event": "Core PCE Price Index m/m",
      "country": "USD",
-     "day": "Tue",
+     "day": "Wed",
      "clock": "2:30 PM",
-     "time": "2026-12-15T14:30:00+01:00",
+     "time": "2026-12-23T14:30:00+01:00",
      "forecast": "0.2%",
      "previous": "0.3%",
      "impact": "High",
@@ -4030,42 +2455,16 @@
       "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
      },
      "outcome": null,
-     "key": "USD|Core PPI m/m|2026-12-15",
-     "related": [
-      "PPI m/m"
-     ]
+     "key": "USD|Core PCE Price Index m/m|2026-12-23"
     },
     {
-     "event": "Revised UoM Inflation Expectations",
-     "country": "USD",
-     "day": "Fri",
-     "clock": "4:00 PM",
-     "time": "2026-12-18T16:00:00+01:00",
-     "forecast": "",
-     "previous": "3.5%",
-     "impact": "Medium",
-     "strength": 0.3,
-     "hot": {
-      "label": "hotter than expected",
-      "effect": "Mildly bearish",
-      "why": "Raises the odds the Fed keeps rates high, which hits stocks hardest."
-     },
-     "soft": {
-      "label": "softer than expected",
-      "effect": "Mildly bullish",
-      "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
-     },
-     "outcome": null,
-     "key": "USD|Revised UoM Inflation Expectations|2026-12-18"
-    },
-    {
-     "event": "Core Retail Sales m/m",
+     "event": "Final GDP q/q",
      "country": "USD",
      "day": "Wed",
      "clock": "2:30 PM",
-     "time": "2026-12-16T14:30:00+01:00",
-     "forecast": "-0.1%",
-     "previous": "0.6%",
+     "time": "2026-12-23T14:30:00+01:00",
+     "forecast": "4.3%",
+     "previous": "4.3%",
      "impact": "High",
      "strength": 0.12,
      "hot": {
@@ -4079,10 +2478,7 @@
       "why": "A weaker economy hurts profits."
      },
      "outcome": null,
-     "key": "USD|Core Retail Sales m/m|2026-12-16",
-     "related": [
-      "Retail Sales m/m"
-     ]
+     "key": "USD|Final GDP q/q|2026-12-23"
     }
    ],
    "notes": [],
@@ -4098,17 +2494,17 @@
    ],
    "last_week": -0.75,
    "week_so_far": null,
-   "headline": "Core PPI m/m \u00b7 Tue",
-   "oneliner": "All eyes on Core PPI m/m.",
-   "story": "Costco moved \u22120.7% last week. The big one this week is Core PPI m/m on Tue at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Costco. Softer than expected: bullish.",
+   "headline": "Core PCE Price Index m/m \u00b7 Wed",
+   "oneliner": "All eyes on Core PCE Price Index m/m.",
+   "story": "Costco moved \u22120.7% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Costco. Softer than expected: bullish.",
    "drivers": [],
    "events": [
     {
-     "event": "Core PPI m/m",
+     "event": "Core PCE Price Index m/m",
      "country": "USD",
-     "day": "Tue",
+     "day": "Wed",
      "clock": "2:30 PM",
-     "time": "2026-12-15T14:30:00+01:00",
+     "time": "2026-12-23T14:30:00+01:00",
      "forecast": "0.2%",
      "previous": "0.3%",
      "impact": "High",
@@ -4124,42 +2520,16 @@
       "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
      },
      "outcome": null,
-     "key": "USD|Core PPI m/m|2026-12-15",
-     "related": [
-      "PPI m/m"
-     ]
+     "key": "USD|Core PCE Price Index m/m|2026-12-23"
     },
     {
-     "event": "Revised UoM Inflation Expectations",
-     "country": "USD",
-     "day": "Fri",
-     "clock": "4:00 PM",
-     "time": "2026-12-18T16:00:00+01:00",
-     "forecast": "",
-     "previous": "3.5%",
-     "impact": "Medium",
-     "strength": 0.8,
-     "hot": {
-      "label": "hotter than expected",
-      "effect": "Bearish",
-      "why": "Raises the odds the Fed keeps rates high, which hits stocks hardest."
-     },
-     "soft": {
-      "label": "softer than expected",
-      "effect": "Bullish",
-      "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
-     },
-     "outcome": null,
-     "key": "USD|Revised UoM Inflation Expectations|2026-12-18"
-    },
-    {
-     "event": "Core Retail Sales m/m",
+     "event": "Final GDP q/q",
      "country": "USD",
      "day": "Wed",
      "clock": "2:30 PM",
-     "time": "2026-12-16T14:30:00+01:00",
-     "forecast": "-0.1%",
-     "previous": "0.6%",
+     "time": "2026-12-23T14:30:00+01:00",
+     "forecast": "4.3%",
+     "previous": "4.3%",
      "impact": "High",
      "strength": 0.32000000000000006,
      "hot": {
@@ -4173,10 +2543,7 @@
       "why": "A weaker economy hurts profits."
      },
      "outcome": null,
-     "key": "USD|Core Retail Sales m/m|2026-12-16",
-     "related": [
-      "Retail Sales m/m"
-     ]
+     "key": "USD|Final GDP q/q|2026-12-23"
     }
    ],
    "notes": [],
@@ -4192,17 +2559,17 @@
    ],
    "last_week": 22.02,
    "week_so_far": null,
-   "headline": "Core PPI m/m \u00b7 Tue",
-   "oneliner": "All eyes on Core PPI m/m.",
-   "story": "AMD moved +22.0% last week. The big one this week is Core PPI m/m on Tue at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for AMD. Softer than expected: bullish.",
+   "headline": "Core PCE Price Index m/m \u00b7 Wed",
+   "oneliner": "All eyes on Core PCE Price Index m/m.",
+   "story": "AMD moved +22.0% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for AMD. Softer than expected: bullish.",
    "drivers": [],
    "events": [
     {
-     "event": "Core PPI m/m",
+     "event": "Core PCE Price Index m/m",
      "country": "USD",
-     "day": "Tue",
+     "day": "Wed",
      "clock": "2:30 PM",
-     "time": "2026-12-15T14:30:00+01:00",
+     "time": "2026-12-23T14:30:00+01:00",
      "forecast": "0.2%",
      "previous": "0.3%",
      "impact": "High",
@@ -4218,42 +2585,16 @@
       "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
      },
      "outcome": null,
-     "key": "USD|Core PPI m/m|2026-12-15",
-     "related": [
-      "PPI m/m"
-     ]
+     "key": "USD|Core PCE Price Index m/m|2026-12-23"
     },
     {
-     "event": "Revised UoM Inflation Expectations",
-     "country": "USD",
-     "day": "Fri",
-     "clock": "4:00 PM",
-     "time": "2026-12-18T16:00:00+01:00",
-     "forecast": "",
-     "previous": "3.5%",
-     "impact": "Medium",
-     "strength": 1.0,
-     "hot": {
-      "label": "hotter than expected",
-      "effect": "Bearish",
-      "why": "Raises the odds the Fed keeps rates high, which hits tech hardest."
-     },
-     "soft": {
-      "label": "softer than expected",
-      "effect": "Bullish",
-      "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
-     },
-     "outcome": null,
-     "key": "USD|Revised UoM Inflation Expectations|2026-12-18"
-    },
-    {
-     "event": "Core Retail Sales m/m",
+     "event": "Final GDP q/q",
      "country": "USD",
      "day": "Wed",
      "clock": "2:30 PM",
-     "time": "2026-12-16T14:30:00+01:00",
-     "forecast": "-0.1%",
-     "previous": "0.6%",
+     "time": "2026-12-23T14:30:00+01:00",
+     "forecast": "4.3%",
+     "previous": "4.3%",
      "impact": "High",
      "strength": 0.4,
      "hot": {
@@ -4267,10 +2608,7 @@
       "why": "A weaker economy hurts profits."
      },
      "outcome": null,
-     "key": "USD|Core Retail Sales m/m|2026-12-16",
-     "related": [
-      "Retail Sales m/m"
-     ]
+     "key": "USD|Final GDP q/q|2026-12-23"
     }
    ],
    "notes": [],
@@ -4286,17 +2624,17 @@
    ],
    "last_week": 13.59,
    "week_so_far": null,
-   "headline": "Core PPI m/m \u00b7 Tue",
-   "oneliner": "All eyes on Core PPI m/m.",
-   "story": "Palantir moved +13.6% last week. The big one this week is Core PPI m/m on Tue at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Palantir. Softer than expected: bullish.",
+   "headline": "Core PCE Price Index m/m \u00b7 Wed",
+   "oneliner": "All eyes on Core PCE Price Index m/m.",
+   "story": "Palantir moved +13.6% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Palantir. Softer than expected: bullish.",
    "drivers": [],
    "events": [
     {
-     "event": "Core PPI m/m",
+     "event": "Core PCE Price Index m/m",
      "country": "USD",
-     "day": "Tue",
+     "day": "Wed",
      "clock": "2:30 PM",
-     "time": "2026-12-15T14:30:00+01:00",
+     "time": "2026-12-23T14:30:00+01:00",
      "forecast": "0.2%",
      "previous": "0.3%",
      "impact": "High",
@@ -4312,42 +2650,16 @@
       "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
      },
      "outcome": null,
-     "key": "USD|Core PPI m/m|2026-12-15",
-     "related": [
-      "PPI m/m"
-     ]
+     "key": "USD|Core PCE Price Index m/m|2026-12-23"
     },
     {
-     "event": "Revised UoM Inflation Expectations",
-     "country": "USD",
-     "day": "Fri",
-     "clock": "4:00 PM",
-     "time": "2026-12-18T16:00:00+01:00",
-     "forecast": "",
-     "previous": "3.5%",
-     "impact": "Medium",
-     "strength": 1.0,
-     "hot": {
-      "label": "hotter than expected",
-      "effect": "Bearish",
-      "why": "Raises the odds the Fed keeps rates high, which hits tech hardest."
-     },
-     "soft": {
-      "label": "softer than expected",
-      "effect": "Bullish",
-      "why": "Eases pressure on the Fed to keep rates high, which helps stocks."
-     },
-     "outcome": null,
-     "key": "USD|Revised UoM Inflation Expectations|2026-12-18"
-    },
-    {
-     "event": "Core Retail Sales m/m",
+     "event": "Final GDP q/q",
      "country": "USD",
      "day": "Wed",
      "clock": "2:30 PM",
-     "time": "2026-12-16T14:30:00+01:00",
-     "forecast": "-0.1%",
-     "previous": "0.6%",
+     "time": "2026-12-23T14:30:00+01:00",
+     "forecast": "4.3%",
+     "previous": "4.3%",
      "impact": "High",
      "strength": 0.39999999999999997,
      "hot": {
@@ -4361,10 +2673,7 @@
       "why": "A weaker economy hurts profits."
      },
      "outcome": null,
-     "key": "USD|Core Retail Sales m/m|2026-12-16",
-     "related": [
-      "Retail Sales m/m"
-     ]
+     "key": "USD|Final GDP q/q|2026-12-23"
     }
    ],
    "notes": [],
