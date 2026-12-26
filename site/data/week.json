@@ -4,7 +4,7 @@
    "code": "USD",
    "name": "US dollar",
    "country": "United States",
-   "move": -0.38,
+   "move": null,
    "vs": "vs major currencies",
    "headline": "No big releases left this week",
    "events": 4
@@ -13,7 +13,7 @@
    "code": "EUR",
    "name": "Euro",
    "country": "Euro area",
-   "move": -0.23,
+   "move": null,
    "vs": "vs US dollar",
    "headline": "No big releases this week",
    "events": 0
@@ -22,7 +22,7 @@
    "code": "GBP",
    "name": "British pound",
    "country": "United Kingdom",
-   "move": -0.07,
+   "move": null,
    "vs": "vs US dollar",
    "headline": "No big releases this week",
    "events": 0
@@ -31,7 +31,7 @@
    "code": "JPY",
    "name": "Japanese yen",
    "country": "Japan",
-   "move": -0.25,
+   "move": null,
    "vs": "vs US dollar",
    "headline": "No big releases left this week",
    "events": 2
@@ -40,7 +40,7 @@
    "code": "AUD",
    "name": "Australian dollar",
    "country": "Australia",
-   "move": 1.13,
+   "move": null,
    "vs": "vs US dollar",
    "headline": "No big releases this week",
    "events": 0
@@ -49,7 +49,7 @@
    "code": "CAD",
    "name": "Canadian dollar",
    "country": "Canada",
-   "move": 0.72,
+   "move": null,
    "vs": "vs US dollar",
    "headline": "No big releases left this week",
    "events": 1
@@ -58,7 +58,7 @@
    "code": "CHF",
    "name": "Swiss franc",
    "country": "Switzerland",
-   "move": 0.52,
+   "move": null,
    "vs": "vs US dollar",
    "headline": "No big releases this week",
    "events": 0
@@ -67,7 +67,7 @@
    "code": "NZD",
    "name": "New Zealand dollar",
    "country": "New Zealand",
-   "move": 0.81,
+   "move": null,
    "vs": "vs US dollar",
    "headline": "No big releases this week",
    "events": 0
@@ -252,15 +252,15 @@
   }
  ],
  "days": [
-  "2026-12-21",
-  "2026-12-22",
-  "2026-12-23",
-  "2026-12-24",
-  "2026-12-25"
+  "2026-12-28",
+  "2026-12-29",
+  "2026-12-30",
+  "2026-12-31",
+  "2027-01-01"
  ],
- "week": "Dec 21 \u2013 Dec 25, 2026",
- "monday": "2026-12-21",
- "updated": "Fri Dec 25, 2:32 AM WAT",
+ "week": "Dec 28 \u2013 Jan 1, 2027",
+ "monday": "2026-12-28",
+ "updated": "Sat Dec 26, 2:28 AM WAT",
  "big_picture": {
   "text": "US inflation Wed.",
   "chips": [
@@ -295,7 +295,7 @@
     "USD"
    ],
    "last_week": 2.18,
-   "week_so_far": 0.65,
+   "week_so_far": null,
    "headline": "Core PCE Price Index m/m \u00b7 Wed",
    "oneliner": "All eyes on Core PCE Price Index m/m.",
    "story": "US100 moved +2.2% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for US100. Softer than expected: bullish.",
@@ -348,42 +348,8 @@
      "key": "USD|Final GDP q/q|2026-12-23"
     }
    ],
-   "notes": [
-    {
-     "day": "Mon",
-     "text": "+0.26%"
-    },
-    {
-     "day": "Tue",
-     "text": "\u22121.33%"
-    },
-    {
-     "day": "Wed",
-     "text": "+1.22% \u00b7 Core PCE Price Index m/m, Final GDP q/q"
-    },
-    {
-     "day": "Thu",
-     "text": "+0.50%"
-    }
-   ],
-   "daily": [
-    {
-     "date": "2026-12-21",
-     "pct": 0.26
-    },
-    {
-     "date": "2026-12-22",
-     "pct": -1.33
-    },
-    {
-     "date": "2026-12-23",
-     "pct": 1.22
-    },
-    {
-     "date": "2026-12-24",
-     "pct": 0.5
-    }
-   ]
+   "notes": [],
+   "daily": []
   },
   {
    "id": "US500",
@@ -394,7 +360,7 @@
     "USD"
    ],
    "last_week": 3.26,
-   "week_so_far": 1.77,
+   "week_so_far": null,
    "headline": "Core PCE Price Index m/m \u00b7 Wed",
    "oneliner": "All eyes on Core PCE Price Index m/m.",
    "story": "US500 moved +3.3% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for US500. Softer than expected: bullish.",
@@ -447,42 +413,8 @@
      "key": "USD|Final GDP q/q|2026-12-23"
     }
    ],
-   "notes": [
-    {
-     "day": "Mon",
-     "text": "+0.66%"
-    },
-    {
-     "day": "Tue",
-     "text": "\u22120.42%"
-    },
-    {
-     "day": "Wed",
-     "text": "+0.82% \u00b7 Core PCE Price Index m/m, Final GDP q/q"
-    },
-    {
-     "day": "Thu",
-     "text": "+0.71%"
-    }
-   ],
-   "daily": [
-    {
-     "date": "2026-12-21",
-     "pct": 0.66
-    },
-    {
-     "date": "2026-12-22",
-     "pct": -0.42
-    },
-    {
-     "date": "2026-12-23",
-     "pct": 0.82
-    },
-    {
-     "date": "2026-12-24",
-     "pct": 0.71
-    }
-   ]
+   "notes": [],
+   "daily": []
   },
   {
    "id": "US30",
@@ -493,7 +425,7 @@
     "USD"
    ],
    "last_week": 3.2,
-   "week_so_far": 1.93,
+   "week_so_far": null,
    "headline": "Core PCE Price Index m/m \u00b7 Wed",
    "oneliner": "All eyes on Core PCE Price Index m/m.",
    "story": "US30 moved +3.2% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for US30. Softer than expected: bullish.",
@@ -546,42 +478,8 @@
      "key": "USD|Final GDP q/q|2026-12-23"
     }
    ],
-   "notes": [
-    {
-     "day": "Mon",
-     "text": "+0.45%"
-    },
-    {
-     "day": "Tue",
-     "text": "\u22120.04%"
-    },
-    {
-     "day": "Wed",
-     "text": "+0.65% \u00b7 Core PCE Price Index m/m, Final GDP q/q"
-    },
-    {
-     "day": "Thu",
-     "text": "+0.86%"
-    }
-   ],
-   "daily": [
-    {
-     "date": "2026-12-21",
-     "pct": 0.45
-    },
-    {
-     "date": "2026-12-22",
-     "pct": -0.04
-    },
-    {
-     "date": "2026-12-23",
-     "pct": 0.65
-    },
-    {
-     "date": "2026-12-24",
-     "pct": 0.86
-    }
-   ]
+   "notes": [],
+   "daily": []
   },
   {
    "id": "GER40",
@@ -592,7 +490,7 @@
     "EUR"
    ],
    "last_week": 5.97,
-   "week_so_far": 3.27,
+   "week_so_far": null,
    "headline": "Core PCE Price Index m/m \u00b7 Wed",
    "oneliner": "All eyes on Core PCE Price Index m/m.",
    "story": "GER40 moved +6.0% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: mildly bearish for GER40. Softer than expected: mildly bullish.",
@@ -645,34 +543,8 @@
      "key": "USD|Final GDP q/q|2026-12-23"
     }
    ],
-   "notes": [
-    {
-     "day": "Mon",
-     "text": "+1.26%"
-    },
-    {
-     "day": "Tue",
-     "text": "+0.59%"
-    },
-    {
-     "day": "Wed",
-     "text": "+1.41% \u00b7 Core PCE Price Index m/m, Final GDP q/q"
-    }
-   ],
-   "daily": [
-    {
-     "date": "2026-12-21",
-     "pct": 1.26
-    },
-    {
-     "date": "2026-12-22",
-     "pct": 0.59
-    },
-    {
-     "date": "2026-12-23",
-     "pct": 1.41
-    }
-   ]
+   "notes": [],
+   "daily": []
   },
   {
    "id": "EURUSD",
@@ -683,11 +555,11 @@
     "EUR",
     "USD"
    ],
-   "last_week": -0.23,
-   "week_so_far": -0.23,
+   "last_week": 0.03,
+   "week_so_far": null,
    "headline": "Core PCE Price Index m/m \u00b7 Wed",
    "oneliner": "All eyes on Core PCE Price Index m/m.",
-   "story": "EUR/USD moved \u22120.2% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for EUR/USD. Softer than expected: bullish.",
+   "story": "EUR/USD moved +0.0% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for EUR/USD. Softer than expected: bullish.",
    "drivers": [],
    "events": [
     {
@@ -737,50 +609,8 @@
      "key": "USD|Final GDP q/q|2026-12-23"
     }
    ],
-   "notes": [
-    {
-     "day": "Mon",
-     "text": "\u22120.47%"
-    },
-    {
-     "day": "Tue",
-     "text": "+0.24%"
-    },
-    {
-     "day": "Wed",
-     "text": "\u22120.03% \u00b7 Core PCE Price Index m/m, Final GDP q/q"
-    },
-    {
-     "day": "Thu",
-     "text": "\u22120.26%"
-    },
-    {
-     "day": "Fri",
-     "text": "+0.29%"
-    }
-   ],
-   "daily": [
-    {
-     "date": "2026-12-21",
-     "pct": -0.47
-    },
-    {
-     "date": "2026-12-22",
-     "pct": 0.24
-    },
-    {
-     "date": "2026-12-23",
-     "pct": -0.03
-    },
-    {
-     "date": "2026-12-24",
-     "pct": -0.26
-    },
-    {
-     "date": "2026-12-25",
-     "pct": 0.29
-    }
-   ]
+   "notes": [],
+   "daily": []
   },
   {
    "id": "GBPUSD",
@@ -791,8 +621,8 @@
     "GBP",
     "USD"
    ],
-   "last_week": -0.07,
-   "week_so_far": -0.07,
+   "last_week": -0.08,
+   "week_so_far": null,
    "headline": "Core PCE Price Index m/m \u00b7 Wed",
    "oneliner": "All eyes on Core PCE Price Index m/m.",
    "story": "GBP/USD moved \u22120.1% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for GBP/USD. Softer than expected: bullish.",
@@ -845,50 +675,8 @@
      "key": "USD|Final GDP q/q|2026-12-23"
     }
    ],
-   "notes": [
-    {
-     "day": "Mon",
-     "text": "\u22120.07%"
-    },
-    {
-     "day": "Tue",
-     "text": "\u22120.04%"
-    },
-    {
-     "day": "Wed",
-     "text": "+0.15% \u00b7 Core PCE Price Index m/m, Final GDP q/q"
-    },
-    {
-     "day": "Thu",
-     "text": "\u22120.37%"
-    },
-    {
-     "day": "Fri",
-     "text": "+0.26%"
-    }
-   ],
-   "daily": [
-    {
-     "date": "2026-12-21",
-     "pct": -0.07
-    },
-    {
-     "date": "2026-12-22",
-     "pct": -0.04
-    },
-    {
-     "date": "2026-12-23",
-     "pct": 0.15
-    },
-    {
-     "date": "2026-12-24",
-     "pct": -0.37
-    },
-    {
-     "date": "2026-12-25",
-     "pct": 0.26
-    }
-   ]
+   "notes": [],
+   "daily": []
   },
   {
    "id": "USDJPY",
@@ -899,11 +687,11 @@
     "USD",
     "JPY"
    ],
-   "last_week": 0.25,
-   "week_so_far": 0.25,
+   "last_week": -0.21,
+   "week_so_far": null,
    "headline": "Core PCE Price Index m/m \u00b7 Wed",
    "oneliner": "All eyes on Core PCE Price Index m/m.",
-   "story": "USD/JPY moved +0.3% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bullish for USD/JPY. Softer than expected: bearish.",
+   "story": "USD/JPY moved \u22120.2% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bullish for USD/JPY. Softer than expected: bearish.",
    "drivers": [],
    "events": [
     {
@@ -976,50 +764,8 @@
      "key": "JPY|BOJ Gov Ueda Speaks|2026-12-24"
     }
    ],
-   "notes": [
-    {
-     "day": "Mon",
-     "text": "+0.12%"
-    },
-    {
-     "day": "Tue",
-     "text": "+0.00%"
-    },
-    {
-     "day": "Wed",
-     "text": "\u22120.05% \u00b7 Core PCE Price Index m/m, Final GDP q/q"
-    },
-    {
-     "day": "Thu",
-     "text": "+0.12% \u00b7 BOJ Gov Ueda Speaks"
-    },
-    {
-     "day": "Fri",
-     "text": "+0.06%"
-    }
-   ],
-   "daily": [
-    {
-     "date": "2026-12-21",
-     "pct": 0.12
-    },
-    {
-     "date": "2026-12-22",
-     "pct": 0.0
-    },
-    {
-     "date": "2026-12-23",
-     "pct": -0.05
-    },
-    {
-     "date": "2026-12-24",
-     "pct": 0.12
-    },
-    {
-     "date": "2026-12-25",
-     "pct": 0.06
-    }
-   ]
+   "notes": [],
+   "daily": []
   },
   {
    "id": "AUDUSD",
@@ -1030,11 +776,11 @@
     "AUD",
     "USD"
    ],
-   "last_week": 1.14,
-   "week_so_far": 1.13,
+   "last_week": 1.24,
+   "week_so_far": null,
    "headline": "Core PCE Price Index m/m \u00b7 Wed",
    "oneliner": "All eyes on Core PCE Price Index m/m.",
-   "story": "AUD/USD moved +1.1% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for AUD/USD. Softer than expected: bullish.",
+   "story": "AUD/USD moved +1.2% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for AUD/USD. Softer than expected: bullish.",
    "drivers": [],
    "events": [
     {
@@ -1084,50 +830,8 @@
      "key": "USD|Final GDP q/q|2026-12-23"
     }
    ],
-   "notes": [
-    {
-     "day": "Mon",
-     "text": "+0.29%"
-    },
-    {
-     "day": "Tue",
-     "text": "+0.45%"
-    },
-    {
-     "day": "Wed",
-     "text": "+0.18% \u00b7 Core PCE Price Index m/m, Final GDP q/q"
-    },
-    {
-     "day": "Thu",
-     "text": "\u22120.03%"
-    },
-    {
-     "day": "Fri",
-     "text": "+0.25%"
-    }
-   ],
-   "daily": [
-    {
-     "date": "2026-12-21",
-     "pct": 0.29
-    },
-    {
-     "date": "2026-12-22",
-     "pct": 0.45
-    },
-    {
-     "date": "2026-12-23",
-     "pct": 0.18
-    },
-    {
-     "date": "2026-12-24",
-     "pct": -0.03
-    },
-    {
-     "date": "2026-12-25",
-     "pct": 0.25
-    }
-   ]
+   "notes": [],
+   "daily": []
   },
   {
    "id": "USDCAD",
@@ -1138,8 +842,8 @@
     "USD",
     "CAD"
    ],
-   "last_week": -0.71,
-   "week_so_far": -0.72,
+   "last_week": -0.67,
+   "week_so_far": null,
    "headline": "GDP m/m \u00b7 Wed",
    "oneliner": "All eyes on GDP m/m.",
    "story": "USD/CAD moved \u22120.7% last week. The big one this week is GDP m/m on Wed at 2:30 PM WAT (forecast 0.2%). Stronger than expected: bearish for USD/CAD. Weaker than expected: bullish.",
@@ -1215,50 +919,8 @@
      "key": "USD|Final GDP q/q|2026-12-23"
     }
    ],
-   "notes": [
-    {
-     "day": "Mon",
-     "text": "\u22120.11%"
-    },
-    {
-     "day": "Tue",
-     "text": "\u22120.40%"
-    },
-    {
-     "day": "Wed",
-     "text": "\u22120.15% \u00b7 GDP m/m, Core PCE Price Index m/m"
-    },
-    {
-     "day": "Thu",
-     "text": "+0.17%"
-    },
-    {
-     "day": "Fri",
-     "text": "\u22120.22%"
-    }
-   ],
-   "daily": [
-    {
-     "date": "2026-12-21",
-     "pct": -0.11
-    },
-    {
-     "date": "2026-12-22",
-     "pct": -0.4
-    },
-    {
-     "date": "2026-12-23",
-     "pct": -0.15
-    },
-    {
-     "date": "2026-12-24",
-     "pct": 0.17
-    },
-    {
-     "date": "2026-12-25",
-     "pct": -0.22
-    }
-   ]
+   "notes": [],
+   "daily": []
   },
   {
    "id": "USDCHF",
@@ -1269,11 +931,11 @@
     "USD",
     "CHF"
    ],
-   "last_week": -0.52,
-   "week_so_far": -0.52,
+   "last_week": -0.83,
+   "week_so_far": null,
    "headline": "Core PCE Price Index m/m \u00b7 Wed",
    "oneliner": "All eyes on Core PCE Price Index m/m.",
-   "story": "USD/CHF moved \u22120.5% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bullish for USD/CHF. Softer than expected: bearish.",
+   "story": "USD/CHF moved \u22120.8% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bullish for USD/CHF. Softer than expected: bearish.",
    "drivers": [],
    "events": [
     {
@@ -1323,50 +985,8 @@
      "key": "USD|Final GDP q/q|2026-12-23"
     }
    ],
-   "notes": [
-    {
-     "day": "Mon",
-     "text": "+0.17%"
-    },
-    {
-     "day": "Tue",
-     "text": "\u22120.30%"
-    },
-    {
-     "day": "Wed",
-     "text": "\u22120.10% \u00b7 Core PCE Price Index m/m, Final GDP q/q"
-    },
-    {
-     "day": "Thu",
-     "text": "+0.07%"
-    },
-    {
-     "day": "Fri",
-     "text": "\u22120.36%"
-    }
-   ],
-   "daily": [
-    {
-     "date": "2026-12-21",
-     "pct": 0.17
-    },
-    {
-     "date": "2026-12-22",
-     "pct": -0.3
-    },
-    {
-     "date": "2026-12-23",
-     "pct": -0.1
-    },
-    {
-     "date": "2026-12-24",
-     "pct": 0.07
-    },
-    {
-     "date": "2026-12-25",
-     "pct": -0.36
-    }
-   ]
+   "notes": [],
+   "daily": []
   },
   {
    "id": "NZDUSD",
@@ -1377,11 +997,11 @@
     "NZD",
     "USD"
    ],
-   "last_week": 0.81,
-   "week_so_far": 0.81,
+   "last_week": 0.96,
+   "week_so_far": null,
    "headline": "Core PCE Price Index m/m \u00b7 Wed",
    "oneliner": "All eyes on Core PCE Price Index m/m.",
-   "story": "NZD/USD moved +0.8% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for NZD/USD. Softer than expected: bullish.",
+   "story": "NZD/USD moved +1.0% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for NZD/USD. Softer than expected: bullish.",
    "drivers": [],
    "events": [
     {
@@ -1431,50 +1051,8 @@
      "key": "USD|Final GDP q/q|2026-12-23"
     }
    ],
-   "notes": [
-    {
-     "day": "Mon",
-     "text": "+0.20%"
-    },
-    {
-     "day": "Tue",
-     "text": "+0.27%"
-    },
-    {
-     "day": "Wed",
-     "text": "+0.32% \u00b7 Core PCE Price Index m/m, Final GDP q/q"
-    },
-    {
-     "day": "Thu",
-     "text": "\u22120.24%"
-    },
-    {
-     "day": "Fri",
-     "text": "+0.25%"
-    }
-   ],
-   "daily": [
-    {
-     "date": "2026-12-21",
-     "pct": 0.2
-    },
-    {
-     "date": "2026-12-22",
-     "pct": 0.27
-    },
-    {
-     "date": "2026-12-23",
-     "pct": 0.32
-    },
-    {
-     "date": "2026-12-24",
-     "pct": -0.24
-    },
-    {
-     "date": "2026-12-25",
-     "pct": 0.25
-    }
-   ]
+   "notes": [],
+   "daily": []
   },
   {
    "id": "XAUUSD",
@@ -1485,7 +1063,7 @@
     "USD"
    ],
    "last_week": -2.35,
-   "week_so_far": -0.84,
+   "week_so_far": null,
    "headline": "Core PCE Price Index m/m \u00b7 Wed",
    "oneliner": "All eyes on Core PCE Price Index m/m.",
    "story": "Gold moved \u22122.4% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Gold. Softer than expected: bullish.",
@@ -1538,42 +1116,8 @@
      "key": "USD|Final GDP q/q|2026-12-23"
     }
    ],
-   "notes": [
-    {
-     "day": "Mon",
-     "text": "\u22121.14%"
-    },
-    {
-     "day": "Tue",
-     "text": "\u22120.79%"
-    },
-    {
-     "day": "Wed",
-     "text": "+0.31% \u00b7 Core PCE Price Index m/m, Final GDP q/q"
-    },
-    {
-     "day": "Thu",
-     "text": "+0.78%"
-    }
-   ],
-   "daily": [
-    {
-     "date": "2026-12-21",
-     "pct": -1.14
-    },
-    {
-     "date": "2026-12-22",
-     "pct": -0.79
-    },
-    {
-     "date": "2026-12-23",
-     "pct": 0.31
-    },
-    {
-     "date": "2026-12-24",
-     "pct": 0.78
-    }
-   ]
+   "notes": [],
+   "daily": []
   },
   {
    "id": "XAGUSD",
@@ -1583,11 +1127,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": -1.31,
-   "week_so_far": 0.12,
+   "last_week": -2.07,
+   "week_so_far": null,
    "headline": "Core PCE Price Index m/m \u00b7 Wed",
    "oneliner": "All eyes on Core PCE Price Index m/m.",
-   "story": "Silver moved \u22121.3% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Silver. Softer than expected: bullish.",
+   "story": "Silver moved \u22122.1% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Silver. Softer than expected: bullish.",
    "drivers": [],
    "events": [
     {
@@ -1637,42 +1181,8 @@
      "key": "USD|Final GDP q/q|2026-12-23"
     }
    ],
-   "notes": [
-    {
-     "day": "Mon",
-     "text": "\u22121.92%"
-    },
-    {
-     "day": "Tue",
-     "text": "\u22122.26%"
-    },
-    {
-     "day": "Wed",
-     "text": "+1.18% \u00b7 Core PCE Price Index m/m, Final GDP q/q"
-    },
-    {
-     "day": "Thu",
-     "text": "+3.12%"
-    }
-   ],
-   "daily": [
-    {
-     "date": "2026-12-21",
-     "pct": -1.92
-    },
-    {
-     "date": "2026-12-22",
-     "pct": -2.26
-    },
-    {
-     "date": "2026-12-23",
-     "pct": 1.18
-    },
-    {
-     "date": "2026-12-24",
-     "pct": 3.12
-    }
-   ]
+   "notes": [],
+   "daily": []
   },
   {
    "id": "USOIL",
@@ -1683,7 +1193,7 @@
     "USD"
    ],
    "last_week": -0.71,
-   "week_so_far": -0.28,
+   "week_so_far": null,
    "headline": "Final GDP q/q \u00b7 Wed",
    "oneliner": "All eyes on Final GDP q/q.",
    "story": "Oil moved \u22120.7% last week. The big one this week is Final GDP q/q on Wed at 2:30 PM WAT (forecast 4.3%). Stronger than expected: bullish for Oil. Weaker than expected: bearish.",
@@ -1736,42 +1246,8 @@
      "key": "USD|Core PCE Price Index m/m|2026-12-23"
     }
    ],
-   "notes": [
-    {
-     "day": "Mon",
-     "text": "+0.85%"
-    },
-    {
-     "day": "Tue",
-     "text": "+2.93%"
-    },
-    {
-     "day": "Wed",
-     "text": "\u22123.62% \u00b7 Final GDP q/q, Core PCE Price Index m/m"
-    },
-    {
-     "day": "Thu",
-     "text": "\u22120.44%"
-    }
-   ],
-   "daily": [
-    {
-     "date": "2026-12-21",
-     "pct": 0.85
-    },
-    {
-     "date": "2026-12-22",
-     "pct": 2.93
-    },
-    {
-     "date": "2026-12-23",
-     "pct": -3.62
-    },
-    {
-     "date": "2026-12-24",
-     "pct": -0.44
-    }
-   ]
+   "notes": [],
+   "daily": []
   },
   {
    "id": "BTC",
@@ -1781,11 +1257,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": 8.01,
-   "week_so_far": 6.58,
+   "last_week": 6.28,
+   "week_so_far": null,
    "headline": "Core PCE Price Index m/m \u00b7 Wed",
    "oneliner": "All eyes on Core PCE Price Index m/m.",
-   "story": "Bitcoin moved +8.0% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Bitcoin. Softer than expected: bullish.",
+   "story": "Bitcoin moved +6.3% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Bitcoin. Softer than expected: bullish.",
    "drivers": [],
    "events": [
     {
@@ -1835,42 +1311,8 @@
      "key": "USD|Final GDP q/q|2026-12-23"
     }
    ],
-   "notes": [
-    {
-     "day": "Mon",
-     "text": "\u22123.06%"
-    },
-    {
-     "day": "Tue",
-     "text": "+6.67%"
-    },
-    {
-     "day": "Wed",
-     "text": "\u22122.05% \u00b7 Core PCE Price Index m/m, Final GDP q/q"
-    },
-    {
-     "day": "Fri",
-     "text": "+5.03%"
-    }
-   ],
-   "daily": [
-    {
-     "date": "2026-12-21",
-     "pct": -3.06
-    },
-    {
-     "date": "2026-12-22",
-     "pct": 6.67
-    },
-    {
-     "date": "2026-12-23",
-     "pct": -2.05
-    },
-    {
-     "date": "2026-12-25",
-     "pct": 5.03
-    }
-   ]
+   "notes": [],
+   "daily": []
   },
   {
    "id": "ETH",
@@ -1880,11 +1322,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": 3.22,
-   "week_so_far": 1.69,
+   "last_week": 1.75,
+   "week_so_far": null,
    "headline": "Core PCE Price Index m/m \u00b7 Wed",
    "oneliner": "All eyes on Core PCE Price Index m/m.",
-   "story": "Ethereum moved +3.2% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Ethereum. Softer than expected: bullish.",
+   "story": "Ethereum moved +1.8% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Ethereum. Softer than expected: bullish.",
    "drivers": [],
    "events": [
     {
@@ -1934,42 +1376,8 @@
      "key": "USD|Final GDP q/q|2026-12-23"
     }
    ],
-   "notes": [
-    {
-     "day": "Mon",
-     "text": "\u22123.54%"
-    },
-    {
-     "day": "Tue",
-     "text": "+3.99%"
-    },
-    {
-     "day": "Wed",
-     "text": "\u22121.35% \u00b7 Core PCE Price Index m/m, Final GDP q/q"
-    },
-    {
-     "day": "Fri",
-     "text": "+2.59%"
-    }
-   ],
-   "daily": [
-    {
-     "date": "2026-12-21",
-     "pct": -3.54
-    },
-    {
-     "date": "2026-12-22",
-     "pct": 3.99
-    },
-    {
-     "date": "2026-12-23",
-     "pct": -1.35
-    },
-    {
-     "date": "2026-12-25",
-     "pct": 2.59
-    }
-   ]
+   "notes": [],
+   "daily": []
   },
   {
    "id": "NVDA",
@@ -1979,11 +1387,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": 14.22,
-   "week_so_far": -0.09,
+   "last_week": 2.95,
+   "week_so_far": null,
    "headline": "Core PCE Price Index m/m \u00b7 Wed",
    "oneliner": "All eyes on Core PCE Price Index m/m.",
-   "story": "Nvidia moved +14.2% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Nvidia. Softer than expected: bullish.",
+   "story": "Nvidia moved +2.9% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Nvidia. Softer than expected: bullish.",
    "drivers": [],
    "events": [
     {
@@ -2033,34 +1441,8 @@
      "key": "USD|Final GDP q/q|2026-12-23"
     }
    ],
-   "notes": [
-    {
-     "day": "Mon",
-     "text": "+0.16%"
-    },
-    {
-     "day": "Tue",
-     "text": "\u22124.60%"
-    },
-    {
-     "day": "Wed",
-     "text": "+4.36% \u00b7 Core PCE Price Index m/m, Final GDP q/q"
-    }
-   ],
-   "daily": [
-    {
-     "date": "2026-12-21",
-     "pct": 0.16
-    },
-    {
-     "date": "2026-12-22",
-     "pct": -4.6
-    },
-    {
-     "date": "2026-12-23",
-     "pct": 4.36
-    }
-   ]
+   "notes": [],
+   "daily": []
   },
   {
    "id": "AAPL",
@@ -2070,11 +1452,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": 4.86,
-   "week_so_far": 1.38,
+   "last_week": 5.15,
+   "week_so_far": null,
    "headline": "Core PCE Price Index m/m \u00b7 Wed",
    "oneliner": "All eyes on Core PCE Price Index m/m.",
-   "story": "Apple moved +4.9% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Apple. Softer than expected: bullish.",
+   "story": "Apple moved +5.2% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Apple. Softer than expected: bullish.",
    "drivers": [],
    "events": [
     {
@@ -2124,34 +1506,8 @@
      "key": "USD|Final GDP q/q|2026-12-23"
     }
    ],
-   "notes": [
-    {
-     "day": "Mon",
-     "text": "+1.26%"
-    },
-    {
-     "day": "Tue",
-     "text": "\u22120.14%"
-    },
-    {
-     "day": "Wed",
-     "text": "+0.26% \u00b7 Core PCE Price Index m/m, Final GDP q/q"
-    }
-   ],
-   "daily": [
-    {
-     "date": "2026-12-21",
-     "pct": 1.26
-    },
-    {
-     "date": "2026-12-22",
-     "pct": -0.14
-    },
-    {
-     "date": "2026-12-23",
-     "pct": 0.26
-    }
-   ]
+   "notes": [],
+   "daily": []
   },
   {
    "id": "MSFT",
@@ -2161,11 +1517,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": 8.98,
-   "week_so_far": 1.78,
+   "last_week": 6.25,
+   "week_so_far": null,
    "headline": "Core PCE Price Index m/m \u00b7 Wed",
    "oneliner": "All eyes on Core PCE Price Index m/m.",
-   "story": "Microsoft moved +9.0% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Microsoft. Softer than expected: bullish.",
+   "story": "Microsoft moved +6.2% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Microsoft. Softer than expected: bullish.",
    "drivers": [],
    "events": [
     {
@@ -2215,34 +1571,8 @@
      "key": "USD|Final GDP q/q|2026-12-23"
     }
    ],
-   "notes": [
-    {
-     "day": "Mon",
-     "text": "+1.46%"
-    },
-    {
-     "day": "Tue",
-     "text": "+0.03%"
-    },
-    {
-     "day": "Wed",
-     "text": "+0.28% \u00b7 Core PCE Price Index m/m, Final GDP q/q"
-    }
-   ],
-   "daily": [
-    {
-     "date": "2026-12-21",
-     "pct": 1.46
-    },
-    {
-     "date": "2026-12-22",
-     "pct": 0.03
-    },
-    {
-     "date": "2026-12-23",
-     "pct": 0.28
-    }
-   ]
+   "notes": [],
+   "daily": []
   },
   {
    "id": "AMZN",
@@ -2252,11 +1582,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": 9.17,
-   "week_so_far": 3.32,
+   "last_week": 5.7,
+   "week_so_far": null,
    "headline": "Core PCE Price Index m/m \u00b7 Wed",
    "oneliner": "All eyes on Core PCE Price Index m/m.",
-   "story": "Amazon moved +9.2% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Amazon. Softer than expected: bullish.",
+   "story": "Amazon moved +5.7% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Amazon. Softer than expected: bullish.",
    "drivers": [],
    "events": [
     {
@@ -2306,34 +1636,8 @@
      "key": "USD|Final GDP q/q|2026-12-23"
     }
    ],
-   "notes": [
-    {
-     "day": "Mon",
-     "text": "+1.98%"
-    },
-    {
-     "day": "Tue",
-     "text": "+1.19%"
-    },
-    {
-     "day": "Wed",
-     "text": "+0.15% \u00b7 Core PCE Price Index m/m, Final GDP q/q"
-    }
-   ],
-   "daily": [
-    {
-     "date": "2026-12-21",
-     "pct": 1.98
-    },
-    {
-     "date": "2026-12-22",
-     "pct": 1.19
-    },
-    {
-     "date": "2026-12-23",
-     "pct": 0.15
-    }
-   ]
+   "notes": [],
+   "daily": []
   },
   {
    "id": "GOOGL",
@@ -2343,11 +1647,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": 8.8,
-   "week_so_far": 2.46,
+   "last_week": 4.64,
+   "week_so_far": null,
    "headline": "Core PCE Price Index m/m \u00b7 Wed",
    "oneliner": "All eyes on Core PCE Price Index m/m.",
-   "story": "Alphabet (Google) moved +8.8% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Alphabet (Google). Softer than expected: bullish.",
+   "story": "Alphabet (Google) moved +4.6% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Alphabet (Google). Softer than expected: bullish.",
    "drivers": [],
    "events": [
     {
@@ -2397,34 +1701,8 @@
      "key": "USD|Final GDP q/q|2026-12-23"
     }
    ],
-   "notes": [
-    {
-     "day": "Mon",
-     "text": "+2.72%"
-    },
-    {
-     "day": "Tue",
-     "text": "\u22120.08%"
-    },
-    {
-     "day": "Wed",
-     "text": "\u22120.17% \u00b7 Core PCE Price Index m/m, Final GDP q/q"
-    }
-   ],
-   "daily": [
-    {
-     "date": "2026-12-21",
-     "pct": 2.72
-    },
-    {
-     "date": "2026-12-22",
-     "pct": -0.08
-    },
-    {
-     "date": "2026-12-23",
-     "pct": -0.17
-    }
-   ]
+   "notes": [],
+   "daily": []
   },
   {
    "id": "META",
@@ -2434,11 +1712,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": 7.72,
-   "week_so_far": 2.48,
+   "last_week": 4.7,
+   "week_so_far": null,
    "headline": "Core PCE Price Index m/m \u00b7 Wed",
    "oneliner": "All eyes on Core PCE Price Index m/m.",
-   "story": "Meta moved +7.7% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Meta. Softer than expected: bullish.",
+   "story": "Meta moved +4.7% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Meta. Softer than expected: bullish.",
    "drivers": [],
    "events": [
     {
@@ -2488,34 +1766,8 @@
      "key": "USD|Final GDP q/q|2026-12-23"
     }
    ],
-   "notes": [
-    {
-     "day": "Mon",
-     "text": "+1.41%"
-    },
-    {
-     "day": "Tue",
-     "text": "+1.32%"
-    },
-    {
-     "day": "Wed",
-     "text": "\u22120.25% \u00b7 Core PCE Price Index m/m, Final GDP q/q"
-    }
-   ],
-   "daily": [
-    {
-     "date": "2026-12-21",
-     "pct": 1.41
-    },
-    {
-     "date": "2026-12-22",
-     "pct": 1.32
-    },
-    {
-     "date": "2026-12-23",
-     "pct": -0.25
-    }
-   ]
+   "notes": [],
+   "daily": []
   },
   {
    "id": "AVGO",
@@ -2525,11 +1777,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": 10.8,
-   "week_so_far": 2.27,
+   "last_week": 2.4,
+   "week_so_far": null,
    "headline": "Core PCE Price Index m/m \u00b7 Wed",
    "oneliner": "All eyes on Core PCE Price Index m/m.",
-   "story": "Broadcom moved +10.8% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Broadcom. Softer than expected: bullish.",
+   "story": "Broadcom moved +2.4% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Broadcom. Softer than expected: bullish.",
    "drivers": [],
    "events": [
     {
@@ -2579,34 +1831,8 @@
      "key": "USD|Final GDP q/q|2026-12-23"
     }
    ],
-   "notes": [
-    {
-     "day": "Mon",
-     "text": "+2.24%"
-    },
-    {
-     "day": "Tue",
-     "text": "\u22122.71%"
-    },
-    {
-     "day": "Wed",
-     "text": "+2.75% \u00b7 Core PCE Price Index m/m, Final GDP q/q"
-    }
-   ],
-   "daily": [
-    {
-     "date": "2026-12-21",
-     "pct": 2.24
-    },
-    {
-     "date": "2026-12-22",
-     "pct": -2.71
-    },
-    {
-     "date": "2026-12-23",
-     "pct": 2.75
-    }
-   ]
+   "notes": [],
+   "daily": []
   },
   {
    "id": "TSLA",
@@ -2616,11 +1842,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": 8.38,
-   "week_so_far": 0.18,
+   "last_week": 4.65,
+   "week_so_far": null,
    "headline": "Core PCE Price Index m/m \u00b7 Wed",
    "oneliner": "All eyes on Core PCE Price Index m/m.",
-   "story": "Tesla moved +8.4% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Tesla. Softer than expected: bullish.",
+   "story": "Tesla moved +4.7% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Tesla. Softer than expected: bullish.",
    "drivers": [],
    "events": [
     {
@@ -2670,34 +1896,8 @@
      "key": "USD|Final GDP q/q|2026-12-23"
     }
    ],
-   "notes": [
-    {
-     "day": "Mon",
-     "text": "\u22120.46%"
-    },
-    {
-     "day": "Tue",
-     "text": "+0.16%"
-    },
-    {
-     "day": "Wed",
-     "text": "+0.47% \u00b7 Core PCE Price Index m/m, Final GDP q/q"
-    }
-   ],
-   "daily": [
-    {
-     "date": "2026-12-21",
-     "pct": -0.46
-    },
-    {
-     "date": "2026-12-22",
-     "pct": 0.16
-    },
-    {
-     "date": "2026-12-23",
-     "pct": 0.47
-    }
-   ]
+   "notes": [],
+   "daily": []
   },
   {
    "id": "BRKB",
@@ -2707,11 +1907,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": 4.88,
-   "week_so_far": 1.6,
+   "last_week": 3.75,
+   "week_so_far": null,
    "headline": "Core PCE Price Index m/m \u00b7 Wed",
    "oneliner": "All eyes on Core PCE Price Index m/m.",
-   "story": "Berkshire Hathaway moved +4.9% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Berkshire Hathaway. Softer than expected: bullish.",
+   "story": "Berkshire Hathaway moved +3.7% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Berkshire Hathaway. Softer than expected: bullish.",
    "drivers": [],
    "events": [
     {
@@ -2761,34 +1961,8 @@
      "key": "USD|Final GDP q/q|2026-12-23"
     }
    ],
-   "notes": [
-    {
-     "day": "Mon",
-     "text": "+0.27%"
-    },
-    {
-     "day": "Tue",
-     "text": "+1.11%"
-    },
-    {
-     "day": "Wed",
-     "text": "+0.21% \u00b7 Core PCE Price Index m/m, Final GDP q/q"
-    }
-   ],
-   "daily": [
-    {
-     "date": "2026-12-21",
-     "pct": 0.27
-    },
-    {
-     "date": "2026-12-22",
-     "pct": 1.11
-    },
-    {
-     "date": "2026-12-23",
-     "pct": 0.21
-    }
-   ]
+   "notes": [],
+   "daily": []
   },
   {
    "id": "JPM",
@@ -2798,11 +1972,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": 5.81,
-   "week_so_far": 1.56,
+   "last_week": 3.52,
+   "week_so_far": null,
    "headline": "Core PCE Price Index m/m \u00b7 Wed",
    "oneliner": "All eyes on Core PCE Price Index m/m.",
-   "story": "JPMorgan Chase moved +5.8% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: mildly bearish for JPMorgan Chase. Softer than expected: mildly bullish.",
+   "story": "JPMorgan Chase moved +3.5% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: mildly bearish for JPMorgan Chase. Softer than expected: mildly bullish.",
    "drivers": [],
    "events": [
     {
@@ -2852,34 +2026,8 @@
      "key": "USD|Final GDP q/q|2026-12-23"
     }
    ],
-   "notes": [
-    {
-     "day": "Mon",
-     "text": "+0.56%"
-    },
-    {
-     "day": "Tue",
-     "text": "+0.51%"
-    },
-    {
-     "day": "Wed",
-     "text": "+0.48% \u00b7 Core PCE Price Index m/m, Final GDP q/q"
-    }
-   ],
-   "daily": [
-    {
-     "date": "2026-12-21",
-     "pct": 0.56
-    },
-    {
-     "date": "2026-12-22",
-     "pct": 0.51
-    },
-    {
-     "date": "2026-12-23",
-     "pct": 0.48
-    }
-   ]
+   "notes": [],
+   "daily": []
   },
   {
    "id": "LLY",
@@ -2889,11 +2037,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": -0.14,
-   "week_so_far": 1.08,
+   "last_week": 1.87,
+   "week_so_far": null,
    "headline": "Core PCE Price Index m/m \u00b7 Wed",
    "oneliner": "All eyes on Core PCE Price Index m/m.",
-   "story": "Eli Lilly moved \u22120.1% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Eli Lilly. Softer than expected: bullish.",
+   "story": "Eli Lilly moved +1.9% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Eli Lilly. Softer than expected: bullish.",
    "drivers": [],
    "events": [
     {
@@ -2943,34 +2091,8 @@
      "key": "USD|Final GDP q/q|2026-12-23"
     }
    ],
-   "notes": [
-    {
-     "day": "Mon",
-     "text": "\u22120.04%"
-    },
-    {
-     "day": "Tue",
-     "text": "+0.55%"
-    },
-    {
-     "day": "Wed",
-     "text": "+0.57% \u00b7 Core PCE Price Index m/m, Final GDP q/q"
-    }
-   ],
-   "daily": [
-    {
-     "date": "2026-12-21",
-     "pct": -0.04
-    },
-    {
-     "date": "2026-12-22",
-     "pct": 0.55
-    },
-    {
-     "date": "2026-12-23",
-     "pct": 0.57
-    }
-   ]
+   "notes": [],
+   "daily": []
   },
   {
    "id": "V",
@@ -2980,11 +2102,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": 5.2,
-   "week_so_far": 2.9,
+   "last_week": 5.61,
+   "week_so_far": null,
    "headline": "Core PCE Price Index m/m \u00b7 Wed",
    "oneliner": "All eyes on Core PCE Price Index m/m.",
-   "story": "Visa moved +5.2% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Visa. Softer than expected: bullish.",
+   "story": "Visa moved +5.6% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Visa. Softer than expected: bullish.",
    "drivers": [],
    "events": [
     {
@@ -3034,34 +2156,8 @@
      "key": "USD|Final GDP q/q|2026-12-23"
     }
    ],
-   "notes": [
-    {
-     "day": "Mon",
-     "text": "+1.05%"
-    },
-    {
-     "day": "Tue",
-     "text": "+1.39%"
-    },
-    {
-     "day": "Wed",
-     "text": "+0.46% \u00b7 Core PCE Price Index m/m, Final GDP q/q"
-    }
-   ],
-   "daily": [
-    {
-     "date": "2026-12-21",
-     "pct": 1.05
-    },
-    {
-     "date": "2026-12-22",
-     "pct": 1.39
-    },
-    {
-     "date": "2026-12-23",
-     "pct": 0.46
-    }
-   ]
+   "notes": [],
+   "daily": []
   },
   {
    "id": "MA",
@@ -3071,11 +2167,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": 4.78,
-   "week_so_far": 2.81,
+   "last_week": 6.15,
+   "week_so_far": null,
    "headline": "Core PCE Price Index m/m \u00b7 Wed",
    "oneliner": "All eyes on Core PCE Price Index m/m.",
-   "story": "Mastercard moved +4.8% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Mastercard. Softer than expected: bullish.",
+   "story": "Mastercard moved +6.2% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Mastercard. Softer than expected: bullish.",
    "drivers": [],
    "events": [
     {
@@ -3125,34 +2221,8 @@
      "key": "USD|Final GDP q/q|2026-12-23"
     }
    ],
-   "notes": [
-    {
-     "day": "Mon",
-     "text": "+0.64%"
-    },
-    {
-     "day": "Tue",
-     "text": "+1.65%"
-    },
-    {
-     "day": "Wed",
-     "text": "+0.52% \u00b7 Core PCE Price Index m/m, Final GDP q/q"
-    }
-   ],
-   "daily": [
-    {
-     "date": "2026-12-21",
-     "pct": 0.64
-    },
-    {
-     "date": "2026-12-22",
-     "pct": 1.65
-    },
-    {
-     "date": "2026-12-23",
-     "pct": 0.52
-    }
-   ]
+   "notes": [],
+   "daily": []
   },
   {
    "id": "WMT",
@@ -3162,11 +2232,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": 3.28,
-   "week_so_far": 1.29,
+   "last_week": 3.82,
+   "week_so_far": null,
    "headline": "Core PCE Price Index m/m \u00b7 Wed",
    "oneliner": "All eyes on Core PCE Price Index m/m.",
-   "story": "Walmart moved +3.3% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Walmart. Softer than expected: bullish.",
+   "story": "Walmart moved +3.8% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Walmart. Softer than expected: bullish.",
    "drivers": [],
    "events": [
     {
@@ -3216,34 +2286,8 @@
      "key": "USD|Final GDP q/q|2026-12-23"
     }
    ],
-   "notes": [
-    {
-     "day": "Mon",
-     "text": "\u22120.10%"
-    },
-    {
-     "day": "Tue",
-     "text": "+1.05%"
-    },
-    {
-     "day": "Wed",
-     "text": "+0.33% \u00b7 Core PCE Price Index m/m, Final GDP q/q"
-    }
-   ],
-   "daily": [
-    {
-     "date": "2026-12-21",
-     "pct": -0.1
-    },
-    {
-     "date": "2026-12-22",
-     "pct": 1.05
-    },
-    {
-     "date": "2026-12-23",
-     "pct": 0.33
-    }
-   ]
+   "notes": [],
+   "daily": []
   },
   {
    "id": "ORCL",
@@ -3253,11 +2297,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": 4.8,
-   "week_so_far": -2.19,
+   "last_week": 0.02,
+   "week_so_far": null,
    "headline": "Core PCE Price Index m/m \u00b7 Wed",
    "oneliner": "All eyes on Core PCE Price Index m/m.",
-   "story": "Oracle moved +4.8% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Oracle. Softer than expected: bullish.",
+   "story": "Oracle moved +0.0% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Oracle. Softer than expected: bullish.",
    "drivers": [],
    "events": [
     {
@@ -3307,34 +2351,8 @@
      "key": "USD|Final GDP q/q|2026-12-23"
     }
    ],
-   "notes": [
-    {
-     "day": "Mon",
-     "text": "+0.43%"
-    },
-    {
-     "day": "Tue",
-     "text": "\u22122.41%"
-    },
-    {
-     "day": "Wed",
-     "text": "\u22120.20% \u00b7 Core PCE Price Index m/m, Final GDP q/q"
-    }
-   ],
-   "daily": [
-    {
-     "date": "2026-12-21",
-     "pct": 0.43
-    },
-    {
-     "date": "2026-12-22",
-     "pct": -2.41
-    },
-    {
-     "date": "2026-12-23",
-     "pct": -0.2
-    }
-   ]
+   "notes": [],
+   "daily": []
   },
   {
    "id": "NFLX",
@@ -3344,11 +2362,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": 8.64,
-   "week_so_far": 5.16,
+   "last_week": 8.45,
+   "week_so_far": null,
    "headline": "Core PCE Price Index m/m \u00b7 Wed",
    "oneliner": "All eyes on Core PCE Price Index m/m.",
-   "story": "Netflix moved +8.6% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Netflix. Softer than expected: bullish.",
+   "story": "Netflix moved +8.4% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Netflix. Softer than expected: bullish.",
    "drivers": [],
    "events": [
     {
@@ -3398,34 +2416,8 @@
      "key": "USD|Final GDP q/q|2026-12-23"
     }
    ],
-   "notes": [
-    {
-     "day": "Mon",
-     "text": "+2.50%"
-    },
-    {
-     "day": "Tue",
-     "text": "+0.21%"
-    },
-    {
-     "day": "Wed",
-     "text": "+2.45% \u00b7 Core PCE Price Index m/m, Final GDP q/q"
-    }
-   ],
-   "daily": [
-    {
-     "date": "2026-12-21",
-     "pct": 2.5
-    },
-    {
-     "date": "2026-12-22",
-     "pct": 0.21
-    },
-    {
-     "date": "2026-12-23",
-     "pct": 2.45
-    }
-   ]
+   "notes": [],
+   "daily": []
   },
   {
    "id": "XOM",
@@ -3435,11 +2427,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": 8.36,
-   "week_so_far": 3.13,
+   "last_week": 6.68,
+   "week_so_far": null,
    "headline": "Core PCE Price Index m/m \u00b7 Wed",
    "oneliner": "All eyes on Core PCE Price Index m/m.",
-   "story": "Exxon Mobil moved +8.4% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: mildly bearish for Exxon Mobil. Softer than expected: mildly bullish.",
+   "story": "Exxon Mobil moved +6.7% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: mildly bearish for Exxon Mobil. Softer than expected: mildly bullish.",
    "drivers": [],
    "events": [
     {
@@ -3489,34 +2481,8 @@
      "key": "USD|Final GDP q/q|2026-12-23"
     }
    ],
-   "notes": [
-    {
-     "day": "Mon",
-     "text": "+1.03%"
-    },
-    {
-     "day": "Tue",
-     "text": "+1.78%"
-    },
-    {
-     "day": "Wed",
-     "text": "+0.32% \u00b7 Core PCE Price Index m/m, Final GDP q/q"
-    }
-   ],
-   "daily": [
-    {
-     "date": "2026-12-21",
-     "pct": 1.03
-    },
-    {
-     "date": "2026-12-22",
-     "pct": 1.78
-    },
-    {
-     "date": "2026-12-23",
-     "pct": 0.32
-    }
-   ]
+   "notes": [],
+   "daily": []
   },
   {
    "id": "COST",
@@ -3526,11 +2492,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": 3.26,
-   "week_so_far": 0.55,
+   "last_week": 3.15,
+   "week_so_far": null,
    "headline": "Core PCE Price Index m/m \u00b7 Wed",
    "oneliner": "All eyes on Core PCE Price Index m/m.",
-   "story": "Costco moved +3.3% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Costco. Softer than expected: bullish.",
+   "story": "Costco moved +3.1% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Costco. Softer than expected: bullish.",
    "drivers": [],
    "events": [
     {
@@ -3580,34 +2546,8 @@
      "key": "USD|Final GDP q/q|2026-12-23"
     }
    ],
-   "notes": [
-    {
-     "day": "Mon",
-     "text": "\u22121.00%"
-    },
-    {
-     "day": "Tue",
-     "text": "+1.66%"
-    },
-    {
-     "day": "Wed",
-     "text": "\u22120.11% \u00b7 Core PCE Price Index m/m, Final GDP q/q"
-    }
-   ],
-   "daily": [
-    {
-     "date": "2026-12-21",
-     "pct": -1.0
-    },
-    {
-     "date": "2026-12-22",
-     "pct": 1.66
-    },
-    {
-     "date": "2026-12-23",
-     "pct": -0.11
-    }
-   ]
+   "notes": [],
+   "daily": []
   },
   {
    "id": "AMD",
@@ -3617,11 +2557,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": 7.3,
-   "week_so_far": -4.82,
+   "last_week": -5.14,
+   "week_so_far": null,
    "headline": "Core PCE Price Index m/m \u00b7 Wed",
    "oneliner": "All eyes on Core PCE Price Index m/m.",
-   "story": "AMD moved +7.3% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for AMD. Softer than expected: bullish.",
+   "story": "AMD moved \u22125.1% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for AMD. Softer than expected: bullish.",
    "drivers": [],
    "events": [
     {
@@ -3671,34 +2611,8 @@
      "key": "USD|Final GDP q/q|2026-12-23"
     }
    ],
-   "notes": [
-    {
-     "day": "Mon",
-     "text": "\u22121.54%"
-    },
-    {
-     "day": "Tue",
-     "text": "\u22125.80%"
-    },
-    {
-     "day": "Wed",
-     "text": "+2.52% \u00b7 Core PCE Price Index m/m, Final GDP q/q"
-    }
-   ],
-   "daily": [
-    {
-     "date": "2026-12-21",
-     "pct": -1.54
-    },
-    {
-     "date": "2026-12-22",
-     "pct": -5.8
-    },
-    {
-     "date": "2026-12-23",
-     "pct": 2.52
-    }
-   ]
+   "notes": [],
+   "daily": []
   },
   {
    "id": "PLTR",
@@ -3708,11 +2622,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": 13.59,
-   "week_so_far": 1.75,
+   "last_week": 6.86,
+   "week_so_far": null,
    "headline": "Core PCE Price Index m/m \u00b7 Wed",
    "oneliner": "All eyes on Core PCE Price Index m/m.",
-   "story": "Palantir moved +13.6% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Palantir. Softer than expected: bullish.",
+   "story": "Palantir moved +6.9% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Palantir. Softer than expected: bullish.",
    "drivers": [],
    "events": [
     {
@@ -3762,34 +2676,8 @@
      "key": "USD|Final GDP q/q|2026-12-23"
     }
    ],
-   "notes": [
-    {
-     "day": "Mon",
-     "text": "+1.36%"
-    },
-    {
-     "day": "Tue",
-     "text": "\u22120.62%"
-    },
-    {
-     "day": "Wed",
-     "text": "+1.01% \u00b7 Core PCE Price Index m/m, Final GDP q/q"
-    }
-   ],
-   "daily": [
-    {
-     "date": "2026-12-21",
-     "pct": 1.36
-    },
-    {
-     "date": "2026-12-22",
-     "pct": -0.62
-    },
-    {
-     "date": "2026-12-23",
-     "pct": 1.01
-    }
-   ]
+   "notes": [],
+   "daily": []
   }
  ]
 }
