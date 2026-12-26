@@ -260,7 +260,7 @@
  ],
  "week": "Dec 28 \u2013 Jan 1, 2027",
  "monday": "2026-12-28",
- "updated": "Sat Dec 26, 2:28 AM WAT",
+ "updated": "Sat Dec 26, 3:38 AM WAT",
  "big_picture": {
   "text": "US inflation Wed.",
   "chips": [
@@ -1257,11 +1257,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": 6.28,
+   "last_week": 6.07,
    "week_so_far": null,
    "headline": "Core PCE Price Index m/m \u00b7 Wed",
    "oneliner": "All eyes on Core PCE Price Index m/m.",
-   "story": "Bitcoin moved +6.3% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Bitcoin. Softer than expected: bullish.",
+   "story": "Bitcoin moved +6.1% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Bitcoin. Softer than expected: bullish.",
    "drivers": [],
    "events": [
     {
@@ -1322,11 +1322,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": 1.75,
+   "last_week": 1.45,
    "week_so_far": null,
    "headline": "Core PCE Price Index m/m \u00b7 Wed",
    "oneliner": "All eyes on Core PCE Price Index m/m.",
-   "story": "Ethereum moved +1.8% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Ethereum. Softer than expected: bullish.",
+   "story": "Ethereum moved +1.5% last week. The big one this week is Core PCE Price Index m/m on Wed at 2:30 PM WAT (forecast 0.2%). Hotter than expected: bearish for Ethereum. Softer than expected: bullish.",
    "drivers": [],
    "events": [
     {
