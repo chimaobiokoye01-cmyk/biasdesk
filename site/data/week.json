@@ -4,16 +4,16 @@
    "code": "USD",
    "name": "US dollar",
    "country": "United States",
-   "move": 0.24,
+   "move": 0.51,
    "vs": "vs major currencies",
-   "headline": "FOMC Meeting Minutes, Wed",
+   "headline": "No big releases left this week",
    "events": 2
   },
   {
    "code": "EUR",
    "name": "Euro",
    "country": "Euro area",
-   "move": -0.4,
+   "move": -0.74,
    "vs": "vs US dollar",
    "headline": "No big releases this week",
    "events": 0
@@ -22,7 +22,7 @@
    "code": "GBP",
    "name": "British pound",
    "country": "United Kingdom",
-   "move": -0.14,
+   "move": -0.44,
    "vs": "vs US dollar",
    "headline": "No big releases this week",
    "events": 0
@@ -31,7 +31,7 @@
    "code": "JPY",
    "name": "Japanese yen",
    "country": "Japan",
-   "move": -0.57,
+   "move": -0.32,
    "vs": "vs US dollar",
    "headline": "No big releases this week",
    "events": 0
@@ -40,7 +40,7 @@
    "code": "AUD",
    "name": "Australian dollar",
    "country": "Australia",
-   "move": -0.0,
+   "move": -0.41,
    "vs": "vs US dollar",
    "headline": "No big releases this week",
    "events": 0
@@ -49,7 +49,7 @@
    "code": "CAD",
    "name": "Canadian dollar",
    "country": "Canada",
-   "move": -0.3,
+   "move": -0.42,
    "vs": "vs US dollar",
    "headline": "No big releases this week",
    "events": 0
@@ -58,7 +58,7 @@
    "code": "CHF",
    "name": "Swiss franc",
    "country": "Switzerland",
-   "move": -0.22,
+   "move": -0.48,
    "vs": "vs US dollar",
    "headline": "No big releases this week",
    "events": 0
@@ -67,7 +67,7 @@
    "code": "NZD",
    "name": "New Zealand dollar",
    "country": "New Zealand",
-   "move": -0.04,
+   "move": -0.78,
    "vs": "vs US dollar",
    "headline": "No big releases this week",
    "events": 0
@@ -149,7 +149,7 @@
  ],
  "week": "Dec 28 \u2013 Jan 1, 2027",
  "monday": "2026-12-28",
- "updated": "Wed Dec 30, 3:03 AM WAT",
+ "updated": "Thu Dec 31, 2:50 AM WAT",
  "big_picture": {
   "text": "A quiet week for scheduled news.",
   "chips": []
@@ -170,11 +170,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": 0.83,
-   "week_so_far": -0.89,
+   "last_week": -1.11,
+   "week_so_far": -1.61,
    "headline": "FOMC Meeting Minutes \u00b7 Wed",
    "oneliner": "All eyes on FOMC Meeting Minutes.",
-   "story": "US100 moved +0.8% last week. The big one this week is FOMC Meeting Minutes on Wed at 8:00 PM WAT. Hawkish (tough on inflation): bearish for US100. Dovish (open to easier policy): bullish.",
+   "story": "US100 moved \u22121.1% last week. The big one this week is FOMC Meeting Minutes on Wed at 8:00 PM WAT. Hawkish (tough on inflation): bearish for US100. Dovish (open to easier policy): bullish.",
    "drivers": [],
    "events": [
     {
@@ -209,6 +209,10 @@
     {
      "day": "Tue",
      "text": "\u22120.60%"
+    },
+    {
+     "day": "Wed",
+     "text": "\u22120.72% \u00b7 FOMC Meeting Minutes"
     }
    ],
    "daily": [
@@ -219,6 +223,10 @@
     {
      "date": "2026-12-29",
      "pct": -0.6
+    },
+    {
+     "date": "2026-12-30",
+     "pct": -0.72
     }
    ]
   },
@@ -230,11 +238,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": 1.03,
-   "week_so_far": -0.51,
+   "last_week": -0.64,
+   "week_so_far": -1.34,
    "headline": "FOMC Meeting Minutes \u00b7 Wed",
    "oneliner": "All eyes on FOMC Meeting Minutes.",
-   "story": "US500 moved +1.0% last week. The big one this week is FOMC Meeting Minutes on Wed at 8:00 PM WAT. Hawkish (tough on inflation): bearish for US500. Dovish (open to easier policy): bullish.",
+   "story": "US500 moved \u22120.6% last week. The big one this week is FOMC Meeting Minutes on Wed at 8:00 PM WAT. Hawkish (tough on inflation): bearish for US500. Dovish (open to easier policy): bullish.",
    "drivers": [],
    "events": [
     {
@@ -269,6 +277,10 @@
     {
      "day": "Tue",
      "text": "\u22120.34%"
+    },
+    {
+     "day": "Wed",
+     "text": "\u22120.84% \u00b7 FOMC Meeting Minutes"
     }
    ],
    "daily": [
@@ -279,6 +291,10 @@
     {
      "date": "2026-12-29",
      "pct": -0.34
+    },
+    {
+     "date": "2026-12-30",
+     "pct": -0.84
     }
    ]
   },
@@ -290,11 +306,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": 1.36,
-   "week_so_far": -0.16,
+   "last_week": -0.29,
+   "week_so_far": -1.14,
    "headline": "FOMC Meeting Minutes \u00b7 Wed",
    "oneliner": "All eyes on FOMC Meeting Minutes.",
-   "story": "US30 moved +1.4% last week. The big one this week is FOMC Meeting Minutes on Wed at 8:00 PM WAT. Hawkish (tough on inflation): bearish for US30. Dovish (open to easier policy): bullish.",
+   "story": "US30 moved \u22120.3% last week. The big one this week is FOMC Meeting Minutes on Wed at 8:00 PM WAT. Hawkish (tough on inflation): bearish for US30. Dovish (open to easier policy): bullish.",
    "drivers": [],
    "events": [
     {
@@ -329,6 +345,10 @@
     {
      "day": "Tue",
      "text": "\u22120.05%"
+    },
+    {
+     "day": "Wed",
+     "text": "\u22120.98% \u00b7 FOMC Meeting Minutes"
     }
    ],
    "daily": [
@@ -339,6 +359,10 @@
     {
      "date": "2026-12-29",
      "pct": -0.05
+    },
+    {
+     "date": "2026-12-30",
+     "pct": -0.98
     }
    ]
   },
@@ -350,11 +374,11 @@
    "ccys": [
     "EUR"
    ],
-   "last_week": 2.59,
-   "week_so_far": 0.57,
+   "last_week": 2.13,
+   "week_so_far": 0.71,
    "headline": "FOMC Meeting Minutes \u00b7 Wed",
    "oneliner": "All eyes on FOMC Meeting Minutes.",
-   "story": "GER40 moved +2.6% last week. The big one this week is FOMC Meeting Minutes on Wed at 8:00 PM WAT. Hawkish (tough on inflation): mildly bearish for GER40. Dovish (open to easier policy): mildly bullish.",
+   "story": "GER40 moved +2.1% last week. The big one this week is FOMC Meeting Minutes on Wed at 8:00 PM WAT. Hawkish (tough on inflation): mildly bearish for GER40. Dovish (open to easier policy): mildly bullish.",
    "drivers": [],
    "events": [
     {
@@ -385,12 +409,20 @@
     {
      "day": "Mon",
      "text": "+0.57%"
+    },
+    {
+     "day": "Tue",
+     "text": "+0.15%"
     }
    ],
    "daily": [
     {
      "date": "2026-12-28",
      "pct": 0.57
+    },
+    {
+     "date": "2026-12-29",
+     "pct": 0.15
     }
    ]
   },
@@ -403,8 +435,8 @@
     "EUR",
     "USD"
    ],
-   "last_week": -0.67,
-   "week_so_far": -0.4,
+   "last_week": -0.74,
+   "week_so_far": -0.74,
    "headline": "FOMC Meeting Minutes \u00b7 Wed",
    "oneliner": "All eyes on FOMC Meeting Minutes.",
    "story": "EUR/USD moved \u22120.7% last week. The big one this week is FOMC Meeting Minutes on Wed at 8:00 PM WAT. Hawkish (tough on inflation): bearish for EUR/USD. Dovish (open to easier policy): bullish.",
@@ -445,7 +477,11 @@
     },
     {
      "day": "Wed",
-     "text": "\u22120.41% \u00b7 FOMC Meeting Minutes"
+     "text": "\u22120.44% \u00b7 FOMC Meeting Minutes"
+    },
+    {
+     "day": "Thu",
+     "text": "\u22120.32%"
     }
    ],
    "daily": [
@@ -459,7 +495,11 @@
     },
     {
      "date": "2026-12-30",
-     "pct": -0.41
+     "pct": -0.44
+    },
+    {
+     "date": "2026-12-31",
+     "pct": -0.32
     }
    ]
   },
@@ -472,11 +512,11 @@
     "GBP",
     "USD"
    ],
-   "last_week": -0.51,
-   "week_so_far": -0.14,
+   "last_week": -0.44,
+   "week_so_far": -0.44,
    "headline": "FOMC Meeting Minutes \u00b7 Wed",
    "oneliner": "All eyes on FOMC Meeting Minutes.",
-   "story": "GBP/USD moved \u22120.5% last week. The big one this week is FOMC Meeting Minutes on Wed at 8:00 PM WAT. Hawkish (tough on inflation): bearish for GBP/USD. Dovish (open to easier policy): bullish.",
+   "story": "GBP/USD moved \u22120.4% last week. The big one this week is FOMC Meeting Minutes on Wed at 8:00 PM WAT. Hawkish (tough on inflation): bearish for GBP/USD. Dovish (open to easier policy): bullish.",
    "drivers": [],
    "events": [
     {
@@ -515,6 +555,10 @@
     {
      "day": "Wed",
      "text": "\u22120.36% \u00b7 FOMC Meeting Minutes"
+    },
+    {
+     "day": "Thu",
+     "text": "\u22120.30%"
     }
    ],
    "daily": [
@@ -529,6 +573,10 @@
     {
      "date": "2026-12-30",
      "pct": -0.36
+    },
+    {
+     "date": "2026-12-31",
+     "pct": -0.3
     }
    ]
   },
@@ -541,11 +589,11 @@
     "USD",
     "JPY"
    ],
-   "last_week": 0.69,
-   "week_so_far": 0.57,
+   "last_week": 0.32,
+   "week_so_far": 0.32,
    "headline": "FOMC Meeting Minutes \u00b7 Wed",
    "oneliner": "All eyes on FOMC Meeting Minutes.",
-   "story": "USD/JPY moved +0.7% last week. The big one this week is FOMC Meeting Minutes on Wed at 8:00 PM WAT. Hawkish (tough on inflation): bullish for USD/JPY. Dovish (open to easier policy): bearish.",
+   "story": "USD/JPY moved +0.3% last week. The big one this week is FOMC Meeting Minutes on Wed at 8:00 PM WAT. Hawkish (tough on inflation): bullish for USD/JPY. Dovish (open to easier policy): bearish.",
    "drivers": [],
    "events": [
     {
@@ -584,6 +632,10 @@
     {
      "day": "Wed",
      "text": "+0.09% \u00b7 FOMC Meeting Minutes"
+    },
+    {
+     "day": "Thu",
+     "text": "\u22120.25%"
     }
    ],
    "daily": [
@@ -598,6 +650,10 @@
     {
      "date": "2026-12-30",
      "pct": 0.09
+    },
+    {
+     "date": "2026-12-31",
+     "pct": -0.25
     }
    ]
   },
@@ -610,11 +666,11 @@
     "AUD",
     "USD"
    ],
-   "last_week": -0.04,
-   "week_so_far": -0.0,
+   "last_week": -0.41,
+   "week_so_far": -0.41,
    "headline": "FOMC Meeting Minutes \u00b7 Wed",
    "oneliner": "All eyes on FOMC Meeting Minutes.",
-   "story": "AUD/USD moved \u22120.0% last week. The big one this week is FOMC Meeting Minutes on Wed at 8:00 PM WAT. Hawkish (tough on inflation): bearish for AUD/USD. Dovish (open to easier policy): bullish.",
+   "story": "AUD/USD moved \u22120.4% last week. The big one this week is FOMC Meeting Minutes on Wed at 8:00 PM WAT. Hawkish (tough on inflation): bearish for AUD/USD. Dovish (open to easier policy): bullish.",
    "drivers": [],
    "events": [
     {
@@ -652,7 +708,11 @@
     },
     {
      "day": "Wed",
-     "text": "\u22120.18% \u00b7 FOMC Meeting Minutes"
+     "text": "\u22120.30% \u00b7 FOMC Meeting Minutes"
+    },
+    {
+     "day": "Thu",
+     "text": "\u22120.29%"
     }
    ],
    "daily": [
@@ -666,7 +726,11 @@
     },
     {
      "date": "2026-12-30",
-     "pct": -0.18
+     "pct": -0.3
+    },
+    {
+     "date": "2026-12-31",
+     "pct": -0.29
     }
    ]
   },
@@ -679,11 +743,11 @@
     "USD",
     "CAD"
    ],
-   "last_week": 0.47,
-   "week_so_far": 0.3,
+   "last_week": 0.42,
+   "week_so_far": 0.42,
    "headline": "FOMC Meeting Minutes \u00b7 Wed",
    "oneliner": "All eyes on FOMC Meeting Minutes.",
-   "story": "USD/CAD moved +0.5% last week. The big one this week is FOMC Meeting Minutes on Wed at 8:00 PM WAT. Hawkish (tough on inflation): bullish for USD/CAD. Dovish (open to easier policy): bearish.",
+   "story": "USD/CAD moved +0.4% last week. The big one this week is FOMC Meeting Minutes on Wed at 8:00 PM WAT. Hawkish (tough on inflation): bullish for USD/CAD. Dovish (open to easier policy): bearish.",
    "drivers": [],
    "events": [
     {
@@ -721,7 +785,11 @@
     },
     {
      "day": "Wed",
-     "text": "+0.42% \u00b7 FOMC Meeting Minutes"
+     "text": "+0.43% \u00b7 FOMC Meeting Minutes"
+    },
+    {
+     "day": "Thu",
+     "text": "+0.11%"
     }
    ],
    "daily": [
@@ -735,7 +803,11 @@
     },
     {
      "date": "2026-12-30",
-     "pct": 0.42
+     "pct": 0.43
+    },
+    {
+     "date": "2026-12-31",
+     "pct": 0.11
     }
    ]
   },
@@ -748,11 +820,11 @@
     "USD",
     "CHF"
    ],
-   "last_week": 0.29,
-   "week_so_far": 0.22,
+   "last_week": 0.48,
+   "week_so_far": 0.48,
    "headline": "FOMC Meeting Minutes \u00b7 Wed",
    "oneliner": "All eyes on FOMC Meeting Minutes.",
-   "story": "USD/CHF moved +0.3% last week. The big one this week is FOMC Meeting Minutes on Wed at 8:00 PM WAT. Hawkish (tough on inflation): bullish for USD/CHF. Dovish (open to easier policy): bearish.",
+   "story": "USD/CHF moved +0.5% last week. The big one this week is FOMC Meeting Minutes on Wed at 8:00 PM WAT. Hawkish (tough on inflation): bullish for USD/CHF. Dovish (open to easier policy): bearish.",
    "drivers": [],
    "events": [
     {
@@ -790,7 +862,11 @@
     },
     {
      "day": "Wed",
-     "text": "+0.30% \u00b7 FOMC Meeting Minutes"
+     "text": "+0.37% \u00b7 FOMC Meeting Minutes"
+    },
+    {
+     "day": "Thu",
+     "text": "+0.19%"
     }
    ],
    "daily": [
@@ -804,7 +880,11 @@
     },
     {
      "date": "2026-12-30",
-     "pct": 0.3
+     "pct": 0.37
+    },
+    {
+     "date": "2026-12-31",
+     "pct": 0.19
     }
    ]
   },
@@ -817,11 +897,11 @@
     "NZD",
     "USD"
    ],
-   "last_week": -0.28,
-   "week_so_far": -0.04,
+   "last_week": -0.78,
+   "week_so_far": -0.78,
    "headline": "FOMC Meeting Minutes \u00b7 Wed",
    "oneliner": "All eyes on FOMC Meeting Minutes.",
-   "story": "NZD/USD moved \u22120.3% last week. The big one this week is FOMC Meeting Minutes on Wed at 8:00 PM WAT. Hawkish (tough on inflation): bearish for NZD/USD. Dovish (open to easier policy): bullish.",
+   "story": "NZD/USD moved \u22120.8% last week. The big one this week is FOMC Meeting Minutes on Wed at 8:00 PM WAT. Hawkish (tough on inflation): bearish for NZD/USD. Dovish (open to easier policy): bullish.",
    "drivers": [],
    "events": [
     {
@@ -859,7 +939,11 @@
     },
     {
      "day": "Wed",
-     "text": "\u22120.13% \u00b7 FOMC Meeting Minutes"
+     "text": "\u22120.37% \u00b7 FOMC Meeting Minutes"
+    },
+    {
+     "day": "Thu",
+     "text": "\u22120.51%"
     }
    ],
    "daily": [
@@ -873,7 +957,11 @@
     },
     {
      "date": "2026-12-30",
-     "pct": -0.13
+     "pct": -0.37
+    },
+    {
+     "date": "2026-12-31",
+     "pct": -0.51
     }
    ]
   },
@@ -885,11 +973,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": -1.45,
-   "week_so_far": -2.22,
+   "last_week": -3.43,
+   "week_so_far": -3.47,
    "headline": "FOMC Meeting Minutes \u00b7 Wed",
    "oneliner": "All eyes on FOMC Meeting Minutes.",
-   "story": "Gold moved \u22121.5% last week. The big one this week is FOMC Meeting Minutes on Wed at 8:00 PM WAT. Hawkish (tough on inflation): bearish for Gold. Dovish (open to easier policy): bullish.",
+   "story": "Gold moved \u22123.4% last week. The big one this week is FOMC Meeting Minutes on Wed at 8:00 PM WAT. Hawkish (tough on inflation): bearish for Gold. Dovish (open to easier policy): bullish.",
    "drivers": [],
    "events": [
     {
@@ -926,8 +1014,8 @@
      "text": "\u22121.08%"
     },
     {
-     "day": "Wed",
-     "text": "+0.05% \u00b7 FOMC Meeting Minutes"
+     "day": "Thu",
+     "text": "\u22121.20%"
     }
    ],
    "daily": [
@@ -940,8 +1028,8 @@
      "pct": -1.08
     },
     {
-     "date": "2026-12-30",
-     "pct": 0.05
+     "date": "2026-12-31",
+     "pct": -1.2
     }
    ]
   },
@@ -953,11 +1041,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": 0.12,
-   "week_so_far": -2.15,
+   "last_week": -4.91,
+   "week_so_far": -4.99,
    "headline": "FOMC Meeting Minutes \u00b7 Wed",
    "oneliner": "All eyes on FOMC Meeting Minutes.",
-   "story": "Silver moved +0.1% last week. The big one this week is FOMC Meeting Minutes on Wed at 8:00 PM WAT. Hawkish (tough on inflation): bearish for Silver. Dovish (open to easier policy): bullish.",
+   "story": "Silver moved \u22124.9% last week. The big one this week is FOMC Meeting Minutes on Wed at 8:00 PM WAT. Hawkish (tough on inflation): bearish for Silver. Dovish (open to easier policy): bullish.",
    "drivers": [],
    "events": [
     {
@@ -994,8 +1082,8 @@
      "text": "\u22121.01%"
     },
     {
-     "day": "Wed",
-     "text": "+0.92% \u00b7 FOMC Meeting Minutes"
+     "day": "Thu",
+     "text": "\u22121.93%"
     }
    ],
    "daily": [
@@ -1008,8 +1096,8 @@
      "pct": -1.01
     },
     {
-     "date": "2026-12-30",
-     "pct": 0.92
+     "date": "2026-12-31",
+     "pct": -1.93
     }
    ]
   },
@@ -1021,11 +1109,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": -3.44,
-   "week_so_far": -3.04,
+   "last_week": -3.94,
+   "week_so_far": -3.99,
    "headline": "FOMC Meeting Minutes \u00b7 Wed",
    "oneliner": "All eyes on FOMC Meeting Minutes.",
-   "story": "Oil moved \u22123.4% last week. The big one this week is FOMC Meeting Minutes on Wed at 8:00 PM WAT. Hawkish (tough on inflation): mildly bearish for Oil. Dovish (open to easier policy): mildly bullish.",
+   "story": "Oil moved \u22123.9% last week. The big one this week is FOMC Meeting Minutes on Wed at 8:00 PM WAT. Hawkish (tough on inflation): mildly bearish for Oil. Dovish (open to easier policy): mildly bullish.",
    "drivers": [],
    "events": [
     {
@@ -1062,8 +1150,8 @@
      "text": "\u22121.20%"
     },
     {
-     "day": "Wed",
-     "text": "\u22120.56% \u00b7 FOMC Meeting Minutes"
+     "day": "Thu",
+     "text": "\u22121.51%"
     }
    ],
    "daily": [
@@ -1076,8 +1164,8 @@
      "pct": -1.2
     },
     {
-     "date": "2026-12-30",
-     "pct": -0.56
+     "date": "2026-12-31",
+     "pct": -1.51
     }
    ]
   },
@@ -1089,11 +1177,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": 2.4,
-   "week_so_far": -2.27,
+   "last_week": 3.48,
+   "week_so_far": 3.52,
    "headline": "FOMC Meeting Minutes \u00b7 Wed",
    "oneliner": "All eyes on FOMC Meeting Minutes.",
-   "story": "Bitcoin moved +2.4% last week. The big one this week is FOMC Meeting Minutes on Wed at 8:00 PM WAT. Hawkish (tough on inflation): bearish for Bitcoin. Dovish (open to easier policy): bullish.",
+   "story": "Bitcoin moved +3.5% last week. The big one this week is FOMC Meeting Minutes on Wed at 8:00 PM WAT. Hawkish (tough on inflation): bearish for Bitcoin. Dovish (open to easier policy): bullish.",
    "drivers": [],
    "events": [
     {
@@ -1126,8 +1214,12 @@
      "text": "\u22120.55%"
     },
     {
-     "day": "Wed",
-     "text": "\u22121.71% \u00b7 FOMC Meeting Minutes"
+     "day": "Tue",
+     "text": "\u22121.90%"
+    },
+    {
+     "day": "Thu",
+     "text": "+5.97%"
     }
    ],
    "daily": [
@@ -1136,8 +1228,12 @@
      "pct": -0.55
     },
     {
-     "date": "2026-12-30",
-     "pct": -1.71
+     "date": "2026-12-29",
+     "pct": -1.9
+    },
+    {
+     "date": "2026-12-31",
+     "pct": 5.97
     }
    ]
   },
@@ -1149,11 +1245,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": 0.96,
-   "week_so_far": -2.47,
+   "last_week": 5.21,
+   "week_so_far": 4.21,
    "headline": "FOMC Meeting Minutes \u00b7 Wed",
    "oneliner": "All eyes on FOMC Meeting Minutes.",
-   "story": "Ethereum moved +1.0% last week. The big one this week is FOMC Meeting Minutes on Wed at 8:00 PM WAT. Hawkish (tough on inflation): bearish for Ethereum. Dovish (open to easier policy): bullish.",
+   "story": "Ethereum moved +5.2% last week. The big one this week is FOMC Meeting Minutes on Wed at 8:00 PM WAT. Hawkish (tough on inflation): bearish for Ethereum. Dovish (open to easier policy): bullish.",
    "drivers": [],
    "events": [
     {
@@ -1186,8 +1282,12 @@
      "text": "\u22120.30%"
     },
     {
-     "day": "Wed",
-     "text": "\u22122.17% \u00b7 FOMC Meeting Minutes"
+     "day": "Tue",
+     "text": "\u22122.33%"
+    },
+    {
+     "day": "Thu",
+     "text": "+6.83%"
     }
    ],
    "daily": [
@@ -1196,8 +1296,12 @@
      "pct": -0.3
     },
     {
-     "date": "2026-12-30",
-     "pct": -2.17
+     "date": "2026-12-29",
+     "pct": -2.33
+    },
+    {
+     "date": "2026-12-31",
+     "pct": 6.83
     }
    ]
   },
@@ -1209,11 +1313,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": 0.29,
-   "week_so_far": 0.01,
+   "last_week": 3.84,
+   "week_so_far": -1.21,
    "headline": "FOMC Meeting Minutes \u00b7 Wed",
    "oneliner": "All eyes on FOMC Meeting Minutes.",
-   "story": "Nvidia moved +0.3% last week. The big one this week is FOMC Meeting Minutes on Wed at 8:00 PM WAT. Hawkish (tough on inflation): bearish for Nvidia. Dovish (open to easier policy): bullish.",
+   "story": "Nvidia moved +3.8% last week. The big one this week is FOMC Meeting Minutes on Wed at 8:00 PM WAT. Hawkish (tough on inflation): bearish for Nvidia. Dovish (open to easier policy): bullish.",
    "drivers": [],
    "events": [
     {
@@ -1244,12 +1348,20 @@
     {
      "day": "Mon",
      "text": "+0.01%"
+    },
+    {
+     "day": "Tue",
+     "text": "\u22121.23%"
     }
    ],
    "daily": [
     {
      "date": "2026-12-28",
      "pct": 0.01
+    },
+    {
+     "date": "2026-12-29",
+     "pct": -1.23
     }
    ]
   },
@@ -1261,8 +1373,8 @@
    "ccys": [
     "USD"
    ],
-   "last_week": 0.51,
-   "week_so_far": -0.55,
+   "last_week": 0.54,
+   "week_so_far": -0.66,
    "headline": "FOMC Meeting Minutes \u00b7 Wed",
    "oneliner": "All eyes on FOMC Meeting Minutes.",
    "story": "Apple moved +0.5% last week. The big one this week is FOMC Meeting Minutes on Wed at 8:00 PM WAT. Hawkish (tough on inflation): bearish for Apple. Dovish (open to easier policy): bullish.",
@@ -1296,12 +1408,20 @@
     {
      "day": "Mon",
      "text": "\u22120.55%"
+    },
+    {
+     "day": "Tue",
+     "text": "\u22120.10%"
     }
    ],
    "daily": [
     {
      "date": "2026-12-28",
      "pct": -0.55
+    },
+    {
+     "date": "2026-12-29",
+     "pct": -0.1
     }
    ]
   },
@@ -1313,11 +1433,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": 1.08,
-   "week_so_far": -0.62,
+   "last_week": 0.64,
+   "week_so_far": -1.03,
    "headline": "FOMC Meeting Minutes \u00b7 Wed",
    "oneliner": "All eyes on FOMC Meeting Minutes.",
-   "story": "Microsoft moved +1.1% last week. The big one this week is FOMC Meeting Minutes on Wed at 8:00 PM WAT. Hawkish (tough on inflation): bearish for Microsoft. Dovish (open to easier policy): bullish.",
+   "story": "Microsoft moved +0.6% last week. The big one this week is FOMC Meeting Minutes on Wed at 8:00 PM WAT. Hawkish (tough on inflation): bearish for Microsoft. Dovish (open to easier policy): bullish.",
    "drivers": [],
    "events": [
     {
@@ -1348,12 +1468,20 @@
     {
      "day": "Mon",
      "text": "\u22120.62%"
+    },
+    {
+     "day": "Tue",
+     "text": "\u22120.41%"
     }
    ],
    "daily": [
     {
      "date": "2026-12-28",
      "pct": -0.62
+    },
+    {
+     "date": "2026-12-29",
+     "pct": -0.41
     }
    ]
   },
@@ -1365,11 +1493,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": 1.64,
-   "week_so_far": -0.06,
+   "last_week": 0.43,
+   "week_so_far": -0.08,
    "headline": "FOMC Meeting Minutes \u00b7 Wed",
    "oneliner": "All eyes on FOMC Meeting Minutes.",
-   "story": "Amazon moved +1.6% last week. The big one this week is FOMC Meeting Minutes on Wed at 8:00 PM WAT. Hawkish (tough on inflation): bearish for Amazon. Dovish (open to easier policy): bullish.",
+   "story": "Amazon moved +0.4% last week. The big one this week is FOMC Meeting Minutes on Wed at 8:00 PM WAT. Hawkish (tough on inflation): bearish for Amazon. Dovish (open to easier policy): bullish.",
    "drivers": [],
    "events": [
     {
@@ -1400,12 +1528,20 @@
     {
      "day": "Mon",
      "text": "\u22120.06%"
+    },
+    {
+     "day": "Tue",
+     "text": "\u22120.02%"
     }
    ],
    "daily": [
     {
      "date": "2026-12-28",
      "pct": -0.06
+    },
+    {
+     "date": "2026-12-29",
+     "pct": -0.02
     }
    ]
   },
@@ -1417,11 +1553,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": 0.0,
-   "week_so_far": -0.94,
+   "last_week": -1.51,
+   "week_so_far": -2.53,
    "headline": "FOMC Meeting Minutes \u00b7 Wed",
    "oneliner": "All eyes on FOMC Meeting Minutes.",
-   "story": "Alphabet (Google) moved +0.0% last week. The big one this week is FOMC Meeting Minutes on Wed at 8:00 PM WAT. Hawkish (tough on inflation): bearish for Alphabet (Google). Dovish (open to easier policy): bullish.",
+   "story": "Alphabet (Google) moved \u22121.5% last week. The big one this week is FOMC Meeting Minutes on Wed at 8:00 PM WAT. Hawkish (tough on inflation): bearish for Alphabet (Google). Dovish (open to easier policy): bullish.",
    "drivers": [],
    "events": [
     {
@@ -1452,12 +1588,20 @@
     {
      "day": "Mon",
      "text": "\u22120.94%"
+    },
+    {
+     "day": "Tue",
+     "text": "\u22121.59%"
     }
    ],
    "daily": [
     {
      "date": "2026-12-28",
      "pct": -0.94
+    },
+    {
+     "date": "2026-12-29",
+     "pct": -1.59
     }
    ]
   },
@@ -1469,11 +1613,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": 0.92,
-   "week_so_far": -1.06,
+   "last_week": -1.36,
+   "week_so_far": -2.02,
    "headline": "FOMC Meeting Minutes \u00b7 Wed",
    "oneliner": "All eyes on FOMC Meeting Minutes.",
-   "story": "Meta moved +0.9% last week. The big one this week is FOMC Meeting Minutes on Wed at 8:00 PM WAT. Hawkish (tough on inflation): bearish for Meta. Dovish (open to easier policy): bullish.",
+   "story": "Meta moved \u22121.4% last week. The big one this week is FOMC Meeting Minutes on Wed at 8:00 PM WAT. Hawkish (tough on inflation): bearish for Meta. Dovish (open to easier policy): bullish.",
    "drivers": [],
    "events": [
     {
@@ -1504,12 +1648,20 @@
     {
      "day": "Mon",
      "text": "\u22121.06%"
+    },
+    {
+     "day": "Tue",
+     "text": "\u22120.97%"
     }
    ],
    "daily": [
     {
      "date": "2026-12-28",
      "pct": -1.06
+    },
+    {
+     "date": "2026-12-29",
+     "pct": -0.97
     }
    ]
   },
@@ -1521,11 +1673,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": 1.08,
-   "week_so_far": 1.44,
+   "last_week": 2.32,
+   "week_so_far": -0.08,
    "headline": "FOMC Meeting Minutes \u00b7 Wed",
    "oneliner": "All eyes on FOMC Meeting Minutes.",
-   "story": "Broadcom moved +1.1% last week. The big one this week is FOMC Meeting Minutes on Wed at 8:00 PM WAT. Hawkish (tough on inflation): bearish for Broadcom. Dovish (open to easier policy): bullish.",
+   "story": "Broadcom moved +2.3% last week. The big one this week is FOMC Meeting Minutes on Wed at 8:00 PM WAT. Hawkish (tough on inflation): bearish for Broadcom. Dovish (open to easier policy): bullish.",
    "drivers": [],
    "events": [
     {
@@ -1556,12 +1708,20 @@
     {
      "day": "Mon",
      "text": "+1.44%"
+    },
+    {
+     "day": "Tue",
+     "text": "\u22121.52%"
     }
    ],
    "daily": [
     {
      "date": "2026-12-28",
      "pct": 1.44
+    },
+    {
+     "date": "2026-12-29",
+     "pct": -1.52
     }
    ]
   },
@@ -1573,11 +1733,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": -1.46,
-   "week_so_far": -1.95,
+   "last_week": -2.02,
+   "week_so_far": -2.37,
    "headline": "FOMC Meeting Minutes \u00b7 Wed",
    "oneliner": "All eyes on FOMC Meeting Minutes.",
-   "story": "Tesla moved \u22121.5% last week. The big one this week is FOMC Meeting Minutes on Wed at 8:00 PM WAT. Hawkish (tough on inflation): bearish for Tesla. Dovish (open to easier policy): bullish.",
+   "story": "Tesla moved \u22122.0% last week. The big one this week is FOMC Meeting Minutes on Wed at 8:00 PM WAT. Hawkish (tough on inflation): bearish for Tesla. Dovish (open to easier policy): bullish.",
    "drivers": [],
    "events": [
     {
@@ -1608,12 +1768,20 @@
     {
      "day": "Mon",
      "text": "\u22121.95%"
+    },
+    {
+     "day": "Tue",
+     "text": "\u22120.41%"
     }
    ],
    "daily": [
     {
      "date": "2026-12-28",
      "pct": -1.95
+    },
+    {
+     "date": "2026-12-29",
+     "pct": -0.41
     }
    ]
   },
@@ -1625,11 +1793,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": 1.98,
-   "week_so_far": 0.23,
+   "last_week": 1.15,
+   "week_so_far": 0.52,
    "headline": "FOMC Meeting Minutes \u00b7 Wed",
    "oneliner": "All eyes on FOMC Meeting Minutes.",
-   "story": "Berkshire Hathaway moved +2.0% last week. The big one this week is FOMC Meeting Minutes on Wed at 8:00 PM WAT. Hawkish (tough on inflation): bearish for Berkshire Hathaway. Dovish (open to easier policy): bullish.",
+   "story": "Berkshire Hathaway moved +1.1% last week. The big one this week is FOMC Meeting Minutes on Wed at 8:00 PM WAT. Hawkish (tough on inflation): bearish for Berkshire Hathaway. Dovish (open to easier policy): bullish.",
    "drivers": [],
    "events": [
     {
@@ -1660,12 +1828,20 @@
     {
      "day": "Mon",
      "text": "+0.23%"
+    },
+    {
+     "day": "Tue",
+     "text": "+0.29%"
     }
    ],
    "daily": [
     {
      "date": "2026-12-28",
      "pct": 0.23
+    },
+    {
+     "date": "2026-12-29",
+     "pct": 0.29
     }
    ]
   },
@@ -1677,11 +1853,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": 1.79,
-   "week_so_far": -0.03,
+   "last_week": 1.2,
+   "week_so_far": -0.1,
    "headline": "FOMC Meeting Minutes \u00b7 Wed",
    "oneliner": "All eyes on FOMC Meeting Minutes.",
-   "story": "JPMorgan Chase moved +1.8% last week. The big one this week is FOMC Meeting Minutes on Wed at 8:00 PM WAT. Hawkish (tough on inflation): mildly bearish for JPMorgan Chase. Dovish (open to easier policy): mildly bullish.",
+   "story": "JPMorgan Chase moved +1.2% last week. The big one this week is FOMC Meeting Minutes on Wed at 8:00 PM WAT. Hawkish (tough on inflation): mildly bearish for JPMorgan Chase. Dovish (open to easier policy): mildly bullish.",
    "drivers": [],
    "events": [
     {
@@ -1712,12 +1888,20 @@
     {
      "day": "Mon",
      "text": "\u22120.03%"
+    },
+    {
+     "day": "Tue",
+     "text": "\u22120.07%"
     }
    ],
    "daily": [
     {
      "date": "2026-12-28",
      "pct": -0.03
+    },
+    {
+     "date": "2026-12-29",
+     "pct": -0.07
     }
    ]
   },
@@ -1729,11 +1913,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": 2.42,
-   "week_so_far": -0.26,
+   "last_week": 2.17,
+   "week_so_far": 0.04,
    "headline": "FOMC Meeting Minutes \u00b7 Wed",
    "oneliner": "All eyes on FOMC Meeting Minutes.",
-   "story": "Eli Lilly moved +2.4% last week. The big one this week is FOMC Meeting Minutes on Wed at 8:00 PM WAT. Hawkish (tough on inflation): bearish for Eli Lilly. Dovish (open to easier policy): bullish.",
+   "story": "Eli Lilly moved +2.2% last week. The big one this week is FOMC Meeting Minutes on Wed at 8:00 PM WAT. Hawkish (tough on inflation): bearish for Eli Lilly. Dovish (open to easier policy): bullish.",
    "drivers": [],
    "events": [
     {
@@ -1764,12 +1948,20 @@
     {
      "day": "Mon",
      "text": "\u22120.26%"
+    },
+    {
+     "day": "Tue",
+     "text": "+0.31%"
     }
    ],
    "daily": [
     {
      "date": "2026-12-28",
      "pct": -0.26
+    },
+    {
+     "date": "2026-12-29",
+     "pct": 0.31
     }
    ]
   },
@@ -1781,11 +1973,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": 3.32,
-   "week_so_far": -0.07,
+   "last_week": 1.86,
+   "week_so_far": -0.12,
    "headline": "FOMC Meeting Minutes \u00b7 Wed",
    "oneliner": "All eyes on FOMC Meeting Minutes.",
-   "story": "Visa moved +3.3% last week. The big one this week is FOMC Meeting Minutes on Wed at 8:00 PM WAT. Hawkish (tough on inflation): bearish for Visa. Dovish (open to easier policy): bullish.",
+   "story": "Visa moved +1.9% last week. The big one this week is FOMC Meeting Minutes on Wed at 8:00 PM WAT. Hawkish (tough on inflation): bearish for Visa. Dovish (open to easier policy): bullish.",
    "drivers": [],
    "events": [
     {
@@ -1816,12 +2008,20 @@
     {
      "day": "Mon",
      "text": "\u22120.07%"
+    },
+    {
+     "day": "Tue",
+     "text": "\u22120.04%"
     }
    ],
    "daily": [
     {
      "date": "2026-12-28",
      "pct": -0.07
+    },
+    {
+     "date": "2026-12-29",
+     "pct": -0.04
     }
    ]
   },
@@ -1833,11 +2033,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": 3.49,
-   "week_so_far": -0.51,
+   "last_week": 1.99,
+   "week_so_far": -0.34,
    "headline": "FOMC Meeting Minutes \u00b7 Wed",
    "oneliner": "All eyes on FOMC Meeting Minutes.",
-   "story": "Mastercard moved +3.5% last week. The big one this week is FOMC Meeting Minutes on Wed at 8:00 PM WAT. Hawkish (tough on inflation): bearish for Mastercard. Dovish (open to easier policy): bullish.",
+   "story": "Mastercard moved +2.0% last week. The big one this week is FOMC Meeting Minutes on Wed at 8:00 PM WAT. Hawkish (tough on inflation): bearish for Mastercard. Dovish (open to easier policy): bullish.",
    "drivers": [],
    "events": [
     {
@@ -1868,12 +2068,20 @@
     {
      "day": "Mon",
      "text": "\u22120.51%"
+    },
+    {
+     "day": "Tue",
+     "text": "+0.17%"
     }
    ],
    "daily": [
     {
      "date": "2026-12-28",
      "pct": -0.51
+    },
+    {
+     "date": "2026-12-29",
+     "pct": 0.17
     }
    ]
   },
@@ -1885,11 +2093,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": 2.19,
-   "week_so_far": -0.3,
+   "last_week": 1.36,
+   "week_so_far": -0.08,
    "headline": "FOMC Meeting Minutes \u00b7 Wed",
    "oneliner": "All eyes on FOMC Meeting Minutes.",
-   "story": "Walmart moved +2.2% last week. The big one this week is FOMC Meeting Minutes on Wed at 8:00 PM WAT. Hawkish (tough on inflation): bearish for Walmart. Dovish (open to easier policy): bullish.",
+   "story": "Walmart moved +1.4% last week. The big one this week is FOMC Meeting Minutes on Wed at 8:00 PM WAT. Hawkish (tough on inflation): bearish for Walmart. Dovish (open to easier policy): bullish.",
    "drivers": [],
    "events": [
     {
@@ -1920,12 +2128,20 @@
     {
      "day": "Mon",
      "text": "\u22120.30%"
+    },
+    {
+     "day": "Tue",
+     "text": "+0.23%"
     }
    ],
    "daily": [
     {
      "date": "2026-12-28",
      "pct": -0.3
+    },
+    {
+     "date": "2026-12-29",
+     "pct": 0.23
     }
    ]
   },
@@ -1937,11 +2153,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": -2.7,
-   "week_so_far": -1.94,
+   "last_week": -2.37,
+   "week_so_far": -4.02,
    "headline": "FOMC Meeting Minutes \u00b7 Wed",
    "oneliner": "All eyes on FOMC Meeting Minutes.",
-   "story": "Oracle moved \u22122.7% last week. The big one this week is FOMC Meeting Minutes on Wed at 8:00 PM WAT. Hawkish (tough on inflation): bearish for Oracle. Dovish (open to easier policy): bullish.",
+   "story": "Oracle moved \u22122.4% last week. The big one this week is FOMC Meeting Minutes on Wed at 8:00 PM WAT. Hawkish (tough on inflation): bearish for Oracle. Dovish (open to easier policy): bullish.",
    "drivers": [],
    "events": [
     {
@@ -1972,12 +2188,20 @@
     {
      "day": "Mon",
      "text": "\u22121.94%"
+    },
+    {
+     "day": "Tue",
+     "text": "\u22122.08%"
     }
    ],
    "daily": [
     {
      "date": "2026-12-28",
      "pct": -1.94
+    },
+    {
+     "date": "2026-12-29",
+     "pct": -2.08
     }
    ]
   },
@@ -1989,11 +2213,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": 2.43,
-   "week_so_far": -1.51,
+   "last_week": -0.27,
+   "week_so_far": -3.94,
    "headline": "FOMC Meeting Minutes \u00b7 Wed",
    "oneliner": "All eyes on FOMC Meeting Minutes.",
-   "story": "Netflix moved +2.4% last week. The big one this week is FOMC Meeting Minutes on Wed at 8:00 PM WAT. Hawkish (tough on inflation): bearish for Netflix. Dovish (open to easier policy): bullish.",
+   "story": "Netflix moved \u22120.3% last week. The big one this week is FOMC Meeting Minutes on Wed at 8:00 PM WAT. Hawkish (tough on inflation): bearish for Netflix. Dovish (open to easier policy): bullish.",
    "drivers": [],
    "events": [
     {
@@ -2024,12 +2248,20 @@
     {
      "day": "Mon",
      "text": "\u22121.51%"
+    },
+    {
+     "day": "Tue",
+     "text": "\u22122.43%"
     }
    ],
    "daily": [
     {
      "date": "2026-12-28",
      "pct": -1.51
+    },
+    {
+     "date": "2026-12-29",
+     "pct": -2.43
     }
    ]
   },
@@ -2041,11 +2273,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": 3.53,
-   "week_so_far": 0.77,
+   "last_week": 2.63,
+   "week_so_far": 1.67,
    "headline": "FOMC Meeting Minutes \u00b7 Wed",
    "oneliner": "All eyes on FOMC Meeting Minutes.",
-   "story": "Exxon Mobil moved +3.5% last week. The big one this week is FOMC Meeting Minutes on Wed at 8:00 PM WAT. Hawkish (tough on inflation): mildly bearish for Exxon Mobil. Dovish (open to easier policy): mildly bullish.",
+   "story": "Exxon Mobil moved +2.6% last week. The big one this week is FOMC Meeting Minutes on Wed at 8:00 PM WAT. Hawkish (tough on inflation): mildly bearish for Exxon Mobil. Dovish (open to easier policy): mildly bullish.",
    "drivers": [],
    "events": [
     {
@@ -2076,12 +2308,20 @@
     {
      "day": "Mon",
      "text": "+0.77%"
+    },
+    {
+     "day": "Tue",
+     "text": "+0.89%"
     }
    ],
    "daily": [
     {
      "date": "2026-12-28",
      "pct": 0.77
+    },
+    {
+     "date": "2026-12-29",
+     "pct": 0.89
     }
    ]
   },
@@ -2093,11 +2333,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": 2.19,
-   "week_so_far": 0.12,
+   "last_week": 0.87,
+   "week_so_far": 0.48,
    "headline": "FOMC Meeting Minutes \u00b7 Wed",
    "oneliner": "All eyes on FOMC Meeting Minutes.",
-   "story": "Costco moved +2.2% last week. The big one this week is FOMC Meeting Minutes on Wed at 8:00 PM WAT. Hawkish (tough on inflation): bearish for Costco. Dovish (open to easier policy): bullish.",
+   "story": "Costco moved +0.9% last week. The big one this week is FOMC Meeting Minutes on Wed at 8:00 PM WAT. Hawkish (tough on inflation): bearish for Costco. Dovish (open to easier policy): bullish.",
    "drivers": [],
    "events": [
     {
@@ -2128,12 +2368,20 @@
     {
      "day": "Mon",
      "text": "+0.12%"
+    },
+    {
+     "day": "Tue",
+     "text": "+0.36%"
     }
    ],
    "daily": [
     {
      "date": "2026-12-28",
      "pct": 0.12
+    },
+    {
+     "date": "2026-12-29",
+     "pct": 0.36
     }
    ]
   },
@@ -2145,11 +2393,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": -4.12,
-   "week_so_far": 0.63,
+   "last_week": 0.28,
+   "week_so_far": -0.85,
    "headline": "FOMC Meeting Minutes \u00b7 Wed",
    "oneliner": "All eyes on FOMC Meeting Minutes.",
-   "story": "AMD moved \u22124.1% last week. The big one this week is FOMC Meeting Minutes on Wed at 8:00 PM WAT. Hawkish (tough on inflation): bearish for AMD. Dovish (open to easier policy): bullish.",
+   "story": "AMD moved +0.3% last week. The big one this week is FOMC Meeting Minutes on Wed at 8:00 PM WAT. Hawkish (tough on inflation): bearish for AMD. Dovish (open to easier policy): bullish.",
    "drivers": [],
    "events": [
     {
@@ -2180,12 +2428,20 @@
     {
      "day": "Mon",
      "text": "+0.63%"
+    },
+    {
+     "day": "Tue",
+     "text": "\u22121.48%"
     }
    ],
    "daily": [
     {
      "date": "2026-12-28",
      "pct": 0.63
+    },
+    {
+     "date": "2026-12-29",
+     "pct": -1.48
     }
    ]
   },
@@ -2197,11 +2453,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": -0.11,
-   "week_so_far": -0.64,
+   "last_week": 1.35,
+   "week_so_far": 0.18,
    "headline": "FOMC Meeting Minutes \u00b7 Wed",
    "oneliner": "All eyes on FOMC Meeting Minutes.",
-   "story": "Palantir moved \u22120.1% last week. The big one this week is FOMC Meeting Minutes on Wed at 8:00 PM WAT. Hawkish (tough on inflation): bearish for Palantir. Dovish (open to easier policy): bullish.",
+   "story": "Palantir moved +1.4% last week. The big one this week is FOMC Meeting Minutes on Wed at 8:00 PM WAT. Hawkish (tough on inflation): bearish for Palantir. Dovish (open to easier policy): bullish.",
    "drivers": [],
    "events": [
     {
@@ -2232,12 +2488,20 @@
     {
      "day": "Mon",
      "text": "\u22120.64%"
+    },
+    {
+     "day": "Tue",
+     "text": "+0.83%"
     }
    ],
    "daily": [
     {
      "date": "2026-12-28",
      "pct": -0.64
+    },
+    {
+     "date": "2026-12-29",
+     "pct": 0.83
     }
    ]
   }
