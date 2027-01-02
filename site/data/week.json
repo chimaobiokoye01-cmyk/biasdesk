@@ -149,7 +149,7 @@
  ],
  "week": "Jan 4 \u2013 Jan 8, 2027",
  "monday": "2027-01-04",
- "updated": "Sat Jan 2, 3:07 AM WAT",
+ "updated": "Sat Jan 2, 3:56 AM WAT",
  "big_picture": {
   "text": "A quiet week for scheduled news.",
   "chips": []
@@ -765,7 +765,7 @@
    "ccys": [
     "USD"
    ],
-   "last_week": -4.29,
+   "last_week": -4.34,
    "week_so_far": null,
    "headline": "FOMC Meeting Minutes \u00b7 Wed",
    "oneliner": "All eyes on FOMC Meeting Minutes.",
@@ -807,11 +807,11 @@
    "ccys": [
     "USD"
    ],
-   "last_week": -1.99,
+   "last_week": -2.29,
    "week_so_far": null,
    "headline": "FOMC Meeting Minutes \u00b7 Wed",
    "oneliner": "All eyes on FOMC Meeting Minutes.",
-   "story": "Ethereum moved \u22122.0% last week. The big one this week is FOMC Meeting Minutes on Wed at 8:00 PM WAT. Hawkish (tough on inflation): bearish for Ethereum. Dovish (open to easier policy): bullish.",
+   "story": "Ethereum moved \u22122.3% last week. The big one this week is FOMC Meeting Minutes on Wed at 8:00 PM WAT. Hawkish (tough on inflation): bearish for Ethereum. Dovish (open to easier policy): bullish.",
    "drivers": [],
    "events": [
     {
